@@ -1,0 +1,4675 @@
+{
+  "hotels": [
+    {
+      "name": "Royal Athena"
+    },
+    {
+      "name": "Grand Aroura"
+    },
+    {
+      "name": "Royal Pamposh"
+    },
+    {
+      "name": "Indoor View"
+    },
+    {
+      "name": "Villa 67"
+    },
+    {
+      "name": "Mount And Lake Villa"
+    },
+    {
+      "name": "Grand Jiger"
+    },
+    {
+      "name": "Black Thorn"
+    },
+    {
+      "name": "Voyage Collective"
+    },
+    {
+      "name": "Hotel Red Rose"
+    },
+    {
+      "name": "Plazo Zafferono"
+    },
+    {
+      "name": "Cbg"
+    },
+    {
+      "name": "Casa Grande"
+    },
+    {
+      "name": "Silver Sands"
+    },
+    {
+      "name": "Inter Mountain"
+    },
+    {
+      "name": "Hotel Classy Castle Pahalgam"
+    },
+    {
+      "name": "Sky Farm Resort"
+    },
+    {
+      "name": "Pan Pacific"
+    },
+    {
+      "name": "Sonamarg Glacier"
+    },
+    {
+      "name": "Green Leaf"
+    },
+    {
+      "name": "Wangno Paradise Heritage Houseboat"
+    },
+    {
+      "name": "The Rosendale"
+    },
+    {
+      "name": "Velvet Vista"
+    },
+    {
+      "name": "Classy Castle"
+    },
+    {
+      "name": "Shams Residency"
+    },
+    {
+      "name": "Shanu Lodge"
+    },
+    {
+      "name": "Shamas Residency"
+    },
+    {
+      "name": "New Karan"
+    },
+    {
+      "name": "Gulmarg Inn"
+    },
+    {
+      "name": "City Plaza"
+    },
+    {
+      "name": "Senorita Heritage"
+    },
+    {
+      "name": "House Of Khazir"
+    },
+    {
+      "name": "Himalayan Pearl"
+    },
+    {
+      "name": "Snober"
+    },
+    {
+      "name": "Highland Heaven"
+    },
+    {
+      "name": "Badshah Inn"
+    },
+    {
+      "name": "Rajwas House"
+    },
+    {
+      "name": "Arkay Sonmarg"
+    },
+    {
+      "name": "Blue Dolphin"
+    },
+    {
+      "name": "Harmony Group Of Houseboat"
+    },
+    {
+      "name": "De Shamoon"
+    },
+    {
+      "name": "Sethi Homestay"
+    },
+    {
+      "name": "Arabian Villa"
+    },
+    {
+      "name": "Grand Cliff By Marvilla"
+    },
+    {
+      "name": "Impex Hill Resort"
+    },
+    {
+      "name": "Quee Star"
+    },
+    {
+      "name": "Chalet"
+    },
+    {
+      "name": "Houseboat Lanchire"
+    },
+    {
+      "name": "Poet In"
+    },
+    {
+      "name": "Hotel Razwas Manor"
+    },
+    {
+      "name": "Cedrus Resort"
+    },
+    {
+      "name": "Ashoka"
+    },
+    {
+      "name": "Rolingrang"
+    },
+    {
+      "name": "Mahamaya Regency"
+    },
+    {
+      "name": "Gray Stone"
+    },
+    {
+      "name": "Vivaan The Sunshine"
+    },
+    {
+      "name": "Poets Inn"
+    },
+    {
+      "name": "Houseboat New Lucky Star"
+    },
+    {
+      "name": "Country Side Resort"
+    },
+    {
+      "name": "Hotel Lake And Leaf"
+    },
+    {
+      "name": "Hotel Stay Vista"
+    },
+    {
+      "name": "Four A Resort"
+    },
+    {
+      "name": "King Group Houseboat"
+    },
+    {
+      "name": "Happy Valley Group Of Houseboat"
+    },
+    {
+      "name": "Akbar Inn"
+    },
+    {
+      "name": "Country Side Tangmarg"
+    },
+    {
+      "name": "Forest Castle"
+    },
+    {
+      "name": "Mustard Inn"
+    },
+    {
+      "name": "Royal Woods"
+    },
+    {
+      "name": "Appolo Group Of Houseboats"
+    },
+    {
+      "name": "Saima Palace Houseboat"
+    },
+    {
+      "name": "Rosary"
+    },
+    {
+      "name": "West View Resort"
+    },
+    {
+      "name": "Hermitage Luxury Boutique Srinagar"
+    },
+    {
+      "name": "Shaf Excellency"
+    },
+    {
+      "name": "Gulistan Palace"
+    },
+    {
+      "name": "Highland Inn"
+    },
+    {
+      "name": "Divine Oak Golden Leaf"
+    },
+    {
+      "name": "Flourscence"
+    },
+    {
+      "name": "Young Morning Star"
+    },
+    {
+      "name": "Gulmarg Palace"
+    },
+    {
+      "name": "Dal View Resort"
+    },
+    {
+      "name": "Park Hills"
+    },
+    {
+      "name": "Pride In"
+    },
+    {
+      "name": "French Wood Cabins"
+    },
+    {
+      "name": "Barzam Lake View Resort"
+    },
+    {
+      "name": "Hotel Green Inn"
+    },
+    {
+      "name": "Walnut Village"
+    },
+    {
+      "name": "Antlers Villa"
+    },
+    {
+      "name": "Langnai Hills"
+    },
+    {
+      "name": "New Pride Of Kashmir Houseboat"
+    },
+    {
+      "name": "Young Life Luxury Houseboat"
+    },
+    {
+      "name": "Rahat Resort"
+    },
+    {
+      "name": "Ethos"
+    },
+    {
+      "name": "Om Karan"
+    },
+    {
+      "name": "Kolu Palace"
+    },
+    {
+      "name": "Solomons Gray"
+    },
+    {
+      "name": "Green Mint"
+    },
+    {
+      "name": "Kashmir Residency"
+    },
+    {
+      "name": "Hotel Varun"
+    },
+    {
+      "name": "Jade River Resort"
+    },
+    {
+      "name": "Sonamarg Villa"
+    },
+    {
+      "name": "Vivanta Katra Vaishno Devi"
+    },
+    {
+      "name": "Pagooma Houseboat"
+    },
+    {
+      "name": "The Royal Tower"
+    },
+    {
+      "name": "Shangrilla Houseboat"
+    },
+    {
+      "name": "Pahalgam Pines By Sawar Resort"
+    },
+    {
+      "name": "The Peace Resort"
+    },
+    {
+      "name": "Hotel Heevan Hills"
+    },
+    {
+      "name": "Riverdale By Stay Pattan"
+    },
+    {
+      "name": "Houseboat New Balmoral Castle"
+    },
+    {
+      "name": "Houseboat Balmoram Castle"
+    },
+    {
+      "name": "Jehlum Comfort"
+    },
+    {
+      "name": "Moonstone De Luxury Blossom"
+    },
+    {
+      "name": "Hotel Adlife Classic"
+    },
+    {
+      "name": "Gulsitara Resorts"
+    },
+    {
+      "name": "Brooklyn Resort"
+    },
+    {
+      "name": "Lavida Resort"
+    },
+    {
+      "name": "Standard Hotel And Restaurant"
+    },
+    {
+      "name": "Jai Ma Inn"
+    },
+    {
+      "name": "Saz Valley Resort"
+    },
+    {
+      "name": "Apple Tree Bedarwah"
+    },
+    {
+      "name": "Antique Stay"
+    },
+    {
+      "name": "Kolahoi Green Retreat And Spa"
+    },
+    {
+      "name": "Hillton Kashmir"
+    },
+    {
+      "name": "Pahalgam Hotel"
+    },
+    {
+      "name": "Hotel Kalka Royal"
+    },
+    {
+      "name": "Jhelum Comfort Inn"
+    },
+    {
+      "name": "Khyber Himalayan Resort Gulmarg"
+    },
+    {
+      "name": "Aura Inn"
+    },
+    {
+      "name": "French Window Resort"
+    },
+    {
+      "name": "Hotemidtown Greens"
+    },
+    {
+      "name": "Gulmarg Hills"
+    },
+    {
+      "name": "Heaven Hill"
+    },
+    {
+      "name": "Shabnam Group Of House Boat"
+    },
+    {
+      "name": "Shabana Group Of House Boat"
+    },
+    {
+      "name": "Hotel Gulmarg House"
+    },
+    {
+      "name": "Hotel Castle"
+    },
+    {
+      "name": "Arabian Nights Pahalgam"
+    },
+    {
+      "name": "Aurum Luxury Cottage"
+    },
+    {
+      "name": "Trambak Houseboat"
+    },
+    {
+      "name": "White Castle Pahalgam"
+    },
+    {
+      "name": "Floating Heritage Houseboat"
+    },
+    {
+      "name": "Golden Leaf"
+    },
+    {
+      "name": "Dawat E Drung By Frozenfall Resort"
+    },
+    {
+      "name": "Floating Group Of Houseboat"
+    },
+    {
+      "name": "Lemon Tree Jammu"
+    },
+    {
+      "name": "Best Palace"
+    },
+    {
+      "name": "Hotel Blanco"
+    },
+    {
+      "name": "Royal Ganpati"
+    },
+    {
+      "name": "Highland Resort"
+    },
+    {
+      "name": "Organic Retreat"
+    },
+    {
+      "name": "Villa Himalaya"
+    },
+    {
+      "name": "Gala Retreat Pahalgam"
+    },
+    {
+      "name": "Cottage By Mehtab"
+    },
+    {
+      "name": "Dragon Hotel Lamayuru"
+    },
+    {
+      "name": "Pine Tree Resort"
+    },
+    {
+      "name": "Nature Retreat"
+    },
+    {
+      "name": "Grand Kaiser"
+    },
+    {
+      "name": "Posh Residency"
+    },
+    {
+      "name": "Young Manhattan Houseboat"
+    },
+    {
+      "name": "Hotel Shazir Villa"
+    },
+    {
+      "name": "Eden Retreat"
+    },
+    {
+      "name": "Lancashire Houseboat"
+    },
+    {
+      "name": "Kashmir Breeze"
+    },
+    {
+      "name": "Wild Rose Houseboat"
+    },
+    {
+      "name": "The Fern Residency"
+    },
+    {
+      "name": "Highway Residency"
+    },
+    {
+      "name": "Grand Retreat"
+    },
+    {
+      "name": "Hotel Lhas Thang"
+    },
+    {
+      "name": "Nalanda Ladakh"
+    },
+    {
+      "name": "Lake Avenue By Stay Pattan"
+    },
+    {
+      "name": "Ladakh Residency"
+    },
+    {
+      "name": "Jammu International"
+    },
+    {
+      "name": "Shree Mazda"
+    },
+    {
+      "name": "Noor By Haveli"
+    },
+    {
+      "name": "Hotel Rangyul"
+    },
+    {
+      "name": "Nubra Escape"
+    },
+    {
+      "name": "Milky Way Cottage"
+    },
+    {
+      "name": "Kudrat Pahalgam"
+    },
+    {
+      "name": "Alpine Cottage"
+    },
+    {
+      "name": "Royal Mount"
+    },
+    {
+      "name": "City Palace"
+    },
+    {
+      "name": "Himaliyan Desert"
+    },
+    {
+      "name": "Arbor"
+    },
+    {
+      "name": "Hotel Muskaan Pahalgam"
+    },
+    {
+      "name": "Mountain View Pahalgam"
+    },
+    {
+      "name": "The Hoor"
+    },
+    {
+      "name": "Hotel Chanakya"
+    },
+    {
+      "name": "Heevan Hills"
+    },
+    {
+      "name": "Tsomoriri Hotel Lake View"
+    },
+    {
+      "name": "Mankhar Residency"
+    },
+    {
+      "name": "The Highland Ladakh"
+    },
+    {
+      "name": "Hotel Riverside Barn"
+    },
+    {
+      "name": "Sukoon Resort"
+    },
+    {
+      "name": "Kakapalace"
+    },
+    {
+      "name": "Regenta Central"
+    },
+    {
+      "name": "Houseboat Nairobi"
+    },
+    {
+      "name": "Silver Sand"
+    },
+    {
+      "name": "Golden Lily"
+    },
+    {
+      "name": "Milam Cottage"
+    },
+    {
+      "name": "Kanwal Cottage"
+    },
+    {
+      "name": "Camping Gurez"
+    },
+    {
+      "name": "Le Sara"
+    },
+    {
+      "name": "Royal Gasho"
+    },
+    {
+      "name": "Sindh Resort And Spa"
+    },
+    {
+      "name": "Hotel Mansar"
+    },
+    {
+      "name": "Padma Cottage"
+    },
+    {
+      "name": "Asal Riverside Pahalgam"
+    },
+    {
+      "name": "Queens Lap Houseboat"
+    },
+    {
+      "name": "Grand Moon"
+    },
+    {
+      "name": "Hotel Belvior Estate"
+    },
+    {
+      "name": "Gemini Houseboat"
+    },
+    {
+      "name": "Shaddy Oaks"
+    },
+    {
+      "name": "Nanga Parbat"
+    },
+    {
+      "name": "Karam Gold"
+    },
+    {
+      "name": "The Conifer"
+    },
+    {
+      "name": "Pahalgam Shore"
+    },
+    {
+      "name": "Divine In"
+    },
+    {
+      "name": "Tent"
+    },
+    {
+      "name": "Still Season"
+    },
+    {
+      "name": "The Gawaling"
+    },
+    {
+      "name": "Dardic Resort Gurez"
+    },
+    {
+      "name": "Skylake Cottages"
+    },
+    {
+      "name": "Organuc Boutique"
+    },
+    {
+      "name": "Ranguel Resort"
+    },
+    {
+      "name": "Montreal"
+    },
+    {
+      "name": "Sarya Boutique"
+    },
+    {
+      "name": "Old Palace Houseboat"
+    },
+    {
+      "name": "Royal Ladak"
+    },
+    {
+      "name": "Hotel Shangrila"
+    },
+    {
+      "name": "Harmony Heavens"
+    },
+    {
+      "name": "Royal Park"
+    },
+    {
+      "name": "Stay Vista"
+    },
+    {
+      "name": "Alpine Hub"
+    },
+    {
+      "name": "Ramban Regency"
+    },
+    {
+      "name": "Hotel Marvilla Inn"
+    },
+    {
+      "name": "Grand Gurez"
+    },
+    {
+      "name": "Zora"
+    },
+    {
+      "name": "Royal Habib"
+    },
+    {
+      "name": "Pearl Resort"
+    },
+    {
+      "name": "Birdsong"
+    },
+    {
+      "name": "Welcome Hotel By Itc"
+    },
+    {
+      "name": "Sentosa Cove Pahalgam"
+    },
+    {
+      "name": "Pangong Heights"
+    },
+    {
+      "name": "Kolahoi Green Height"
+    },
+    {
+      "name": "Abrol Resideency"
+    },
+    {
+      "name": "Country Side Pahalgam"
+    },
+    {
+      "name": "Rl Hotel Dream Land"
+    },
+    {
+      "name": "Island Resort Pahalgam"
+    },
+    {
+      "name": "Hotel Country Yard"
+    },
+    {
+      "name": "Emroz King Resort"
+    },
+    {
+      "name": "Mughal Group Of Hpuseboat"
+    },
+    {
+      "name": "Shahensha Houseboat"
+    },
+    {
+      "name": "Shahensha"
+    },
+    {
+      "name": "Heevan Villas"
+    },
+    {
+      "name": "The Dune Escape"
+    },
+    {
+      "name": "Padma Hotel Leh"
+    },
+    {
+      "name": "Dream Land"
+    },
+    {
+      "name": "Grand Retreat Pangong"
+    },
+    {
+      "name": "Zen Ladakh"
+    },
+    {
+      "name": "Royal Heritage Houseboat"
+    },
+    {
+      "name": "Hunder Residency"
+    },
+    {
+      "name": "Hotel Sia Residency"
+    },
+    {
+      "name": "Snown Light"
+    },
+    {
+      "name": "The Kaiser Palace"
+    },
+    {
+      "name": "De Reeva Resort"
+    },
+    {
+      "name": "Nubra Ecolodge"
+    },
+    {
+      "name": "Riviera Sarovar Portico Pathankot"
+    },
+    {
+      "name": "Gulmarg House"
+    },
+    {
+      "name": "Deewan By Royal Nakash"
+    },
+    {
+      "name": "Zambala"
+    },
+    {
+      "name": "The Cucoon Resort Gurez"
+    },
+    {
+      "name": "T Chong"
+    },
+    {
+      "name": "De Elaaf"
+    },
+    {
+      "name": "Mushtache Pahalgam"
+    },
+    {
+      "name": "Snobar"
+    },
+    {
+      "name": "Sky Abode"
+    },
+    {
+      "name": "Premier Pahalgam"
+    },
+    {
+      "name": "Woods Walk Resort"
+    },
+    {
+      "name": "Rie Heritage Houseboat"
+    },
+    {
+      "name": "River Mahal Pahalgam"
+    },
+    {
+      "name": "White Luxury Resort"
+    },
+    {
+      "name": "Villa Sonmarg"
+    },
+    {
+      "name": "By Own"
+    },
+    {
+      "name": "Jf Green Resort"
+    },
+    {
+      "name": "Montreal Srinagar"
+    },
+    {
+      "name": "Shahzir Villa"
+    },
+    {
+      "name": "The Classic Estate Pahalgam"
+    },
+    {
+      "name": "Pahalgam Paradise"
+    },
+    {
+      "name": "Hotel Zaman"
+    },
+    {
+      "name": "Swastik Jammu"
+    },
+    {
+      "name": "Peaceful Morning"
+    },
+    {
+      "name": "Crown Of India Houseboat"
+    },
+    {
+      "name": "The Abduz"
+    },
+    {
+      "name": "Ismail Resort"
+    },
+    {
+      "name": "Shady Oaks"
+    },
+    {
+      "name": "Anurag"
+    },
+    {
+      "name": "Shah Abbas Hotel"
+    },
+    {
+      "name": "Walk Inn Sonamarg"
+    },
+    {
+      "name": "Walk"
+    },
+    {
+      "name": "Galaxy"
+    },
+    {
+      "name": "Golden Mapple"
+    },
+    {
+      "name": "Walk Inn"
+    },
+    {
+      "name": "City View"
+    },
+    {
+      "name": "The Deodar Resort"
+    },
+    {
+      "name": "Ladakh Heights"
+    },
+    {
+      "name": "By Own Keranvalley"
+    },
+    {
+      "name": "Eco Villa"
+    },
+    {
+      "name": "Hotel Namastasya"
+    },
+    {
+      "name": "Hotel Grand Paragon"
+    },
+    {
+      "name": "Babar Resort"
+    },
+    {
+      "name": "Royal Terrain"
+    },
+    {
+      "name": "Hotel Opera Inn"
+    },
+    {
+      "name": "Hotel Lolab Valley"
+    },
+    {
+      "name": "Mehtab Palace"
+    },
+    {
+      "name": "Mountnoor Sarovar Premiere Pahalgam"
+    },
+    {
+      "name": "Connecting Kashmir"
+    },
+    {
+      "name": "Hotel Highland Resort"
+    },
+    {
+      "name": "Kashmir Treat Group Of Houseboats"
+    },
+    {
+      "name": "Marilynresort"
+    },
+    {
+      "name": "Hotel 33 Katra"
+    },
+    {
+      "name": "Simith Palace Group Of Houseboat"
+    },
+    {
+      "name": "Lake Palace Houseboat"
+    },
+    {
+      "name": "Rahbagh"
+    },
+    {
+      "name": "Hotel Tchong"
+    },
+    {
+      "name": "Treebo Melag"
+    },
+    {
+      "name": "Hunder Ecco Villa"
+    },
+    {
+      "name": "Harud Haus"
+    },
+    {
+      "name": "Royal Mension"
+    },
+    {
+      "name": "Vintage Gulmarg"
+    },
+    {
+      "name": "Hotel Lidroo Heights"
+    },
+    {
+      "name": "Nairobi Houseboat"
+    },
+    {
+      "name": "Hotel Rose Line"
+    },
+    {
+      "name": "Sultan Resort"
+    },
+    {
+      "name": "Himalaya Pearl Luxury"
+    },
+    {
+      "name": "Safina Group Of Houseboat"
+    },
+    {
+      "name": "Dune Junction"
+    },
+    {
+      "name": "Hotel Ladakh View"
+    },
+    {
+      "name": "Sukoon Houseboat"
+    },
+    {
+      "name": "Lakewalk Suites"
+    },
+    {
+      "name": "The Harmukh Pahalgam"
+    },
+    {
+      "name": "White Villa Resort"
+    },
+    {
+      "name": "Hillton Houseboat"
+    },
+    {
+      "name": "D Zojila"
+    },
+    {
+      "name": "Misty Mountain"
+    },
+    {
+      "name": "Hotel Cedar Nubra"
+    },
+    {
+      "name": "Hotel Dream Ladakh"
+    },
+    {
+      "name": "Sangrak Resort"
+    },
+    {
+      "name": "Rezangla Cottages"
+    },
+    {
+      "name": "Hotel Grand Yasmin"
+    },
+    {
+      "name": "Hotel Carvan"
+    },
+    {
+      "name": "Hotel Natraj"
+    },
+    {
+      "name": "Merlin Group Of Houseboat"
+    },
+    {
+      "name": "Hotel Ibx Jispa"
+    },
+    {
+      "name": "Kullu In"
+    },
+    {
+      "name": "Hotel White Castle"
+    },
+    {
+      "name": "Heeven Hills"
+    },
+    {
+      "name": "Zuhaib Guest House"
+    },
+    {
+      "name": "Morning Star Group Of Houseboats"
+    },
+    {
+      "name": "Rahat Plaza"
+    },
+    {
+      "name": "Jade River Resort By Defoy"
+    },
+    {
+      "name": "Belvior Estate"
+    },
+    {
+      "name": "The Royal Luxe"
+    },
+    {
+      "name": "Marcopolo Group Of Houseboat"
+    },
+    {
+      "name": "Heaven Houseboat"
+    },
+    {
+      "name": "Crystal Pahalgam"
+    },
+    {
+      "name": "Paris Group Of Houseboat"
+    },
+    {
+      "name": "Bellmont Premier"
+    },
+    {
+      "name": "Pine View Resort"
+    },
+    {
+      "name": "Hotel The Kaal"
+    },
+    {
+      "name": "Pine Stone And Spa"
+    },
+    {
+      "name": "Palpenzy Premium Stay"
+    },
+    {
+      "name": "Keran Resort"
+    },
+    {
+      "name": "Kastoorwan Hotel"
+    },
+    {
+      "name": "Sheesha Residency"
+    },
+    {
+      "name": "Sadha Bahar"
+    },
+    {
+      "name": "Surya Palace"
+    },
+    {
+      "name": "Yolo Outdoor"
+    },
+    {
+      "name": "Nagview Cottage"
+    },
+    {
+      "name": "The Manali Inn"
+    },
+    {
+      "name": "Hotel Paradise"
+    },
+    {
+      "name": "Royal Reboo"
+    },
+    {
+      "name": "Pangong Pearl"
+    },
+    {
+      "name": "Hotel Stendel Nubra"
+    },
+    {
+      "name": "Lakrook Boutique"
+    },
+    {
+      "name": "The Paristaan Resorts Pahalgam"
+    },
+    {
+      "name": "5 Falcon"
+    },
+    {
+      "name": "D Royal Ladakh"
+    },
+    {
+      "name": "Wonder Palace"
+    },
+    {
+      "name": "Khyber Angle Wings"
+    },
+    {
+      "name": "Green Resort"
+    },
+    {
+      "name": "White House Houseboat"
+    },
+    {
+      "name": "Mountain Hill Resort"
+    },
+    {
+      "name": "Mount N Lake Villas"
+    },
+    {
+      "name": "Sonmarg Palace"
+    },
+    {
+      "name": "Grand Dewan"
+    },
+    {
+      "name": "Hayat Group Of Houseboat"
+    },
+    {
+      "name": "Vintage Villa And Spa"
+    },
+    {
+      "name": "Jaz Houseboat"
+    },
+    {
+      "name": "Hillmount Resort"
+    },
+    {
+      "name": "The Kyagar Nubra"
+    },
+    {
+      "name": "Kawal Cottage"
+    },
+    {
+      "name": "White Water Resort"
+    },
+    {
+      "name": "Hotel Hill View Drass"
+    },
+    {
+      "name": "Rosery Luxury"
+    },
+    {
+      "name": "Moon Valley Group Of Houseboat"
+    },
+    {
+      "name": "Angle Wing"
+    },
+    {
+      "name": "Nigeen Lodge"
+    },
+    {
+      "name": "Gulmarg Orchid"
+    },
+    {
+      "name": "Prince Residency"
+    },
+    {
+      "name": "D Kargil View"
+    },
+    {
+      "name": "Lanchasire Houseboat"
+    },
+    {
+      "name": "The Routes Pahalgam"
+    },
+    {
+      "name": "Best View Group Of House Boat"
+    },
+    {
+      "name": "Arcadian Idyll"
+    },
+    {
+      "name": "Kashmir Treat Group Of Houseboat"
+    },
+    {
+      "name": "Green Kohinoor Resort"
+    },
+    {
+      "name": "Malik Residency"
+    },
+    {
+      "name": "Ladakh Avenue"
+    },
+    {
+      "name": "Tsomori Hotel"
+    },
+    {
+      "name": "The Malik Residency"
+    },
+    {
+      "name": "Hotel Te Home 2"
+    },
+    {
+      "name": "Nigeen Residency"
+    },
+    {
+      "name": "The Grand Sharan"
+    },
+    {
+      "name": "Chinar Wood Cottage"
+    },
+    {
+      "name": "Misty Mountains"
+    },
+    {
+      "name": "Dar Rehmaan"
+    },
+    {
+      "name": "Hotel Green Meadows"
+    },
+    {
+      "name": "New Zealand Houseboat"
+    },
+    {
+      "name": "Classic Estate"
+    },
+    {
+      "name": "Sawan Group Of Houseboat"
+    },
+    {
+      "name": "The Royal Bay Pahalgam"
+    },
+    {
+      "name": "Lily Houseboat"
+    },
+    {
+      "name": "Al Shaykh"
+    },
+    {
+      "name": "Luxury Heights"
+    },
+    {
+      "name": "Insta Suites"
+    },
+    {
+      "name": "Ganpati Hotel"
+    },
+    {
+      "name": "Apharwat"
+    },
+    {
+      "name": "Royal Luxe"
+    },
+    {
+      "name": "Aala Residency"
+    },
+    {
+      "name": "Overa Hills"
+    },
+    {
+      "name": "Abode"
+    },
+    {
+      "name": "Labiba Resort"
+    },
+    {
+      "name": "Insta Suite"
+    },
+    {
+      "name": "Hotel Sun International"
+    },
+    {
+      "name": "Royal Group Of Houseboat"
+    },
+    {
+      "name": "La Vista"
+    },
+    {
+      "name": "Gulf Stay Inn"
+    },
+    {
+      "name": "Royal Grandiose Pahalgam"
+    },
+    {
+      "name": "Sarovar Portico Katra"
+    },
+    {
+      "name": "Pine Yard Pahalgam"
+    },
+    {
+      "name": "Gulmarg Orchard"
+    },
+    {
+      "name": "New Sea Palace Group Of Houseboat"
+    },
+    {
+      "name": "Hotel Muskaan"
+    },
+    {
+      "name": "Urban In"
+    },
+    {
+      "name": "Humayun Palace"
+    },
+    {
+      "name": "Hidden Leaf"
+    },
+    {
+      "name": "Hotel Bloom Katra"
+    },
+    {
+      "name": "De Courtyard"
+    },
+    {
+      "name": "Heeven Villa"
+    },
+    {
+      "name": "Sonamarg Inn"
+    },
+    {
+      "name": "Mughal Palace"
+    },
+    {
+      "name": "Bumboo Houseboat"
+    },
+    {
+      "name": "Kolahoi Green Heights Gulmarg"
+    },
+    {
+      "name": "Wangnoo Paradise Hoseboat"
+    },
+    {
+      "name": "Mehtab Resort"
+    },
+    {
+      "name": "Ap Broad Way Katra"
+    },
+    {
+      "name": "The Frozen Leaf"
+    },
+    {
+      "name": "Floating Paradise Houseboat"
+    },
+    {
+      "name": "Down"
+    },
+    {
+      "name": "Downtown"
+    },
+    {
+      "name": "Mountain Nest Boutique"
+    },
+    {
+      "name": "Apple Retreat"
+    },
+    {
+      "name": "Zaman"
+    },
+    {
+      "name": "Jiger Heritage Houseboat"
+    },
+    {
+      "name": "Green Heights Pahalgam"
+    },
+    {
+      "name": "Skiendra Group Of Houseboat"
+    },
+    {
+      "name": "Noora Resort"
+    },
+    {
+      "name": "The Local Cottage"
+    },
+    {
+      "name": "Mountain Orchard Retreat"
+    },
+    {
+      "name": "Village Corner"
+    },
+    {
+      "name": "Pine Palace Resort"
+    },
+    {
+      "name": "Hotel Early Beck Resort"
+    },
+    {
+      "name": "Walisons"
+    },
+    {
+      "name": "Falcon Heights Pahalgam"
+    },
+    {
+      "name": "Gulmarg Sahara"
+    },
+    {
+      "name": "Samci Riviera"
+    },
+    {
+      "name": "Royal Inn"
+    },
+    {
+      "name": "Chinar Pahalgam"
+    },
+    {
+      "name": "Blanco"
+    },
+    {
+      "name": "Welcome Resort"
+    },
+    {
+      "name": "Valley Corner"
+    },
+    {
+      "name": "Poshwan"
+    },
+    {
+      "name": "The Chinar Heaven"
+    },
+    {
+      "name": "Pahalgam By Own"
+    },
+    {
+      "name": "Houseboat Piano"
+    },
+    {
+      "name": "Hotel Idyll Pahalgam"
+    },
+    {
+      "name": "Hotel Balanco"
+    },
+    {
+      "name": "Dal View Houseboat"
+    },
+    {
+      "name": "The Heritage Amina Group Of Houseboat"
+    },
+    {
+      "name": "Hotel Grand Mumta"
+    },
+    {
+      "name": "Orchid Home Stay"
+    },
+    {
+      "name": "Royal Dandoo Group Of Houseboat"
+    },
+    {
+      "name": "Taha Inn"
+    },
+    {
+      "name": "Hotel Crown View"
+    },
+    {
+      "name": "De Villaz"
+    },
+    {
+      "name": "The Peace Villa"
+    },
+    {
+      "name": "Bamboo Houseboat"
+    },
+    {
+      "name": "Resorts And Hotels"
+    },
+    {
+      "name": "Jibis Homestay"
+    },
+    {
+      "name": "Badar Resort And Spa"
+    },
+    {
+      "name": "Kloof Orchid"
+    },
+    {
+      "name": "Twin Top"
+    },
+    {
+      "name": "Hotel The Indian Kargil"
+    },
+    {
+      "name": "Mughal Shareton Houseboat"
+    },
+    {
+      "name": "Shaw Resort 11"
+    },
+    {
+      "name": "Ar Villa & Cottage"
+    },
+    {
+      "name": "Hotel Snow Ocean"
+    },
+    {
+      "name": "Alhamra Retreat"
+    },
+    {
+      "name": "Negeen Lake View Hotel"
+    },
+    {
+      "name": "Royal Mumtaz Houseboat"
+    },
+    {
+      "name": "The Pahalgam Dayz"
+    },
+    {
+      "name": "Shahnama Houseboat"
+    },
+    {
+      "name": "Hotel Eternity By Greenscape"
+    },
+    {
+      "name": "Waterfrontpahalgam"
+    },
+    {
+      "name": "Green Rooms Resort"
+    },
+    {
+      "name": "Erternity By Greenscape"
+    },
+    {
+      "name": "The Deewan By Royal Naqash"
+    },
+    {
+      "name": "Mount View Resort"
+    },
+    {
+      "name": "Moon View"
+    },
+    {
+      "name": "Grand Regenza"
+    },
+    {
+      "name": "Kashmir House Pahalgham"
+    },
+    {
+      "name": "Hotel Leomir"
+    },
+    {
+      "name": "Heritage Group Of House"
+    },
+    {
+      "name": "Pahalgam Heritage Resort"
+    },
+    {
+      "name": "King Umar Palace"
+    },
+    {
+      "name": "Maskan Cottage"
+    },
+    {
+      "name": "Columbia Houseboat"
+    },
+    {
+      "name": "Patna Home Stay"
+    },
+    {
+      "name": "Mountain Joy Home Stay"
+    },
+    {
+      "name": "Shahbaz Houseboat"
+    },
+    {
+      "name": "Occasions"
+    },
+    {
+      "name": "Richard Green Houseboat"
+    },
+    {
+      "name": "Hotel Royal Inn"
+    },
+    {
+      "name": "Red Bricks"
+    },
+    {
+      "name": "Al Rashid Houseboat"
+    },
+    {
+      "name": "Idyll Hotel"
+    },
+    {
+      "name": "Pc Place"
+    },
+    {
+      "name": "Supreme Resorts"
+    },
+    {
+      "name": "Royal Plaza"
+    },
+    {
+      "name": "Aziz Palace Group Of Housboat"
+    },
+    {
+      "name": "Thangzing House"
+    },
+    {
+      "name": "Social Courtyard Spiti"
+    },
+    {
+      "name": "Gulmarg By Own"
+    },
+    {
+      "name": "The Avenue Manali"
+    },
+    {
+      "name": "Nubra House"
+    },
+    {
+      "name": "Snow Pine Pangong"
+    },
+    {
+      "name": "Sojourn Cottage"
+    },
+    {
+      "name": "The Velvet Nest Homestay"
+    },
+    {
+      "name": "Hotel Palazoo"
+    },
+    {
+      "name": "Galmar Guest House"
+    },
+    {
+      "name": "Pangtso Cottages"
+    },
+    {
+      "name": "Leh Ladakh View"
+    },
+    {
+      "name": "Falcon Heights"
+    },
+    {
+      "name": "Padum Paradise"
+    },
+    {
+      "name": "Khan Homestay"
+    },
+    {
+      "name": "Grand Nubra"
+    },
+    {
+      "name": "Vivanta Jammu"
+    },
+    {
+      "name": "Viraj Sarovar"
+    },
+    {
+      "name": "The Nigeen Cottage"
+    },
+    {
+      "name": "Dogra Residency."
+    },
+    {
+      "name": "Jh Bazaz"
+    },
+    {
+      "name": "Hotel Aroma"
+    },
+    {
+      "name": "Sheshnag"
+    },
+    {
+      "name": "North Cliff By Stay Pattern"
+    },
+    {
+      "name": "Hotel Malik"
+    },
+    {
+      "name": "Snow Creek"
+    },
+    {
+      "name": "Lime Stone"
+    },
+    {
+      "name": "Pangong Vista Resort"
+    },
+    {
+      "name": "Grand Dragonn"
+    },
+    {
+      "name": "Star Gaze Inn"
+    },
+    {
+      "name": "Water Front"
+    },
+    {
+      "name": "Elegance In Nigeen"
+    },
+    {
+      "name": "Levelup Heritage Kud"
+    },
+    {
+      "name": "Renzipal Homestay"
+    },
+    {
+      "name": "Watermark"
+    },
+    {
+      "name": "The Bodhi Tree"
+    },
+    {
+      "name": "Sky Lake Cottage"
+    },
+    {
+      "name": "Yum Chen Cottage"
+    },
+    {
+      "name": "Nomad Home Stay"
+    },
+    {
+      "name": "Shangrila Cottage"
+    },
+    {
+      "name": "Ladakh Palace Boutique"
+    },
+    {
+      "name": "Lee Himalayan Cottage"
+    },
+    {
+      "name": "By Own At Panchtarni"
+    },
+    {
+      "name": "Star Of Kashmir"
+    },
+    {
+      "name": "Moon Stone Hotel"
+    },
+    {
+      "name": "Pangong Manor"
+    },
+    {
+      "name": "Hotel Czara Resort"
+    },
+    {
+      "name": "Royal Kagil"
+    },
+    {
+      "name": "The Grand Dragon"
+    },
+    {
+      "name": "Stone Hedge Nubra"
+    },
+    {
+      "name": "The Heaven Kargil"
+    },
+    {
+      "name": "The Creek"
+    },
+    {
+      "name": "The Sipa Ladakh"
+    },
+    {
+      "name": "The Highland Mountain Resort And Spa"
+    },
+    {
+      "name": "Karzok Eco Lounge"
+    },
+    {
+      "name": "The Dunes Boutique"
+    },
+    {
+      "name": "Padma Home Stay"
+    },
+    {
+      "name": "Umlinga Residency"
+    },
+    {
+      "name": "Oasis Retreat Cottage"
+    },
+    {
+      "name": "Ladakh Heaven Hills"
+    },
+    {
+      "name": "La Buddha"
+    },
+    {
+      "name": "White Sands Resort"
+    },
+    {
+      "name": "Pangong Heritage Resort"
+    },
+    {
+      "name": "The Duves Boutique"
+    },
+    {
+      "name": "The Bodhi Tree Hotel"
+    },
+    {
+      "name": "The Hidden Heeven Cottage"
+    },
+    {
+      "name": "Paradise North Camp"
+    },
+    {
+      "name": "Sangla Palace"
+    },
+    {
+      "name": "By Own Pahalgam"
+    },
+    {
+      "name": "Hometour"
+    },
+    {
+      "name": "Bete Guest Hotel"
+    },
+    {
+      "name": "Omasila Padum"
+    },
+    {
+      "name": "Suru Valley Resort"
+    },
+    {
+      "name": "Seader Residency"
+    },
+    {
+      "name": "Sky Camp"
+    },
+    {
+      "name": "Namgyal Vill Nubra"
+    },
+    {
+      "name": "Eco Exotic Leh"
+    },
+    {
+      "name": "Green Land"
+    },
+    {
+      "name": "Hotel Snowland"
+    },
+    {
+      "name": "Kargil By Own"
+    },
+    {
+      "name": "Royal Stay"
+    },
+    {
+      "name": "Safa Cottage"
+    },
+    {
+      "name": "The Cedar Pahalgam"
+    },
+    {
+      "name": "Aqua Resort"
+    },
+    {
+      "name": "Water Vibe Resort"
+    },
+    {
+      "name": "Tavisha River View Orchard Pahalgam"
+    },
+    {
+      "name": "Zeezan Huts And Resorts"
+    },
+    {
+      "name": "Shabnam"
+    },
+    {
+      "name": "Mountain Holidays"
+    },
+    {
+      "name": "Razaak Organic Resort"
+    },
+    {
+      "name": "Hotel Pacific"
+    },
+    {
+      "name": "Paradise Resort"
+    },
+    {
+      "name": "River Vew Orchid"
+    },
+    {
+      "name": "Gyalpo Residency"
+    },
+    {
+      "name": "Lolab Gust House"
+    },
+    {
+      "name": "The Leon Rajbagh"
+    },
+    {
+      "name": "Arabia Villa"
+    },
+    {
+      "name": "Raghunath B Block"
+    },
+    {
+      "name": "Sonamarg By Own"
+    },
+    {
+      "name": "La Sera"
+    },
+    {
+      "name": "Ashok Villah"
+    },
+    {
+      "name": "Al Farhad"
+    },
+    {
+      "name": "Hotel Rega Snow Creek Pahalgam"
+    },
+    {
+      "name": "Imperial Lake View"
+    },
+    {
+      "name": "Lands End Resort"
+    },
+    {
+      "name": "The Ivory"
+    },
+    {
+      "name": "Aab Shore Resort"
+    },
+    {
+      "name": "Rose Land"
+    },
+    {
+      "name": "Mountain Joy"
+    },
+    {
+      "name": "Hotel Samar"
+    },
+    {
+      "name": "7Th Street"
+    },
+    {
+      "name": "Almus Resort"
+    },
+    {
+      "name": "Hotel Rivulet"
+    },
+    {
+      "name": "Vardaan Patnitop Resort"
+    },
+    {
+      "name": "Ashok Villa"
+    },
+    {
+      "name": "Gm Castle"
+    },
+    {
+      "name": "Heaven Heights"
+    },
+    {
+      "name": "Hotel Green Top"
+    },
+    {
+      "name": "Farhad Hotel"
+    },
+    {
+      "name": "Hotel Your Hive Khanyar"
+    },
+    {
+      "name": "Grg Group Of Hotels"
+    },
+    {
+      "name": "Taj Green Resort"
+    },
+    {
+      "name": "The Idyll Pahalgam"
+    },
+    {
+      "name": "Laila Majnu Houseboat"
+    },
+    {
+      "name": "Kamal Cottage"
+    },
+    {
+      "name": "Arbiya Villa"
+    },
+    {
+      "name": "Frosty Hills"
+    },
+    {
+      "name": "Hotel Wazir Palace"
+    },
+    {
+      "name": "Pangong Panorama Resort"
+    },
+    {
+      "name": "Whiete Castle"
+    },
+    {
+      "name": "Dowa Resort"
+    },
+    {
+      "name": "Sea.Hawk Houseboat"
+    },
+    {
+      "name": "The Leh"
+    },
+    {
+      "name": "Hanle House"
+    },
+    {
+      "name": "Pangong By Own"
+    },
+    {
+      "name": "Hotel Golden Moon"
+    },
+    {
+      "name": "Hotel Al-Shemagh"
+    },
+    {
+      "name": "Hotel Heritage Chinar"
+    },
+    {
+      "name": "Devi Gr"
+    },
+    {
+      "name": "Sarovar Premiere"
+    },
+    {
+      "name": "Bhat Residency"
+    },
+    {
+      "name": "Be My Guest"
+    },
+    {
+      "name": "Joo Guest House"
+    },
+    {
+      "name": "Relivent Pahalgam"
+    },
+    {
+      "name": "Clarks Inn"
+    },
+    {
+      "name": "Sikandar Group Of Houseboats"
+    },
+    {
+      "name": "Red Rose"
+    },
+    {
+      "name": "Mountview Houseboat"
+    },
+    {
+      "name": "Aerohome Luxury Stay"
+    },
+    {
+      "name": "New Suzan Houseboat"
+    },
+    {
+      "name": "Hotel Jagdish Residency"
+    },
+    {
+      "name": "Hotel Royalton"
+    },
+    {
+      "name": "Himalayan Regency"
+    },
+    {
+      "name": "Pine Vibe"
+    },
+    {
+      "name": "Holidays In Katra"
+    },
+    {
+      "name": "Kds Resort"
+    },
+    {
+      "name": "Central Point"
+    },
+    {
+      "name": "Al Ma"
+    },
+    {
+      "name": "Sea View , Srinagar"
+    },
+    {
+      "name": "Cider Creek Home Stay"
+    },
+    {
+      "name": "Gulshan Valley, Srinagar"
+    },
+    {
+      "name": "Al Kudoos"
+    },
+    {
+      "name": "Hotel Simba Guest House"
+    },
+    {
+      "name": "Hotel Nissar"
+    },
+    {
+      "name": "The River Shore"
+    },
+    {
+      "name": "Hotel Patnitop By Emt"
+    },
+    {
+      "name": "Karan Resort"
+    },
+    {
+      "name": "Gulmarg Ski Heaven"
+    },
+    {
+      "name": "Zamrud Dal Lake"
+    },
+    {
+      "name": "Mount Square"
+    },
+    {
+      "name": "Hills Heaven"
+    },
+    {
+      "name": "Kpn Reosrt"
+    },
+    {
+      "name": "Kesar Hotel Pahalgam"
+    },
+    {
+      "name": "Shabrose Heritage Houseboats"
+    },
+    {
+      "name": "Baktoo Palace Houseboat"
+    },
+    {
+      "name": "The Karims"
+    },
+    {
+      "name": "Arison Luxury"
+    },
+    {
+      "name": "Hotel Abduz"
+    },
+    {
+      "name": "The Zen"
+    },
+    {
+      "name": "Kargil Height"
+    },
+    {
+      "name": "Peak Side Resort"
+    },
+    {
+      "name": "Mughal Mahal"
+    },
+    {
+      "name": "Amore Inn Home Stay"
+    },
+    {
+      "name": "Hotel Royal Imsar"
+    },
+    {
+      "name": "Pashm Home"
+    },
+    {
+      "name": "Hotel Akbar Dallake"
+    },
+    {
+      "name": "Hotel K.C Residency"
+    },
+    {
+      "name": "Jannat Heritage"
+    },
+    {
+      "name": "Baktoo Inn"
+    },
+    {
+      "name": "Lavish Residency"
+    },
+    {
+      "name": "Valley View"
+    },
+    {
+      "name": "Peacock"
+    },
+    {
+      "name": "Hotel Valinor"
+    },
+    {
+      "name": "Martin Group Of Houseboats"
+    },
+    {
+      "name": "Radisson Collection Hotel & Spa Riverfront"
+    },
+    {
+      "name": "Flying Bird"
+    },
+    {
+      "name": "Alma Resort"
+    },
+    {
+      "name": "Nigeen Resort"
+    },
+    {
+      "name": "Wanbhar Pahalgam"
+    },
+    {
+      "name": "Iceland"
+    },
+    {
+      "name": "Taj Mahal Houseboat"
+    },
+    {
+      "name": "Reshi Heritage Inn"
+    },
+    {
+      "name": "Lidroo Peaks"
+    },
+    {
+      "name": "Luxury Inn, Srinagar"
+    },
+    {
+      "name": "Green Mountain Pahalgamm"
+    },
+    {
+      "name": "The Pahalgam Breeze"
+    },
+    {
+      "name": "Palm Paradise"
+    },
+    {
+      "name": "Northland Residency-"
+    },
+    {
+      "name": "Fortune, Pahalgam By Itc"
+    },
+    {
+      "name": "Golden Crown Group Of Houseboat"
+    },
+    {
+      "name": "Hotel Hidden Leaf"
+    },
+    {
+      "name": "Chinar Residency"
+    },
+    {
+      "name": "Silver Inn"
+    },
+    {
+      "name": "Raddison Gollf"
+    },
+    {
+      "name": "Harmukh Resort"
+    },
+    {
+      "name": "New Life Houseboat"
+    },
+    {
+      "name": "Hotel Shifaf"
+    },
+    {
+      "name": "Peace View Resort"
+    },
+    {
+      "name": "Zulfikar"
+    },
+    {
+      "name": "Bali Palace"
+    },
+    {
+      "name": "Snowland"
+    },
+    {
+      "name": "Sameer Resort , Pahalgam"
+    },
+    {
+      "name": "Hotel Queens Park Inn"
+    },
+    {
+      "name": "Welcome Hotel ,Gulmarg"
+    },
+    {
+      "name": "De Taroob"
+    },
+    {
+      "name": "Peacock Houseboat"
+    },
+    {
+      "name": "Pride Resort Gulmarg"
+    },
+    {
+      "name": "Black Pearl, Pahalgam"
+    },
+    {
+      "name": "Needous"
+    },
+    {
+      "name": "Hotel City Palace"
+    },
+    {
+      "name": "Chtuk Heights"
+    },
+    {
+      "name": "Fresh Wave Resort"
+    },
+    {
+      "name": "Grand Devi"
+    },
+    {
+      "name": "Shiraz Continental"
+    },
+    {
+      "name": "Hotel Seven Season"
+    },
+    {
+      "name": "Bloom Boutique"
+    },
+    {
+      "name": "Ababeel Heights"
+    },
+    {
+      "name": "Water Front Pine ,Pahalgam"
+    },
+    {
+      "name": "Hotel Milan"
+    },
+    {
+      "name": "Kk Continental Hotel"
+    },
+    {
+      "name": "Hotel Riviera"
+    },
+    {
+      "name": "Kolahoi Green Heights , Pahalgam"
+    },
+    {
+      "name": "Hilltop Pahalgam"
+    },
+    {
+      "name": "Lidder Spring"
+    },
+    {
+      "name": "Aksa Resort"
+    },
+    {
+      "name": "Jewel Of Kashmir Houseboat"
+    },
+    {
+      "name": "Serinety Pines"
+    },
+    {
+      "name": "Snow Hill"
+    },
+    {
+      "name": "Khelan Resort Pahalgam"
+    },
+    {
+      "name": "Ramada Encore By Wyndham"
+    },
+    {
+      "name": "The Hermitage"
+    },
+    {
+      "name": "Lemon Tree Sonamarg"
+    },
+    {
+      "name": "Hotel Leena"
+    },
+    {
+      "name": "Shree Palace"
+    },
+    {
+      "name": "Fifth Season Pahalgam"
+    },
+    {
+      "name": "Inshallah Houseboat"
+    },
+    {
+      "name": "Asal Resort Pahalgam"
+    },
+    {
+      "name": "Hotel Baisaran"
+    },
+    {
+      "name": "Asian Park"
+    },
+    {
+      "name": "Hotel Outlook Pahalgam"
+    },
+    {
+      "name": "Radisson Blu"
+    },
+    {
+      "name": "City Hill Resort"
+    },
+    {
+      "name": "Hotel Ahad Residency"
+    },
+    {
+      "name": "Hotel Green Rooms Srinagar"
+    },
+    {
+      "name": "Hotel Royal Milad"
+    },
+    {
+      "name": "Misty Hill Cabins"
+    },
+    {
+      "name": "Sand Dunes"
+    },
+    {
+      "name": "Hidden Leaf Resort"
+    },
+    {
+      "name": "Royal Bhumesh"
+    },
+    {
+      "name": "Wangnoo Enterprises Houseboat"
+    },
+    {
+      "name": "New Gulistan Houseboat"
+    },
+    {
+      "name": "Olive Grove In"
+    },
+    {
+      "name": "Grand Boulevard New Wing"
+    },
+    {
+      "name": "Grand Boulevard Old Heritage Wing"
+    },
+    {
+      "name": "Ok Residency Block C"
+    },
+    {
+      "name": "Six Season Srinagar"
+    },
+    {
+      "name": "Hotel Su Casa"
+    },
+    {
+      "name": "Grand Mir International"
+    },
+    {
+      "name": "Snow Light"
+    },
+    {
+      "name": "Luxury Inn Houseboat"
+    },
+    {
+      "name": "Heritage Inn Houseboat"
+    },
+    {
+      "name": "Hotel Duke"
+    },
+    {
+      "name": "The Naqash Residency"
+    },
+    {
+      "name": "Ramada Encore"
+    },
+    {
+      "name": "The Vale Lodge"
+    },
+    {
+      "name": "De Zojila"
+    },
+    {
+      "name": "Pride Resort"
+    },
+    {
+      "name": "Fluorescence"
+    },
+    {
+      "name": "Sky Lake"
+    },
+    {
+      "name": "Rangyol"
+    },
+    {
+      "name": "Crown Plaza Srinagar"
+    },
+    {
+      "name": "Lemon Tree"
+    },
+    {
+      "name": "By Own-Pahalgam"
+    },
+    {
+      "name": "Shabash Houseboat"
+    },
+    {
+      "name": "Grand Sharan"
+    },
+    {
+      "name": "Doodhpathri Heights"
+    },
+    {
+      "name": "Young Bombay Housboat"
+    },
+    {
+      "name": "Twin Tower Pahalgam"
+    },
+    {
+      "name": "Young Moon Houseboat"
+    },
+    {
+      "name": "Silver Sleek"
+    },
+    {
+      "name": "Pine Palace"
+    },
+    {
+      "name": "Paino Houseboat"
+    },
+    {
+      "name": "Limewood Inn"
+    },
+    {
+      "name": "Maharaja Palace"
+    },
+    {
+      "name": "Nanga Parbat Houseboat"
+    },
+    {
+      "name": "Hotel Taj Residency"
+    },
+    {
+      "name": "G M Castle"
+    },
+    {
+      "name": "Molleys Resort"
+    },
+    {
+      "name": "Ramada By Wyndham Amritsar"
+    },
+    {
+      "name": "Royal Comfort"
+    },
+    {
+      "name": "Doothpathri Hut"
+    },
+    {
+      "name": "Grand Mahal"
+    },
+    {
+      "name": "Radisson Sonamarg"
+    },
+    {
+      "name": "Green Room Resort"
+    },
+    {
+      "name": "By Own - Gulmarg"
+    },
+    {
+      "name": "By Own - Doothpathri"
+    },
+    {
+      "name": "Suroor Houseboat"
+    },
+    {
+      "name": "Spring City"
+    },
+    {
+      "name": "Houseboat Sher-E-Kashmir"
+    },
+    {
+      "name": "Satya Residency"
+    },
+    {
+      "name": "Sikandra Palace Group Of Houseboat"
+    },
+    {
+      "name": "The Frozen Fall Resort"
+    },
+    {
+      "name": "Hotel Sideeq Palace"
+    },
+    {
+      "name": "Wangnoo Sheraton Houseboat"
+    },
+    {
+      "name": "Hotel Woodstock"
+    },
+    {
+      "name": "Ski Hill Resort"
+    },
+    {
+      "name": "Golden Leaf Katra"
+    },
+    {
+      "name": "Faiz Resort"
+    },
+    {
+      "name": "Mountain Meadows"
+    },
+    {
+      "name": "Frozen Fall Resort"
+    },
+    {
+      "name": "Hotel Firdous By Solaire"
+    },
+    {
+      "name": "Ahmed Resort"
+    },
+    {
+      "name": "Seven Hill"
+    },
+    {
+      "name": "Bel Air"
+    },
+    {
+      "name": "Hotel Pandith"
+    },
+    {
+      "name": "Zehgeer"
+    },
+    {
+      "name": "Palazzo Zafferano"
+    },
+    {
+      "name": "Elaf Residency"
+    },
+    {
+      "name": "Sea Hawk Houseboat"
+    },
+    {
+      "name": "Harud Heights Pahalgam"
+    },
+    {
+      "name": "Dilshad Houseboat"
+    },
+    {
+      "name": "Himalyan Hill Resort"
+    },
+    {
+      "name": "Basera Residency"
+    },
+    {
+      "name": "Grand Salween"
+    },
+    {
+      "name": "Ginger Srinagar"
+    },
+    {
+      "name": "Young Shahzad Houseboat"
+    },
+    {
+      "name": "Grand Rayan"
+    },
+    {
+      "name": "Comrade Inn"
+    },
+    {
+      "name": "Hotel Royal Plaza"
+    },
+    {
+      "name": "Treebo Trend Royal Park"
+    },
+    {
+      "name": "Nishat View"
+    },
+    {
+      "name": "Cottages By Mehtab"
+    },
+    {
+      "name": "Hardy Palace Houseboat"
+    },
+    {
+      "name": "Dandoo Heritage Houseboat"
+    },
+    {
+      "name": "Ok Residency"
+    },
+    {
+      "name": "Sea View Hotel"
+    },
+    {
+      "name": "Himalayan Resort"
+    },
+    {
+      "name": "Pahalgam Forest Resort"
+    },
+    {
+      "name": "Sun And Snow"
+    },
+    {
+      "name": "Sher-E-Kashmir Houseboat"
+    },
+    {
+      "name": "The Divine Oak"
+    },
+    {
+      "name": "Villa Cottage"
+    },
+    {
+      "name": "New Golden Flower House Boat"
+    },
+    {
+      "name": "The Royal Kargil"
+    },
+    {
+      "name": "Devi Grand Katra"
+    },
+    {
+      "name": "Ambassdor Houseboat"
+    },
+    {
+      "name": "London Houseboat"
+    },
+    {
+      "name": "Night Eagle"
+    },
+    {
+      "name": "Holiday Inn Houseboat"
+    },
+    {
+      "name": "Katroo Group Of Housebost"
+    },
+    {
+      "name": "Pandith Exotics Hotel"
+    },
+    {
+      "name": "King Fisher Houseboat"
+    },
+    {
+      "name": "Green Ambition"
+    },
+    {
+      "name": "King Of Kashmir Houseboat"
+    },
+    {
+      "name": "Pallas"
+    },
+    {
+      "name": "Hotel D Shamoon"
+    },
+    {
+      "name": "The Merak"
+    },
+    {
+      "name": "Wooden Vibes"
+    },
+    {
+      "name": "The Kargil"
+    },
+    {
+      "name": "The Haven Kargil"
+    },
+    {
+      "name": "Flickerz Inn Premium"
+    },
+    {
+      "name": "Main Street In"
+    },
+    {
+      "name": "Sonmarg Inn"
+    },
+    {
+      "name": "Olive Hotel"
+    },
+    {
+      "name": "Barzam Resort"
+    },
+    {
+      "name": "Su-Casa"
+    },
+    {
+      "name": "New Mavis Houseboat"
+    },
+    {
+      "name": "Hotel Fifth Season Pahalgam"
+    },
+    {
+      "name": "Ov Boutique Hotel"
+    },
+    {
+      "name": "California Houseboat"
+    },
+    {
+      "name": "Asian Park Hotel"
+    },
+    {
+      "name": "Hys Hotel"
+    },
+    {
+      "name": "Golden Meadow"
+    },
+    {
+      "name": "Prince Of Kashmir Houseboat"
+    },
+    {
+      "name": "Eternity By Greenscape"
+    },
+    {
+      "name": "Lecasa"
+    },
+    {
+      "name": "Golden Tulip Hotels"
+    },
+    {
+      "name": "Golden Tulip"
+    },
+    {
+      "name": "Pahalgam Suite"
+    },
+    {
+      "name": "Golden Flower Hb"
+    },
+    {
+      "name": "Hasannaz Enclave"
+    },
+    {
+      "name": "Holiday Inn Pahalgam"
+    },
+    {
+      "name": "Ramada By Wyndham"
+    },
+    {
+      "name": "Grand Habib"
+    },
+    {
+      "name": "Anarkali Premium Houseboat"
+    },
+    {
+      "name": "Anarkali Premium"
+    },
+    {
+      "name": "Grand Cabbana By Levelup"
+    },
+    {
+      "name": "Karan Mahal"
+    },
+    {
+      "name": "Aadams Resort Rafting Pahalgam"
+    },
+    {
+      "name": "Kc Residency"
+    },
+    {
+      "name": "Bali Extension"
+    },
+    {
+      "name": "Valley View Srinagar"
+    },
+    {
+      "name": "Sun And Shade Pahalgam"
+    },
+    {
+      "name": "New Green Hills"
+    },
+    {
+      "name": "Hotel Narayan"
+    },
+    {
+      "name": "Regal Palace"
+    },
+    {
+      "name": "Kashmir Mahal"
+    },
+    {
+      "name": "Six Season"
+    },
+    {
+      "name": "Premier Hotel"
+    },
+    {
+      "name": "Royal Milad"
+    },
+    {
+      "name": "Crown Plaza"
+    },
+    {
+      "name": "Green Star"
+    },
+    {
+      "name": "The Pahalgam Stag"
+    },
+    {
+      "name": "Chinar Houseboat"
+    },
+    {
+      "name": "Malabar Resort Srinagar"
+    },
+    {
+      "name": "Royal Comfort Regency"
+    },
+    {
+      "name": "Volga"
+    },
+    {
+      "name": "Floating Heevan Houseboat"
+    },
+    {
+      "name": "Pahalgam Peaks"
+    },
+    {
+      "name": "Hotel Leo Mir"
+    },
+    {
+      "name": "Dar Rehman"
+    },
+    {
+      "name": "Pahalgam View"
+    },
+    {
+      "name": "New Jacqueline Houseboat"
+    },
+    {
+      "name": "Kashmir Holiday Inn"
+    },
+    {
+      "name": "The Stay Villa"
+    },
+    {
+      "name": "Ahdoos"
+    },
+    {
+      "name": "Sonamarg Palace"
+    },
+    {
+      "name": "New Zealand Housboat"
+    },
+    {
+      "name": "Triden Resort Srinagar"
+    },
+    {
+      "name": "Shabnam Resort"
+    },
+    {
+      "name": "Sky Hill Resort"
+    },
+    {
+      "name": "Sahara Grand Hill"
+    },
+    {
+      "name": "River Walk Resort"
+    },
+    {
+      "name": "Heevan Pahalgam"
+    },
+    {
+      "name": "Royal Hillton Pahalgam"
+    },
+    {
+      "name": "Pine N Peak"
+    },
+    {
+      "name": "Lidder Palace Pahalgam"
+    },
+    {
+      "name": "Golden Residency"
+    },
+    {
+      "name": "Hotel Sparrow Pahalgam"
+    },
+    {
+      "name": "Welcome Residency Shivpora"
+    },
+    {
+      "name": "Thajwas Glacier Hotel"
+    },
+    {
+      "name": "River Wood Srinagar"
+    },
+    {
+      "name": "Mountain Dream Pahalgam"
+    },
+    {
+      "name": "Himalyan Desert Villa Nubra"
+    },
+    {
+      "name": "Fort View Leh"
+    },
+    {
+      "name": "River View Resort"
+    },
+    {
+      "name": "Ragunath Hotel"
+    },
+    {
+      "name": "Premium Houseboat"
+    },
+    {
+      "name": "Hotel Surya"
+    },
+    {
+      "name": "Pine Peak"
+    },
+    {
+      "name": "Pangong Heritage"
+    },
+    {
+      "name": "Wilderness Camp"
+    },
+    {
+      "name": "The Kaal Hotel"
+    },
+    {
+      "name": "Houseboat By Vanda"
+    },
+    {
+      "name": "The Bayt Srinagar"
+    },
+    {
+      "name": "Patnitop Heights By Emt"
+    },
+    {
+      "name": "Eleven Boulvard"
+    },
+    {
+      "name": "Hotel Milad"
+    },
+    {
+      "name": "Peace Resort Pahalgam"
+    },
+    {
+      "name": "Pahalgam Pines"
+    },
+    {
+      "name": "Firdous Hotel"
+    },
+    {
+      "name": "Fiji Group Of Housboat"
+    },
+    {
+      "name": "Senin Evin"
+    },
+    {
+      "name": "Nouvella Residency"
+    },
+    {
+      "name": "Dawn Group Of Houseboat"
+    },
+    {
+      "name": "Alpine Inn"
+    },
+    {
+      "name": "Little Silver In"
+    },
+    {
+      "name": "New Tourist Palace"
+    },
+    {
+      "name": "Royal Arabia"
+    },
+    {
+      "name": "Royal Arbia"
+    },
+    {
+      "name": "The Sarai"
+    },
+    {
+      "name": "Hotel Fimi"
+    },
+    {
+      "name": "The Mallard"
+    },
+    {
+      "name": "Taj Residency"
+    },
+    {
+      "name": "Mandalay Houseboat"
+    },
+    {
+      "name": "Wani Hotels"
+    },
+    {
+      "name": "Stepping Stone"
+    },
+    {
+      "name": "May Queen Houseboat"
+    },
+    {
+      "name": "Chalet Sebuck Throne"
+    },
+    {
+      "name": "Grand Himalya"
+    },
+    {
+      "name": "Pangong Sarai"
+    },
+    {
+      "name": "Hassanz Enclave"
+    },
+    {
+      "name": "Scotland Group Of Houseboats"
+    },
+    {
+      "name": "Hotel Snow Land"
+    },
+    {
+      "name": "Hotel Arco Srinagar"
+    },
+    {
+      "name": "River Front By Stay Patern"
+    },
+    {
+      "name": "Kolahoi Green Heights"
+    },
+    {
+      "name": "The Sapphire"
+    },
+    {
+      "name": "Hotel Triden Srinagar"
+    },
+    {
+      "name": "New Mumta Hotel"
+    },
+    {
+      "name": "Gyalpo Residency Leh"
+    },
+    {
+      "name": "Lake Resort Boutique"
+    },
+    {
+      "name": "Riverine Residence"
+    },
+    {
+      "name": "City Grace"
+    },
+    {
+      "name": "Petal Of Chinar"
+    },
+    {
+      "name": "Hotel Glamour"
+    },
+    {
+      "name": "Solar Residency"
+    },
+    {
+      "name": "Rangyul"
+    },
+    {
+      "name": "Golden Eye"
+    },
+    {
+      "name": "Hotel Mehran"
+    },
+    {
+      "name": "Hotel Paisley Palace"
+    },
+    {
+      "name": "R.I.E Heritage Houseboat"
+    },
+    {
+      "name": "Fifth"
+    },
+    {
+      "name": "Rk Sarovar Portico"
+    },
+    {
+      "name": "Snow King Sonmarg"
+    },
+    {
+      "name": "Posh Villa"
+    },
+    {
+      "name": "Woods Cottage Pahalgam"
+    },
+    {
+      "name": "Mahjong Houseboat"
+    },
+    {
+      "name": "Woods Cottage"
+    },
+    {
+      "name": "Lake Palace"
+    },
+    {
+      "name": "Crown Prince"
+    },
+    {
+      "name": "Chicago Houseboat"
+    },
+    {
+      "name": "Rama Trident"
+    },
+    {
+      "name": "Kashmir Holiday Resort"
+    },
+    {
+      "name": "Elite Recidency"
+    },
+    {
+      "name": "Golden Sarovar Portico"
+    },
+    {
+      "name": "Rio Resort"
+    },
+    {
+      "name": "Zomday"
+    },
+    {
+      "name": "Samaya"
+    },
+    {
+      "name": "Etilar"
+    },
+    {
+      "name": "Grand Welcome Heritage"
+    },
+    {
+      "name": "D Sheikh Resort"
+    },
+    {
+      "name": "Rose Petal"
+    },
+    {
+      "name": "Tranquil Retreat"
+    },
+    {
+      "name": "Hotel Arco Sonmarg"
+    },
+    {
+      "name": "Jorchung"
+    },
+    {
+      "name": "White Heaven Cottage"
+    },
+    {
+      "name": "Town Centre Srinagar"
+    },
+    {
+      "name": "Meena Group Of Houseboat"
+    },
+    {
+      "name": "Hotel Green Srinagar"
+    },
+    {
+      "name": "Home In Paradise"
+    },
+    {
+      "name": "Jf Green Reort"
+    },
+    {
+      "name": "Giggle Resort"
+    },
+    {
+      "name": "Mari Gold"
+    },
+    {
+      "name": "Barzil Resort"
+    },
+    {
+      "name": "Princess Palace"
+    },
+    {
+      "name": "Moonstone"
+    },
+    {
+      "name": "Angels Inn"
+    },
+    {
+      "name": "Moutain Dream"
+    },
+    {
+      "name": "Grey Stone"
+    },
+    {
+      "name": "Marylin Resort"
+    },
+    {
+      "name": "Central Park"
+    },
+    {
+      "name": "River Front Guest House"
+    },
+    {
+      "name": "Hotel Trinetar"
+    },
+    {
+      "name": "Royal Kargil"
+    },
+    {
+      "name": "Mahjong Housebaot"
+    },
+    {
+      "name": "Zabish Cottage Pahalgam"
+    },
+    {
+      "name": "Grand Mamta"
+    },
+    {
+      "name": "Hotel Victory"
+    },
+    {
+      "name": "King Mahal Luxurious Villa"
+    },
+    {
+      "name": "Green Glamping Camp"
+    },
+    {
+      "name": "Mount View Sonmarg"
+    },
+    {
+      "name": "Royal Hayat"
+    },
+    {
+      "name": "Highland Park"
+    },
+    {
+      "name": "New Lucifer Houseboat"
+    },
+    {
+      "name": "Khilona Houseboat"
+    },
+    {
+      "name": "Shabistan Group Of Houseboat"
+    },
+    {
+      "name": "Raj Mahal Houseboat"
+    },
+    {
+      "name": "Golden Crest Houseboat"
+    },
+    {
+      "name": "Anarkali Houseboat"
+    },
+    {
+      "name": "Nancy Houseboat"
+    },
+    {
+      "name": "Canada Houseboat"
+    },
+    {
+      "name": "Jewel Inn Crown Houseboat"
+    },
+    {
+      "name": "Heevan Houseboat"
+    },
+    {
+      "name": "Wangnoo Heritage Houseboat"
+    },
+    {
+      "name": "Gurkha Houseboat"
+    },
+    {
+      "name": "Palace Heights Houseboat"
+    },
+    {
+      "name": "Badyari Palace Houseboat"
+    },
+    {
+      "name": "Swan Houseboat"
+    },
+    {
+      "name": "Calyton Houseboat"
+    },
+    {
+      "name": "Swiss Shalimar Homestay"
+    },
+    {
+      "name": "New Classic Luxury Resort"
+    },
+    {
+      "name": "Green Hills Pahalgam"
+    },
+    {
+      "name": "Hotel Green Leaf Srinagar"
+    },
+    {
+      "name": "Camping"
+    },
+    {
+      "name": "Himalyan Eco Resort Nubra"
+    },
+    {
+      "name": "Kashmir Hilltown Hotel"
+    },
+    {
+      "name": "Hotel Shiv Shakti Katra"
+    },
+    {
+      "name": "Skyview By Empyrean"
+    },
+    {
+      "name": "Harmukh Houseboat"
+    },
+    {
+      "name": "Pine Spring"
+    },
+    {
+      "name": "Young Alzira Houseboat"
+    },
+    {
+      "name": "Saffron Hotel"
+    },
+    {
+      "name": "The Saffron"
+    },
+    {
+      "name": "Hotel Sterling Rajbagh"
+    },
+    {
+      "name": "Zuri Cottage"
+    },
+    {
+      "name": "Yemberzal Hotel"
+    },
+    {
+      "name": "Jubli Heritage"
+    },
+    {
+      "name": "Hotel Taj Inn"
+    },
+    {
+      "name": "Hotel Grand Dolphin"
+    },
+    {
+      "name": "Royal Park Gulmarg"
+    },
+    {
+      "name": "Khyber Houseboat"
+    },
+    {
+      "name": "Frontwater Pine Pahalgam"
+    },
+    {
+      "name": "Holiday Home"
+    },
+    {
+      "name": "Zojila Residency"
+    },
+    {
+      "name": "Katra Continental"
+    },
+    {
+      "name": "Sandfield Guest House Nubra"
+    },
+    {
+      "name": "Royal Holiday"
+    },
+    {
+      "name": "Solomon Heights"
+    },
+    {
+      "name": "Grand Deewan Katra"
+    },
+    {
+      "name": "Royal Savoy Srinagar"
+    },
+    {
+      "name": "Dastaan Houseboat"
+    },
+    {
+      "name": "Fresh Water Resort"
+    },
+    {
+      "name": "Mascot Houseboat"
+    },
+    {
+      "name": "Hotel Water Vibe Pahalgam"
+    },
+    {
+      "name": "Zone By The Park"
+    },
+    {
+      "name": "New River View"
+    },
+    {
+      "name": "Sai Resort Hotel"
+    },
+    {
+      "name": "The Coastal"
+    },
+    {
+      "name": "Four Points By Sheraton"
+    },
+    {
+      "name": "Raddison"
+    },
+    {
+      "name": "Fortune Park"
+    },
+    {
+      "name": "Wangnoo Houseboat"
+    },
+    {
+      "name": "The Loyal Residency Pahalgam"
+    },
+    {
+      "name": "Shuhul Resort Srinagar"
+    },
+    {
+      "name": "Heaven Retreat"
+    },
+    {
+      "name": "Top Erin Houseboat"
+    },
+    {
+      "name": "Grand Bagh Resort"
+    },
+    {
+      "name": "Lupin Gulmarg"
+    },
+    {
+      "name": "Adlife Luxury"
+    },
+    {
+      "name": "Valley Orchid"
+    },
+    {
+      "name": "Peace Villa Pahalgam"
+    },
+    {
+      "name": "Golden Palm"
+    },
+    {
+      "name": "Shambhala Resort"
+    },
+    {
+      "name": "Central Park Srinagar"
+    },
+    {
+      "name": "Sarovar Portico"
+    },
+    {
+      "name": "Hotel Greenz Gulmarg"
+    },
+    {
+      "name": "Ov Boutique"
+    },
+    {
+      "name": "Lala Cottage"
+    },
+    {
+      "name": "Rosewood Sonmarg"
+    },
+    {
+      "name": "Indus Resort"
+    },
+    {
+      "name": "Casa Galwan"
+    },
+    {
+      "name": "Village Walk Keran Valley"
+    },
+    {
+      "name": "Gurkha Hb"
+    },
+    {
+      "name": "Pintail Houseboat"
+    },
+    {
+      "name": "Radisson Golf"
+    },
+    {
+      "name": "Shabnam Group Of Houseboat"
+    },
+    {
+      "name": "Gulshan Palace"
+    },
+    {
+      "name": "Gulshan Resort"
+    },
+    {
+      "name": "Montreal Houseboat"
+    },
+    {
+      "name": "Billionaire Inn Pahalgam"
+    },
+    {
+      "name": "Ramba Palace Pahalgam"
+    },
+    {
+      "name": "Ice Land"
+    },
+    {
+      "name": "Lake Resort Boutique Dallake"
+    },
+    {
+      "name": "Sarwa Cottage"
+    },
+    {
+      "name": "Queens Park"
+    },
+    {
+      "name": "Hamaads Hotel And Resort"
+    },
+    {
+      "name": "Himalyan Homestay Lolab"
+    },
+    {
+      "name": "New Jersey Houseboat"
+    },
+    {
+      "name": "Hotel Classic Pahalgam"
+    },
+    {
+      "name": "Snow View Hotel"
+    },
+    {
+      "name": "Pangong Woods"
+    },
+    {
+      "name": "The Montreal Hotel"
+    },
+    {
+      "name": "Hotel Skittsal Leh"
+    },
+    {
+      "name": "Cozy Cabin"
+    },
+    {
+      "name": "Hotel Chinar Katra"
+    },
+    {
+      "name": "Queen Of Heaven Houseboat"
+    },
+    {
+      "name": "Asal Resort"
+    },
+    {
+      "name": "Roseland Cottage"
+    },
+    {
+      "name": "Paradise Point"
+    },
+    {
+      "name": "Kashmir Inn"
+    },
+    {
+      "name": "Umbrella Housboat"
+    },
+    {
+      "name": "Samson Patnitop"
+    },
+    {
+      "name": "Intermountain Sonmarg"
+    },
+    {
+      "name": "Namra Villa"
+    },
+    {
+      "name": "Rangyul Resort"
+    },
+    {
+      "name": "Royal Hameed"
+    },
+    {
+      "name": "Sunflower Houseboat"
+    },
+    {
+      "name": "Vaishnodevi Heights"
+    },
+    {
+      "name": "Vaishnodevi Heihgts"
+    },
+    {
+      "name": "Katra Residency"
+    },
+    {
+      "name": "Hotel Nehrus"
+    },
+    {
+      "name": "Triden Hotel"
+    },
+    {
+      "name": "Hotel Shabana Palace"
+    },
+    {
+      "name": "Tourist Palace Pahalgam"
+    },
+    {
+      "name": "Pahalgam Blues"
+    },
+    {
+      "name": "Grand Lodge Pangong"
+    },
+    {
+      "name": "Saiii Hotel Katra"
+    },
+    {
+      "name": "Durga Residency"
+    },
+    {
+      "name": "Forest Hill Resort"
+    },
+    {
+      "name": "Katra Orchid"
+    },
+    {
+      "name": "Padshapal Hotel"
+    },
+    {
+      "name": "Golden Palace Pahalgam"
+    },
+    {
+      "name": "Ennco Resort"
+    },
+    {
+      "name": "Grand Kesar"
+    },
+    {
+      "name": "Royal Stay Pahalgam"
+    },
+    {
+      "name": "Chinnar Resort & Spa"
+    },
+    {
+      "name": "Grand Mumtaz Resort Gulmarg"
+    },
+    {
+      "name": "The White House Pahalgam"
+    },
+    {
+      "name": "Forest View"
+    },
+    {
+      "name": "Maharaja Inn Katra"
+    },
+    {
+      "name": "Kareem Residency"
+    },
+    {
+      "name": "Wonder Hill Pahalgam"
+    },
+    {
+      "name": "Aqeeq Towers"
+    },
+    {
+      "name": "New Alexender Houseboat"
+    },
+    {
+      "name": "Primeland Residency"
+    },
+    {
+      "name": "Bliss Retreat"
+    },
+    {
+      "name": "Shalimar Houseboat"
+    },
+    {
+      "name": "Baktoo In Houseboat"
+    },
+    {
+      "name": "Persian Palace Houseboat"
+    },
+    {
+      "name": "New Peony Houseboat"
+    },
+    {
+      "name": "New Mexico Houseboat"
+    },
+    {
+      "name": "Kotroo Palace Houseboat"
+    },
+    {
+      "name": "Royal Star Houseboat"
+    },
+    {
+      "name": "New Rose Marry Houseboat"
+    },
+    {
+      "name": "Lake Victoria Houseboat"
+    },
+    {
+      "name": "The Lalit Grand Palace"
+    },
+    {
+      "name": "Hotel Big Dreams"
+    },
+    {
+      "name": "De Rock Inn"
+    },
+    {
+      "name": "Saboo Retreat"
+    },
+    {
+      "name": "Royal Foot Hill"
+    },
+    {
+      "name": "Royale Comfort"
+    },
+    {
+      "name": "Canada Hb"
+    },
+    {
+      "name": "Star Residency"
+    },
+    {
+      "name": "Kashmir House"
+    },
+    {
+      "name": "Shefaf"
+    },
+    {
+      "name": "New Lucifer Hb"
+    },
+    {
+      "name": "Mountain Square"
+    },
+    {
+      "name": "Hotel Royal Krishna"
+    },
+    {
+      "name": "Firdous Srinagar"
+    },
+    {
+      "name": "Zonepark Jammu"
+    },
+    {
+      "name": "Khilona Hb"
+    },
+    {
+      "name": "Gulsitara G S Residency"
+    },
+    {
+      "name": "Hotel Bloom Jammu"
+    },
+    {
+      "name": "Batra Hotel"
+    },
+    {
+      "name": "Srichan Hotel"
+    },
+    {
+      "name": "Beigh Resort"
+    },
+    {
+      "name": "Raj Mahal Hb"
+    },
+    {
+      "name": "Pahalgam Heights"
+    },
+    {
+      "name": "German Residency"
+    },
+    {
+      "name": "Shabistan Group Of Hb"
+    },
+    {
+      "name": "Grand Alden"
+    },
+    {
+      "name": "The Pangong Hotel"
+    },
+    {
+      "name": "Calyton Hb"
+    },
+    {
+      "name": "Guestline Pahalgam"
+    },
+    {
+      "name": "Golden Heritage"
+    },
+    {
+      "name": "Hotel Mirage"
+    },
+    {
+      "name": "Wangnoo Heritage Hb"
+    },
+    {
+      "name": "Behtareen Resort"
+    },
+    {
+      "name": "Jb Palace Gulmarg"
+    },
+    {
+      "name": "Gulmarg Gateway"
+    },
+    {
+      "name": "Royal Villa Pahalgam"
+    },
+    {
+      "name": "Hotel White Katra"
+    },
+    {
+      "name": "Sheen Woods Resort"
+    },
+    {
+      "name": "Aspire Cottage"
+    },
+    {
+      "name": "Grand Dragon"
+    },
+    {
+      "name": "Paradise Hotel"
+    },
+    {
+      "name": "Shore Square Pahalgam"
+    },
+    {
+      "name": "Grand Mumtaz"
+    },
+    {
+      "name": "City Residency"
+    },
+    {
+      "name": "Village View"
+    },
+    {
+      "name": "Alpine Ridge"
+    },
+    {
+      "name": "Sheenwynds Homestay"
+    },
+    {
+      "name": "Quality Inn Elite"
+    },
+    {
+      "name": "Asia Vaishnodevi"
+    },
+    {
+      "name": "Sabar Resort"
+    },
+    {
+      "name": "Golden Crest Hb"
+    },
+    {
+      "name": "Shahnaaz Group Of Houseboat"
+    },
+    {
+      "name": "Organic Boutique"
+    },
+    {
+      "name": "Frosty Mountain"
+    },
+    {
+      "name": "Ambassador"
+    },
+    {
+      "name": "Echor Asal Resort"
+    },
+    {
+      "name": "Naaz Group Of Houseboats"
+    },
+    {
+      "name": "The Vintage"
+    },
+    {
+      "name": "Posh I Mall"
+    },
+    {
+      "name": "The Merak Luxury"
+    },
+    {
+      "name": "Stone Hedge"
+    },
+    {
+      "name": "Walnut Creek"
+    },
+    {
+      "name": "Calyton"
+    },
+    {
+      "name": "Pr Residency"
+    },
+    {
+      "name": "Walnut Tree"
+    },
+    {
+      "name": "Lee Heritage"
+    },
+    {
+      "name": "Belle Vue Cottages"
+    },
+    {
+      "name": "Woodstock"
+    },
+    {
+      "name": "Fluorescence Gulmarg"
+    },
+    {
+      "name": "Shamyana"
+    },
+    {
+      "name": "Wild Flower Hotel"
+    },
+    {
+      "name": "Paradise Inn"
+    },
+    {
+      "name": "Vikram Hotel"
+    },
+    {
+      "name": "Robusta Retreat"
+    },
+    {
+      "name": "Grand Mala Pahalgam"
+    },
+    {
+      "name": "Al Mehar"
+    },
+    {
+      "name": "The Sapphirre"
+    },
+    {
+      "name": "As Resort"
+    },
+    {
+      "name": "Anarkali Hb"
+    },
+    {
+      "name": "Nancy Hb"
+    },
+    {
+      "name": "Butterfly Houseboat"
+    },
+    {
+      "name": "Crecent Luxury"
+    },
+    {
+      "name": "Leroi Jammu"
+    },
+    {
+      "name": "Lords Inn"
+    },
+    {
+      "name": "Sand Dunes Retreat"
+    },
+    {
+      "name": "Palace Heights Hb"
+    },
+    {
+      "name": "Palace Heights"
+    },
+    {
+      "name": "Vintage"
+    },
+    {
+      "name": "Meadows Gulmarg"
+    },
+    {
+      "name": "Rizq Inn"
+    },
+    {
+      "name": "Radisson Srinagar"
+    },
+    {
+      "name": "River Front Luxury"
+    },
+    {
+      "name": "The Orchard Retreat & Spa"
+    },
+    {
+      "name": "Shelter Heritage"
+    },
+    {
+      "name": "Holiday Inn"
+    },
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "Own"
+    },
+    {
+      "name": "Mountain Peaks Pahalagam"
+    },
+    {
+      "name": "Nasheman"
+    },
+    {
+      "name": "Monarch Group Of Houseboats"
+    },
+    {
+      "name": "Twin Tower"
+    },
+    {
+      "name": "Elegant Resort"
+    },
+    {
+      "name": "Rosewood"
+    },
+    {
+      "name": "Oriental Mansion"
+    },
+    {
+      "name": "Royal Cottage"
+    },
+    {
+      "name": "Jamal Resort"
+    },
+    {
+      "name": "Kalu Palace"
+    },
+    {
+      "name": "Samson"
+    },
+    {
+      "name": "Green Valley"
+    },
+    {
+      "name": "Hamdard Resort"
+    },
+    {
+      "name": "Park Plaza"
+    },
+    {
+      "name": "Swan Hb"
+    },
+    {
+      "name": "Hayat Recidency"
+    },
+    {
+      "name": "Al-Mehar"
+    },
+    {
+      "name": "Royal Castle"
+    },
+    {
+      "name": "New Tulip Resort"
+    },
+    {
+      "name": "Namrose Sonmarg"
+    },
+    {
+      "name": "New Rose Marry"
+    },
+    {
+      "name": "The Wood Stay"
+    },
+    {
+      "name": "Wood Venture"
+    },
+    {
+      "name": "Mount View"
+    },
+    {
+      "name": "Country Side"
+    },
+    {
+      "name": "Dogra Residency"
+    },
+    {
+      "name": "Etiler"
+    },
+    {
+      "name": "Meridien"
+    },
+    {
+      "name": "Hilltop"
+    },
+    {
+      "name": "Ahmed Residency"
+    },
+    {
+      "name": "The Chinar Resort And Spa"
+    },
+    {
+      "name": "Royal Tirith"
+    },
+    {
+      "name": "Riverside Resort Inn"
+    },
+    {
+      "name": "Batra"
+    },
+    {
+      "name": "Jagdamba"
+    },
+    {
+      "name": "Royal Naqash Residency"
+    },
+    {
+      "name": "Vista Pahalgam"
+    },
+    {
+      "name": "Harco"
+    },
+    {
+      "name": "Aabshar"
+    },
+    {
+      "name": "Aksa"
+    },
+    {
+      "name": "Welcome Dal Lake"
+    },
+    {
+      "name": "Kolahoi Green Resort"
+    },
+    {
+      "name": "Eden Resort And Spa"
+    },
+    {
+      "name": "Zaffar Houseboat"
+    },
+    {
+      "name": "Gulmarg Resort"
+    },
+    {
+      "name": "Gulmarg In"
+    },
+    {
+      "name": "Taranant Family Room"
+    },
+    {
+      "name": "Luxury Height"
+    },
+    {
+      "name": "Mughal Resort"
+    },
+    {
+      "name": "Doogra Residency"
+    },
+    {
+      "name": "Taj Vivanta"
+    },
+    {
+      "name": "Khyber"
+    },
+    {
+      "name": "Hayat Residency"
+    },
+    {
+      "name": "Sheen Woods"
+    },
+    {
+      "name": "In Sha Allah Hb"
+    },
+    {
+      "name": "Meerz"
+    },
+    {
+      "name": "Sparrow"
+    },
+    {
+      "name": "Taranant"
+    },
+    {
+      "name": "Lidder Resort"
+    },
+    {
+      "name": "Lake Victoria"
+    },
+    {
+      "name": "Spice"
+    },
+    {
+      "name": "Rah Bagh"
+    },
+    {
+      "name": "Baktoo In"
+    },
+    {
+      "name": "Seven Pahalgam"
+    },
+    {
+      "name": "Royal Spring"
+    },
+    {
+      "name": "Clark Inn"
+    },
+    {
+      "name": "Green Park"
+    },
+    {
+      "name": "Fantacy Houseboat"
+    },
+    {
+      "name": "Lemmon Tree"
+    },
+    {
+      "name": "Asia Veshno Devi"
+    },
+    {
+      "name": "Veshno Devi Hieghts"
+    },
+    {
+      "name": "Hillside Resort N Spa"
+    },
+    {
+      "name": "Paradise Retreat"
+    },
+    {
+      "name": "Jannat"
+    },
+    {
+      "name": "Alain"
+    },
+    {
+      "name": "Marigold"
+    },
+    {
+      "name": "Nirvana"
+    },
+    {
+      "name": "Gulmargg House"
+    },
+    {
+      "name": "Wangnoo Sheriton"
+    },
+    {
+      "name": "Shifaf"
+    },
+    {
+      "name": "Ambasdor"
+    },
+    {
+      "name": "Heevan"
+    },
+    {
+      "name": "Fortune Resort Heevan"
+    },
+    {
+      "name": "Heevan Retreat"
+    },
+    {
+      "name": "Sonamarg In"
+    },
+    {
+      "name": "Savera In"
+    },
+    {
+      "name": "Royal Star"
+    },
+    {
+      "name": "Rozan Jai"
+    },
+    {
+      "name": "Golden Recidency"
+    },
+    {
+      "name": "The Residency"
+    },
+    {
+      "name": "Persian Palace"
+    },
+    {
+      "name": "New Jacqueline"
+    },
+    {
+      "name": "Royal Mansion"
+    },
+    {
+      "name": "Baddar Resort"
+    },
+    {
+      "name": "Divine Inn"
+    },
+    {
+      "name": "New Time Star"
+    },
+    {
+      "name": "Yasmeen Resort"
+    },
+    {
+      "name": "Glacier Heights"
+    },
+    {
+      "name": "Affarwat"
+    },
+    {
+      "name": "River Palm"
+    },
+    {
+      "name": "Diamond Star"
+    },
+    {
+      "name": "Kaka Palace"
+    },
+    {
+      "name": "Mannat Resorts"
+    },
+    {
+      "name": "Shalimar"
+    },
+    {
+      "name": "Villagio"
+    },
+    {
+      "name": "Grand Zamin"
+    },
+    {
+      "name": "Golden Bees"
+    },
+    {
+      "name": "Shaw 11"
+    },
+    {
+      "name": "Harmukh Hb"
+    },
+    {
+      "name": "Dolphin"
+    },
+    {
+      "name": "Grand Lords"
+    },
+    {
+      "name": "Peal Contiental"
+    },
+    {
+      "name": "Pearl Continental"
+    },
+    {
+      "name": "Apple Tree"
+    },
+    {
+      "name": "Blossom"
+    },
+    {
+      "name": "Zahgeer"
+    },
+    {
+      "name": "Raghunath"
+    },
+    {
+      "name": "Zaryab"
+    },
+    {
+      "name": "Leeroy"
+    },
+    {
+      "name": "Village Walk"
+    },
+    {
+      "name": "Imperial Resorts"
+    },
+    {
+      "name": "Rah Villas"
+    },
+    {
+      "name": "Poashwan"
+    },
+    {
+      "name": "Signature"
+    },
+    {
+      "name": "Grand Hill View"
+    },
+    {
+      "name": "Marina"
+    },
+    {
+      "name": "Mama Palace"
+    },
+    {
+      "name": "Gulmarg Woods"
+    },
+    {
+      "name": "Country Inn"
+    },
+    {
+      "name": "Shaw Inn"
+    },
+    {
+      "name": "Kolahi Green Heights"
+    },
+    {
+      "name": "Khaleel Palace"
+    },
+    {
+      "name": "Heaven"
+    },
+    {
+      "name": "Young Baktoo"
+    },
+    {
+      "name": "Deluxe Houseboat"
+    },
+    {
+      "name": "New Mexico"
+    },
+    {
+      "name": "Heevan Hb"
+    },
+    {
+      "name": "New Peone Hb"
+    },
+    {
+      "name": "Akbar Houseboat"
+    },
+    {
+      "name": "Kotroo Palace"
+    },
+    {
+      "name": "Luicifer Hb"
+    },
+    {
+      "name": "Badyari Palace Hb"
+    },
+    {
+      "name": "Wangnoo Hb"
+    },
+    {
+      "name": "Jewel Inn Crown Hb"
+    },
+    {
+      "name": "Devi Grand"
+    },
+    {
+      "name": "Hotel Anurag"
+    },
+    {
+      "name": "Urbann Inn"
+    },
+    {
+      "name": "Ad Life"
+    },
+    {
+      "name": "Apple Orchid & Spa"
+    },
+    {
+      "name": "Ash Vale"
+    },
+    {
+      "name": "Four Point By Sherton"
+    },
+    {
+      "name": "Four Season"
+    },
+    {
+      "name": "Golden Sands"
+    },
+    {
+      "name": "Green Rooms"
+    },
+    {
+      "name": "Gurcoo Residency"
+    },
+    {
+      "name": "Heritage Luxury"
+    },
+    {
+      "name": "Hyde Park In"
+    },
+    {
+      "name": "Itc Heaven"
+    },
+    {
+      "name": "K28Inn"
+    },
+    {
+      "name": "K2Inn"
+    },
+    {
+      "name": "Lake Avenue"
+    },
+    {
+      "name": "Metropolis"
+    },
+    {
+      "name": "Namrose"
+    },
+    {
+      "name": "Palm Spring"
+    },
+    {
+      "name": "Royal Heritage"
+    },
+    {
+      "name": "Rose Tetal"
+    },
+    {
+      "name": "Royal Batoo"
+    },
+    {
+      "name": "Sejour Luxury"
+    },
+    {
+      "name": "Snow Land"
+    },
+    {
+      "name": "The Dewaan"
+    },
+    {
+      "name": "The Kabo"
+    },
+    {
+      "name": "Vilasta"
+    },
+    {
+      "name": "Fortune By Itc"
+    },
+    {
+      "name": "Green Orchid"
+    },
+    {
+      "name": "Green Heights"
+    },
+    {
+      "name": "River Fro7Nt"
+    },
+    {
+      "name": "Hillton"
+    },
+    {
+      "name": "The Regency"
+    },
+    {
+      "name": "Baisaran"
+    },
+    {
+      "name": "Heavan Pahalgam"
+    },
+    {
+      "name": "Castle Rock"
+    },
+    {
+      "name": "Bombay Palace"
+    },
+    {
+      "name": "Pahalgam Retreat"
+    },
+    {
+      "name": "Himalayan Hill Resort"
+    },
+    {
+      "name": "Home 2"
+    },
+    {
+      "name": "Summer Palace"
+    },
+    {
+      "name": "Blue Whale"
+    },
+    {
+      "name": "Woods Resort"
+    },
+    {
+      "name": "Lidder View Resort"
+    },
+    {
+      "name": "Pahalgam Guest Line"
+    },
+    {
+      "name": "Sun & Shades"
+    },
+    {
+      "name": "Valley Resort"
+    }
+  ]
+}
