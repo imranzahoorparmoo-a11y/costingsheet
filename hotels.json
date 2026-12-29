@@ -1,0 +1,20 @@
+{
+  "hotels": [
+    {
+      "name": "Hotel Snow Valley",
+      "city": "Manali"
+    },
+    {
+      "name": "Hotel Grand Dragon",
+      "city": "Leh"
+    },
+    {
+      "name": "Hotel Lake View",
+      "city": "Srinagar"
+    },
+    {
+      "name": "Hotel Mountain Pearl",
+      "city": "Gulmarg"
+    }
+  ]
+}

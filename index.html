@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TravelCost — Costing Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- App icon / installable-app metadata -->
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#154B4A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TravelCost">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+  :root{
+    --paper:#F7F5F0;
+    --surface:#FFFFFF;
+    --ink:#1B2B31;
+    --ink-soft:#5B6B71;
+    --line:#E3DFD5;
+    --line-strong:#C9C3B4;
+    --teal:#154B4A;
+    --teal-deep:#0E3736;
+    --sand:#B8863B;
+    --sand-soft:#F1E4CC;
+    --danger:#B23A2E;
+    --radius:10px;
+    --mono:'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+    --sans:'IBM Plex Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --display:'Space Grotesk', 'IBM Plex Sans', sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.5;}
+  ::selection{background:var(--sand-soft);}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    background:var(--teal);color:#F3EFE4;
+    padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    border-bottom:3px solid var(--teal-deep);
+  }
+  .brand{display:flex;align-items:baseline;gap:8px;}
+  .brand .mark{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:.2px;}
+  .brand .sub{font-size:11px;color:#BFD6D3;font-family:var(--mono);letter-spacing:.5px;text-transform:uppercase;}
+  .topbar-actions{display:flex;gap:8px;align-items:center;}
+  .icon-btn{
+    background:transparent;border:1px solid rgba(243,239,228,.35);color:#F3EFE4;
+    width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+    cursor:pointer;transition:background .15s;
+  }
+  .icon-btn:hover{background:rgba(243,239,228,.12);}
+  .btn{
+    font-family:var(--sans);font-weight:600;font-size:13px;border-radius:8px;border:none;
+    padding:9px 16px;cursor:pointer;transition:opacity .15s, transform .1s;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--sand);color:#2B1E08;}
+  .btn-primary:hover{opacity:.9;}
+  .btn-ghost{background:transparent;border:1px solid rgba(243,239,228,.35);color:#F3EFE4;}
+  .btn-ghost:hover{background:rgba(243,239,228,.12);}
+
+  /* ---------- Layout ---------- */
+  .shell{max-width:980px;margin:0 auto;padding:24px 20px 140px;}
+
+  .quote-meta{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 18px;margin-bottom:22px;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;
+  }
+  .field{display:flex;flex-direction:column;gap:5px;}
+  .field label{font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-soft);font-weight:600;}
+  .field input, .field select{
+    border:1px solid var(--line);border-radius:6px;padding:7px 9px;font-family:var(--sans);font-size:13.5px;
+    background:var(--paper);color:var(--ink);
+  }
+  .field input:focus, .field select:focus{outline:none;border-color:var(--teal);background:#fff;}
+
+  /* ---------- Section ---------- */
+  .section{margin-bottom:26px;scroll-margin-top:70px;}
+  .section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .num-badge{
+    font-family:var(--mono);font-weight:600;font-size:13px;color:var(--teal);
+    width:26px;height:26px;border:1.5px solid var(--teal);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;flex:none;
+  }
+  .section-head h2{font-family:var(--display);font-size:17px;margin:0;font-weight:600;}
+  .section-head .hint{font-size:12px;color:var(--ink-soft);margin-left:auto;}
+
+  .block{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;margin-bottom:12px;
+  }
+  .block-title-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+  .block-title-row input.name-input{
+    font-family:var(--display);font-weight:600;font-size:14.5px;border:none;border-bottom:1.5px dashed var(--line-strong);
+    background:transparent;padding:2px 2px 4px;flex:1;color:var(--ink);
+  }
+  .block-title-row input.name-input:focus{outline:none;border-bottom-color:var(--teal);}
+  .remove-btn{
+    background:transparent;border:none;color:var(--ink-soft);cursor:pointer;font-size:16px;line-height:1;
+    padding:4px 6px;border-radius:6px;
+  }
+  .remove-btn:hover{background:#F3E4E0;color:var(--danger);}
+
+  .item-row{display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap;}
+  .row-select, .row-input{
+    border:1px solid var(--line);border-radius:6px;padding:7px 9px;font-family:var(--sans);font-size:13px;
+    background:var(--paper);color:var(--ink);
+  }
+  .row-select:focus, .row-input:focus{outline:none;border-color:var(--teal);background:#fff;}
+  .row-select{flex:1 1 130px;}
+  .row-input.label-input{flex:1 1 140px;}
+  .row-input.label-input[readonly]{background:var(--paper);color:var(--ink-soft);cursor:default;}
+  .label-fixed-spacer{border-color:transparent;background:transparent;display:block;}
+  .row-input.narrow{flex:0 0 64px;}
+  .item-row .amount-display{flex:0 0 90px;font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--teal-deep);text-align:right;}
+  .item-row-header{display:flex;gap:8px;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink-soft);margin-bottom:4px;}
+  .item-row-header span:nth-child(1){flex:1 1 130px;}
+  .item-row-header span:nth-child(2){flex:0 0 64px;}
+  .item-row-header span:nth-child(3){flex:0 0 64px;}
+  .item-row-header span:nth-child(4){flex:0 0 90px;text-align:right;}
+  .hotel-dates-row{display:grid;grid-template-columns:1fr 1fr 92px;gap:10px;margin-bottom:10px;max-width:460px;}
+  .pax-row{display:flex;gap:8px;}
+  .pax-row input{flex:1;min-width:0;}
+  .auto-note{font-size:11.5px;font-weight:600;color:var(--teal-deep);min-height:14px;margin-top:3px;}
+  .pn-toggle{flex:0 0 46px;display:inline-flex;align-items:center;justify-content:center;gap:3px;font-size:11px;color:var(--ink-soft);cursor:pointer;white-space:nowrap;}
+  .pn-toggle input{width:15px;height:15px;accent-color:var(--teal);cursor:pointer;margin:0;}
+  .nights-note{font-size:11px;color:var(--ink-soft);font-family:var(--sans);}
+  .item-row-header.has-pn span:nth-child(4){flex:0 0 46px;text-align:center;}
+  .item-row-header.has-pn span:nth-child(5){flex:0 0 90px;text-align:right;}
+  .field input.auto-field{background:rgba(21,75,74,.07);font-weight:600;color:var(--teal-deep);cursor:default;}
+  .optional-tag{text-transform:none;font-weight:400;color:var(--ink-soft);letter-spacing:0;font-size:9.5px;}
+
+  .row-line{display:flex;gap:8px;align-items:center;margin-bottom:8px;}
+  .row-line .field{flex:1;}
+  .row-line .field.narrow{flex:0 0 90px;}
+  .row-line .amount-display{
+    font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--teal-deep);
+    min-width:96px;text-align:right;padding-right:4px;
+  }
+
+  .add-link{
+    background:transparent;border:1px dashed var(--line-strong);color:var(--teal);
+    font-family:var(--sans);font-weight:600;font-size:12.5px;border-radius:8px;
+    padding:8px 12px;cursor:pointer;width:100%;text-align:left;
+    display:flex;align-items:center;gap:6px;
+  }
+  .add-link:hover{background:var(--sand-soft);border-color:var(--sand);}
+
+  .block-total{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:10px;margin-top:6px;border-top:1px dashed var(--line-strong);
+    font-family:var(--mono);font-size:13px;color:var(--ink-soft);
+  }
+  .block-total b{color:var(--teal-deep);font-size:14.5px;}
+
+  .section-total-card{
+    background:var(--teal);color:#F3EFE4;border-radius:var(--radius);
+    padding:12px 18px;display:flex;justify-content:space-between;align-items:center;
+    font-family:var(--display);
+  }
+  .section-total-card .label{font-size:13px;letter-spacing:.3px;}
+  .section-total-card .amt{font-family:var(--mono);font-size:19px;font-weight:600;}
+
+  /* ---------- Grand total / profit ---------- */
+  .summary-block{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  }
+  .preview-cta{
+    background:var(--sand-soft);border:1.5px dashed var(--sand);border-radius:var(--radius);padding:18px 20px;margin-top:4px;
+  }
+  .preview-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+  .preview-cta-title{font-family:var(--display);font-weight:600;font-size:15px;color:var(--teal-deep);}
+  .preview-cta-sub{font-size:12.5px;color:var(--ink-soft);margin-top:2px;}
+  .summary-line{display:flex;justify-content:space-between;padding:7px 0;font-size:13.5px;}
+  .summary-line span:first-child{color:var(--ink-soft);}
+  .summary-line span:last-child{font-family:var(--mono);font-weight:600;}
+  .summary-divider{border:none;border-top:1px dashed var(--line-strong);margin:8px 0;}
+
+  .profit-controls{display:flex;gap:10px;align-items:end;margin:14px 0;flex-wrap:wrap;}
+  .toggle-group{display:flex;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;}
+  .toggle-group button{
+    background:var(--paper);border:none;padding:8px 14px;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--ink-soft);
+  }
+  .toggle-group button.active{background:var(--teal);color:#F3EFE4;}
+
+  .final-total-stub{
+    margin-top:16px;border:1.5px solid var(--teal);border-radius:var(--radius);
+    background:linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
+    color:#F3EFE4;padding:18px 20px;position:relative;overflow:hidden;
+    background-image:
+      radial-gradient(circle at 0 50%, var(--paper) 6px, transparent 7px),
+      radial-gradient(circle at 100% 50%, var(--paper) 6px, transparent 7px);
+    background-position: left 165px top, right 165px top;
+    background-repeat:no-repeat;
+  }
+  .final-total-stub::before{
+    content:"";position:absolute;left:172px;top:0;bottom:0;width:0;
+    border-left:1.5px dashed rgba(243,239,228,.4);
+  }
+  .final-total-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .final-total-inner .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:#BFD6D3;}
+  .final-total-inner .big{font-family:var(--display);font-size:28px;font-weight:700;}
+  .final-total-inner .stub-right{padding-left:18px;text-align:right;}
+
+  /* ---------- Floating summary bar ---------- */
+  .float-bar{
+    position:fixed;bottom:0;left:0;right:0;z-index:50;
+    background:var(--surface);border-top:1px solid var(--line);
+    box-shadow:0 -4px 16px rgba(20,30,30,.08);
+    padding:10px 20px;display:flex;justify-content:center;
+  }
+  .float-bar-inner{
+    max-width:940px;width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+  }
+  .float-stat{display:flex;flex-direction:column;gap:1px;}
+  .float-stat .l{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-soft);}
+  .float-stat .v{font-family:var(--mono);font-weight:600;font-size:15px;color:var(--teal-deep);}
+  .float-stat.final .v{color:var(--sand);font-size:18px;}
+
+  /* ---------- Settings modal ---------- */
+  .modal-overlay{
+    position:fixed;inset:0;background:rgba(20,30,30,.45);z-index:100;
+    display:flex;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal{
+    background:var(--surface);border-radius:var(--radius);max-width:480px;width:100%;
+    max-height:88vh;overflow-y:auto;padding:22px 24px;
+  }
+  .modal h3{font-family:var(--display);margin:0 0 4px;font-size:17px;}
+  .modal .modal-sub{font-size:12.5px;color:var(--ink-soft);margin-bottom:16px;}
+  .modal .field{margin-bottom:12px;}
+  .modal-footer{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;}
+
+  .btn-outline{background:transparent;border:1px solid var(--line-strong);color:var(--ink);}
+  .btn-outline:hover{background:var(--paper);}
+  .checkbox-row{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:13px;}
+
+  .saved-item{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;
+    border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;
+  }
+  .saved-item .info .name{font-family:var(--display);font-weight:600;font-size:13.5px;}
+  .saved-item .info .meta{font-size:11px;color:var(--ink-soft);margin-top:2px;font-family:var(--mono);}
+  .saved-item .actions{display:flex;gap:6px;flex:none;}
+  .saved-item .actions button{
+    font-size:12px;font-weight:600;border-radius:6px;padding:6px 10px;cursor:pointer;border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);
+  }
+  .saved-item .actions button.load{background:var(--teal);color:#F3EFE4;border-color:var(--teal);}
+  .saved-item .actions button.del{color:var(--danger);}
+  .empty-note{font-size:12.5px;color:var(--ink-soft);padding:10px 0;}
+
+  /* ---------- Print document styles (also reused in the print tab) ---------- */
+  .doc{
+    background:#fff;color:#1B2B31;font-family:var(--sans);padding:36px 40px;
+  }
+  .doc-header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--teal);padding-bottom:14px;margin-bottom:18px;}
+  .doc-company .cname{font-family:var(--display);font-size:20px;font-weight:700;color:var(--teal-deep);}
+  .doc-company .ctag{font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+  .doc-company .ccontact{font-size:11px;color:var(--ink-soft);margin-top:6px;line-height:1.5;}
+  .doc-meta{text-align:right;font-size:11.5px;color:var(--ink-soft);}
+  .doc-meta .qtitle{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--teal);font-weight:600;}
+  .doc-client{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 14px;margin-bottom:20px;font-size:12px;}
+  .doc-client div span{display:block;color:var(--ink-soft);font-size:10px;text-transform:uppercase;letter-spacing:.4px;}
+  .doc-section-title{
+    font-family:var(--display);font-weight:600;font-size:13px;color:var(--teal-deep);
+    margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line);
+  }
+  table.doc-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:6px;}
+  table.doc-table th{
+    text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink-soft);
+    padding:5px 6px;border-bottom:1px solid var(--line-strong);
+  }
+  table.doc-table td{padding:6px 6px;border-bottom:1px solid var(--line);}
+  table.doc-table td.num, table.doc-table th.num{text-align:right;font-family:var(--mono);}
+  .doc-subtotal-row td{font-weight:600;border-top:1px solid var(--line-strong);border-bottom:none;font-family:var(--mono);}
+  .doc-summary{margin-top:22px;display:flex;justify-content:flex-end;}
+  .doc-summary-box{width:280px;}
+  .doc-summary-line{display:flex;justify-content:space-between;font-size:12.5px;padding:5px 0;}
+  .doc-summary-line.total{border-top:2px solid var(--teal);margin-top:6px;padding-top:10px;font-size:16px;font-weight:700;color:var(--teal-deep);}
+  .doc-footer{margin-top:34px;padding-top:12px;border-top:1px solid var(--line);font-size:10.5px;color:var(--ink-soft);}
+
+  @media (max-width: 640px){
+    .item-row .amount-display{flex:0 0 100%;text-align:left;order:5;padding-top:2px;}
+    .item-row-header{display:none;}
+    .row-line{flex-wrap:wrap;}
+    .doc{padding:22px 18px;}
+    .doc-client{grid-template-columns:1fr 1fr;}
+
+    .topbar{flex-wrap:wrap;padding:10px 14px;row-gap:8px;}
+    .topbar-actions{flex-wrap:wrap;gap:6px;width:100%;justify-content:flex-start;}
+    .topbar-actions .btn{padding:7px 10px;font-size:12px;}
+    .topbar-actions .icon-btn{width:32px;height:32px;}
+
+    .shell{padding:16px 14px 130px;}
+    .quote-meta{grid-template-columns:1fr 1fr;padding:14px;gap:10px;}
+
+    .section-head{flex-wrap:wrap;row-gap:4px;}
+    .section-head .hint{margin-left:0;flex-basis:100%;}
+
+    .block{padding:12px 12px;}
+    .row-select{flex:1 1 105px;}
+    .row-input.narrow{flex:0 0 58px;font-size:13px;}
+
+    .float-bar{padding:8px 12px;}
+    .float-stat .v{font-size:13px;}
+    .float-stat.final .v{font-size:16px;}
+
+    .modal{padding:18px 16px;}
+    .preview-cta-inner{flex-direction:column;align-items:flex-start;}
+  }
+
+  @media (max-width: 420px){
+    .hotel-dates-row{grid-template-columns:1fr;max-width:none;}
+    .quote-meta{grid-template-columns:1fr;}
+    .row-select{flex:1 1 90px;font-size:12.5px;}
+    .row-input.narrow{flex:0 0 50px;}
+    .final-total-inner .big{font-size:22px;}
+  }
+
+
+  /* ============================================================
+     GLASSMORPHISM THEME — frosted translucent panels over a soft
+     gradient backdrop. Layered on top of the base styles above.
+     ============================================================ */
+  :root{
+    --glass-bg:rgba(255,255,255,.46);
+    --glass-bg-strong:rgba(255,255,255,.62);
+    --glass-border:rgba(255,255,255,.72);
+    --glass-shadow:0 8px 32px rgba(14,55,54,.14), inset 0 1px 0 rgba(255,255,255,.65);
+    --glass-blur:blur(18px) saturate(165%);
+    --field-bg:rgba(255,255,255,.55);
+    --field-border:rgba(21,75,74,.20);
+  }
+  body{background:#E8F1EE;min-height:100vh;}
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(760px 560px at 6% 2%, rgba(21,75,74,.42), transparent 62%),
+      radial-gradient(680px 520px at 100% 10%, rgba(184,134,59,.38), transparent 62%),
+      radial-gradient(820px 640px at 55% 102%, rgba(86,168,158,.40), transparent 62%),
+      linear-gradient(160deg, #E6F0EC 0%, #F3EEE3 100%);
+  }
+
+  /* top bar */
+  .topbar{
+    background:rgba(21,75,74,.72);
+    -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+    border-bottom:1px solid rgba(255,255,255,.28);
+    box-shadow:0 6px 24px rgba(14,55,54,.18);
+  }
+  .icon-btn, .btn-ghost{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.34);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  }
+  .icon-btn:hover, .btn-ghost:hover{background:rgba(255,255,255,.22);}
+  .btn-primary{
+    background:linear-gradient(135deg, rgba(210,160,78,.96), rgba(184,134,59,.96));
+    box-shadow:0 4px 14px rgba(184,134,59,.38), inset 0 1px 0 rgba(255,255,255,.4);
+  }
+
+  /* glass panels */
+  .quote-meta, .block, .summary-block, .saved-item, .modal, .preview-cta{
+    background:var(--glass-bg);
+    -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+    border:1px solid var(--glass-border);
+    box-shadow:var(--glass-shadow);
+    border-radius:16px;
+  }
+  .preview-cta{background:rgba(241,228,204,.5);border:1.5px dashed rgba(184,134,59,.7);}
+  .saved-item{border-radius:12px;box-shadow:0 4px 16px rgba(14,55,54,.10), inset 0 1px 0 rgba(255,255,255,.6);}
+
+  /* inputs sit on glass too */
+  .field input, .field select, .row-select, .row-input{
+    background:var(--field-bg);border:1px solid var(--field-border);
+    -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+    border-radius:9px;
+  }
+  .field input:focus, .field select:focus, .row-select:focus, .row-input:focus{
+    background:rgba(255,255,255,.85);border-color:var(--teal);
+    box-shadow:0 0 0 3px rgba(21,75,74,.14);
+  }
+  .block-title-row input.name-input{background:transparent;border-bottom:1.5px dashed rgba(21,75,74,.35);}
+  .add-link{
+    background:rgba(255,255,255,.28);border:1px dashed rgba(21,75,74,.38);border-radius:10px;
+  }
+  .add-link:hover{background:rgba(241,228,204,.65);border-color:var(--sand);}
+  .remove-btn:hover{background:rgba(178,58,46,.14);}
+  .block-total, .summary-divider{border-color:rgba(21,75,74,.28);}
+  .btn-outline{background:rgba(255,255,255,.4);border:1px solid rgba(21,75,74,.25);}
+  .btn-outline:hover{background:rgba(255,255,255,.7);}
+  .toggle-group{background:rgba(255,255,255,.4);border:1px solid rgba(21,75,74,.25);border-radius:10px;}
+  .toggle-group button{background:transparent;}
+  .toggle-group button.active{background:rgba(21,75,74,.88);}
+  .num-badge{background:rgba(255,255,255,.55);border-color:rgba(21,75,74,.7);box-shadow:0 2px 8px rgba(14,55,54,.12);}
+  .saved-item .actions button{background:rgba(255,255,255,.55);border-color:rgba(21,75,74,.25);}
+
+  /* section totals + final stub: tinted glass */
+  .section-total-card{
+    background:linear-gradient(135deg, rgba(21,75,74,.82), rgba(14,55,54,.82));
+    -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+    border:1px solid rgba(255,255,255,.28);border-radius:16px;
+    box-shadow:0 8px 28px rgba(14,55,54,.22), inset 0 1px 0 rgba(255,255,255,.3);
+  }
+  .final-total-stub{
+    background-image:none;
+    background:linear-gradient(135deg, rgba(21,75,74,.86), rgba(14,55,54,.86));
+    -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+    border:1px solid rgba(255,255,255,.3);border-radius:16px;
+    box-shadow:0 10px 34px rgba(14,55,54,.26), inset 0 1px 0 rgba(255,255,255,.32);
+  }
+
+  /* floating bar */
+  .float-bar{
+    background:rgba(255,255,255,.55);
+    -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+    border-top:1px solid rgba(255,255,255,.75);
+    box-shadow:0 -8px 28px rgba(14,55,54,.14);
+  }
+
+  /* modals */
+  .modal-overlay{
+    background:rgba(14,40,40,.32);
+    -webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
+  }
+  .modal{background:var(--glass-bg-strong);border-radius:20px;}
+
+  .saved-search{
+    width:100%;margin:0 0 12px;padding:10px 12px;font-family:var(--sans);font-size:14px;color:var(--ink);
+    background:var(--field-bg);border:1px solid var(--field-border);border-radius:10px;
+  }
+  .saved-search:focus{outline:none;background:rgba(255,255,255,.88);border-color:var(--teal);box-shadow:0 0 0 3px rgba(21,75,74,.14);}
+
+  /* quotation viewer */
+  #docViewer{position:fixed;inset:0;z-index:300;flex-direction:column;background:rgba(14,40,40,.55);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);}
+  .viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    padding:10px 16px;background:rgba(21,75,74,.88);color:#F3EFE4;border-bottom:1px solid rgba(255,255,255,.25);}
+  .viewer-title{font-family:var(--display);font-weight:600;font-size:15px;}
+  .viewer-heading{display:flex;flex-direction:column;gap:1px;}
+  .viewer-hint{font-size:11px;color:#BFD6D3;}
+  .viewer-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+  .viewer-actions .btn{padding:8px 12px;font-size:12.5px;}
+  #viewerFrame{flex:1;width:100%;border:0;background:#EFEDE6;}
+  @media (max-width:640px){
+    .viewer-bar{padding:8px 10px;}
+    .viewer-actions{width:100%;justify-content:flex-start;}
+  }
+
+  .amend-badge{
+    margin:0 0 12px;padding:9px 14px;border-radius:12px;font-weight:600;font-size:13px;color:#7A4B0E;
+    background:rgba(241,228,204,.75);border:1px solid rgba(184,134,59,.6);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  }
+  .amend-badge span{font-weight:400;color:#8A6A3A;font-size:12px;}
+  .amend-pill{
+    display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:10.5px;font-weight:600;
+    background:rgba(184,134,59,.2);color:#7A4B0E;border:1px solid rgba(184,134,59,.55);vertical-align:middle;
+  }
+  .field input[type="date"]{cursor:pointer;min-height:36px;}
+
+  .saved-tabs{display:flex;gap:6px;margin:0 0 10px;}
+  .saved-tab{
+    flex:1;font-family:var(--sans);font-weight:600;font-size:13px;padding:8px 10px;border-radius:10px;cursor:pointer;
+    color:var(--ink-soft);background:rgba(255,255,255,.4);border:1px solid rgba(21,75,74,.22);
+  }
+  .saved-tab.active{background:rgba(21,75,74,.9);color:#F3EFE4;border-color:rgba(21,75,74,.9);}
+  .saved-item .info{min-width:0;}
+  .saved-item .actions button.pdf{border-color:rgba(184,134,59,.7);color:#7A4B0E;background:rgba(241,228,204,.7);}
+
+  .notes-input{
+    width:100%;box-sizing:border-box;resize:vertical;min-height:110px;padding:11px 12px;
+    font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--ink);
+    background:var(--field-bg);border:1px solid var(--field-border);border-radius:10px;
+  }
+  .notes-input:focus{outline:none;background:rgba(255,255,255,.88);border-color:var(--teal);box-shadow:0 0 0 3px rgba(21,75,74,.14);}
+
+  /* browsers without backdrop-filter: fall back to more opaque panels */
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    .quote-meta, .block, .summary-block, .saved-item, .modal{background:rgba(255,255,255,.9);}
+    .topbar{background:var(--teal);}
+    .float-bar{background:rgba(255,255,255,.95);}
+  }
+
+  /* ---- layout hardening: inputs must never stretch their cards ---- */
+  input, select, textarea{max-width:100%;}
+  .field, .quote-meta, .block, .item-row > *, .row-line > *{min-width:0;}
+  .field input, .field select{width:100%;min-width:0;box-sizing:border-box;}
+  .row-input, .row-select{min-width:0;box-sizing:border-box;}
+  .final-total-stub::before{display:none !important;}
+  .final-total-inner > div:first-child{padding-right:18px;border-right:1px dashed rgba(243,239,228,.4);}
+  .editing-bar{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    margin:0 0 10px;padding:9px 14px;border-radius:12px;font-weight:600;font-size:13px;color:var(--teal-deep);
+    background:rgba(231,240,238,.75);border:1px solid rgba(21,75,74,.35);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  }
+  .editing-bar .btn{padding:7px 12px;font-size:12.5px;}
+  #confirmModal{z-index:400;}
+
+  @media (max-width:640px){
+    /* hotel + service lines: tidy 2-3 row grid instead of a wrapped mess */
+    .item-row{display:grid;grid-template-columns:1fr 1fr auto auto;gap:8px;align-items:center;}
+    .item-row > .row-select, .item-row > .svc-name{grid-column:1 / -1;}
+    .item-row > .row-input.narrow{flex:none;width:100%;}
+    .item-row > .pn-toggle{flex:none;}
+    .item-row > .amount-display{grid-column:1 / -1;grid-row:3;text-align:right;flex:none;padding-top:0;order:0;}
+    .item-row > .remove-btn{grid-column:4;grid-row:2;}
+    /* vehicle / additional-transport lines */
+    .row-line.header-row{display:none;}
+    .row-line{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:center;}
+    .row-line > .field:first-child{grid-column:1 / -1;}
+    .row-line > .field.narrow{flex:none;width:100%;}
+    .row-line > .amount-display{grid-column:1 / -1;grid-row:3;text-align:right;min-width:0;}
+    .row-line > .remove-btn, .row-line > span{grid-column:3;grid-row:2;}
+    .row-line.li-row .amount-display{display:none;}
+    .final-total-inner{flex-wrap:nowrap;}
+    .final-total-inner > div:first-child{padding-right:12px;}
+    .final-total-inner .stub-right{padding-left:12px;}
+  }
+
+  /* small captions above number boxes (shown on phones only; desktop has column headings) */
+  .mini-label{display:none;}
+  .mini-wrap{flex:0 0 64px;min-width:0;}
+  .mini-wrap .row-input{width:100%;}
+  @media (max-width:640px){
+    .mini-label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink-soft);margin:0 0 3px 2px;font-weight:600;}
+    .item-row > .mini-wrap{flex:none;}
+    .item-row > .remove-btn, .item-row > .pn-toggle{align-self:end;margin-bottom:6px;}
+    .row-line > .remove-btn, .row-line > span:not(.mini-label){align-self:end;margin-bottom:6px;}
+    .row-line.li-row{grid-template-columns:1fr auto;}
+    .row-line.li-row > .field:first-child{grid-column:1;grid-row:1;}
+    .row-line.li-row > .remove-btn{grid-column:2;grid-row:1;align-self:center;margin-bottom:0;}
+    .row-line.li-row .field.narrow{grid-column:1 / -1;grid-row:2;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar no-print">
+  <div class="brand">
+    <span class="mark">TravelCost</span>
+    <span class="sub">Costing Sheet</span>
+  </div>
+  <div class="topbar-actions">
+    <button class="icon-btn" id="newQuoteBtn" title="New quote">＋</button>
+    <button class="btn btn-ghost" id="savedListBtn">Saved Quotes</button>
+    <button class="btn btn-ghost" id="saveDocBtn">Save</button>
+    <button class="icon-btn" id="settingsBtn" title="Company settings">⚙</button>
+    <button class="btn btn-primary" id="exportBtn">Export to PDF</button>
+  </div>
+</div>
+
+<div class="shell no-print">
+
+  <div id="editingBar" class="editing-bar" style="display:none;">
+    <span id="editingName"></span>
+    <button class="btn btn-primary" id="updateSavedBtn">Update saved quote</button>
+  </div>
+  <div id="amendBadge" class="amend-badge" style="display:none;">✎ Amended Costing <span>— this saved costing has been edited</span></div>
+
+  <div class="quote-meta">
+    <div class="field"><label>Client Name</label><input id="clientName" placeholder="e.g. Sharma Family"></div>
+    <div class="field"><label>Tour Operator</label><input id="tourOperator" placeholder="e.g. Kashmir Holidays"></div>
+    <div class="field"><label>Trip ID</label><input id="quoteRef" placeholder="e.g. TC-2026-014"></div>
+    <div class="field"><label>Pax <span class="optional-tag">(numbers only)</span></label>
+      <div class="pax-row">
+        <input id="paxAdults" type="number" min="0" inputmode="numeric" placeholder="Adults">
+        <input id="paxKids" type="number" min="0" inputmode="numeric" placeholder="Kids">
+      </div>
+      <div class="auto-note" id="paxText"></div>
+    </div>
+    <div class="field"><label>Arrival Date</label><input id="arrivalDate" type="date"></div>
+    <div class="field"><label>Departure Date</label><input id="departureDate" type="date"></div>
+    <div class="field"><label>Days &amp; Nights <span class="optional-tag">(auto)</span></label><input id="tripDuration" class="auto-field" readonly tabindex="-1" placeholder="e.g. 04D and 03N"></div>
+  </div>
+
+  <!-- SECTION 1: HOTELS -->
+  <div class="section" id="sec1">
+    <div class="section-head">
+      <div class="num-badge">1</div>
+      <h2>Hotels</h2>
+      <span class="hint">Rooms, extra beds &amp; CNB per property</span>
+    </div>
+    <div id="hotelsWrap"></div>
+    <button class="add-link" id="addHotelBtn">＋ Add hotel</button>
+
+    <div class="section-total-card">
+      <span class="label">Hotels Total</span>
+      <span class="amt" id="hotelsTotal">₹0</span>
+    </div>
+  </div>
+
+  <!-- SECTION 2: TRANSPORTATION -->
+  <div class="section" id="sec2">
+    <div class="section-head">
+      <div class="num-badge">2</div>
+      <h2>Transportation</h2>
+      <span class="hint">Pick &amp; Drop + additional</span>
+    </div>
+    <div class="block">
+      <div class="row-line header-row" style="font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink-soft);">
+        <div class="field" style="flex:1.3;">Vehicle</div>
+        <div class="field narrow">Days</div>
+        <div class="field narrow">Per Day Rate</div>
+        <div style="min-width:96px;text-align:right;">Amount</div>
+        <div style="width:26px;"></div>
+      </div>
+      <div id="vehiclesWrap"></div>
+      <button class="add-link" id="addVehicleBtn">＋ Add vehicle</button>
+    </div>
+
+    <div class="block">
+      <div class="block-title-row"><span style="font-family:var(--display);font-weight:600;font-size:14.5px;">Additional Transportation</span></div>
+      <div id="addlTransportWrap"></div>
+      <button class="add-link" id="addTransportBtn">＋ Add item</button>
+    </div>
+
+    <div class="section-total-card">
+      <span class="label">Transportation Total</span>
+      <span class="amt" id="transportTotal">₹0</span>
+    </div>
+  </div>
+
+  <!-- SECTION 3: ADDITIONAL SERVICES -->
+  <div class="section" id="sec3">
+    <div class="section-head">
+      <div class="num-badge">3</div>
+      <h2>Additional Services</h2>
+      <span class="hint">Gondola, activities, entries, etc.</span>
+    </div>
+    <div class="block">
+      <div class="item-row-header">
+        <span>Service</span><span>Qty</span><span>Rate</span><span>Amount</span>
+      </div>
+      <div id="servicesWrap"></div>
+      <button class="add-link" id="addServiceBtn">＋ Add service</button>
+    </div>
+
+    <div class="section-total-card">
+      <span class="label">Additional Services Total</span>
+      <span class="amt" id="servicesTotal">₹0</span>
+    </div>
+  </div>
+
+  <!-- SECTION 4 & 5: SUMMARY + PROFIT -->
+  <div class="section" id="sec4">
+    <div class="section-head">
+      <div class="num-badge">4</div>
+      <h2>Total &amp; Profit</h2>
+      <span class="hint">Sections 1 + 2 + 3, plus your margin</span>
+    </div>
+    <div class="summary-block">
+      <div class="summary-line"><span>1. Hotels</span><span id="s1">₹0</span></div>
+      <div class="summary-line"><span>2. Transportation</span><span id="s2">₹0</span></div>
+      <div class="summary-line"><span>3. Additional Services</span><span id="s3">₹0</span></div>
+      <hr class="summary-divider">
+      <div class="summary-line"><span><b>Grand Total (Cost)</b></span><span id="s4"><b>₹0</b></span></div>
+
+      <div class="profit-controls">
+        <div class="field">
+          <label>Profit Type</label>
+          <div class="toggle-group">
+            <button type="button" id="profitPctBtn" class="active">%</button>
+            <button type="button" id="profitFixedBtn">₹ Fixed</button>
+          </div>
+        </div>
+        <div class="field" style="flex:1;min-width:120px;">
+          <label id="profitValueLabel">Profit %</label>
+          <input id="profitValue" type="number" min="0" step="0.1" placeholder="0" value="0">
+        </div>
+      </div>
+
+      <div class="final-total-stub">
+        <div class="final-total-inner">
+          <div>
+            <div class="tag">Profit Added</div>
+            <div style="font-family:var(--mono);font-size:16px;margin-top:2px;" id="profitAmt">₹0</div>
+          </div>
+          <div class="stub-right">
+            <div class="tag">Final Package Total</div>
+            <div class="big" id="finalTotal">₹0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 5: NOTES -->
+  <div class="section" id="sec5">
+    <div class="section-head">
+      <div class="num-badge">5</div>
+      <h2>Notes</h2>
+      <span class="hint">Printed at the end of the PDF</span>
+    </div>
+    <div class="block">
+      <textarea id="notesInput" class="notes-input" rows="5" placeholder="e.g. 50% advance to confirm booking. Balance on arrival. Rates are subject to availability."></textarea>
+    </div>
+  </div>
+
+  <div class="section preview-cta">
+    <div class="preview-cta-inner">
+      <div>
+        <div class="preview-cta-title">Ready to share this with your client?</div>
+        <div class="preview-cta-sub">Preview the formatted quotation before you export it.</div>
+      </div>
+      <button class="btn btn-primary" id="previewBtn">👁️ Preview Quotation</button>
+    </div>
+  </div>
+
+</div>
+
+<div class="float-bar no-print">
+  <div class="float-bar-inner">
+    <div class="float-stat"><span class="l">Grand Total (Cost)</span><span class="v" id="floatGrand">₹0</span></div>
+    <div class="float-stat"><span class="l">Profit</span><span class="v" id="floatProfit">₹0</span></div>
+    <div class="float-stat final"><span class="l">Final Total</span><span class="v" id="floatFinal">₹0</span></div>
+  </div>
+</div>
+
+
+<!-- QUOTATION OPTIONS MODAL (shared by Preview and Export to PDF) -->
+<div class="modal-overlay no-print" id="exportModal" style="display:none;">
+  <div class="modal">
+    <h3 id="exportModalTitle">Export to PDF</h3>
+    <div class="modal-sub" id="exportModalSub">Choose what appears on the client copy, then export it as a PDF.</div>
+    <div class="checkbox-row"><input type="checkbox" id="showProfitLine"> Show profit as a separate line (otherwise it's folded into the total)</div>
+    <div class="checkbox-row"><input type="checkbox" id="showInclusionsDetail" checked> Show hotel special inclusions</div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" id="exportCancel">Cancel</button>
+      <button class="btn btn-primary" id="exportGo">Export to PDF</button>
+    </div>
+  </div>
+</div>
+
+<!-- SAVE DOC MODAL -->
+<div class="modal-overlay no-print" id="saveDocModal" style="display:none;">
+  <div class="modal">
+    <h3>Save Quote</h3>
+    <div class="modal-sub">Save this quotation so you can come back and load it later.</div>
+    <div class="field"><label>Document Name</label><input id="saveDocName" placeholder="e.g. Sharma Family — Manali"></div>
+    <label class="checkbox-row" id="saveAsNewRow" style="display:none;"><input type="checkbox" id="saveAsNew"> Save as a new copy (keep the original as it was)</label>
+    <div class="modal-footer">
+      <button class="btn btn-outline" id="saveDocCancel">Cancel</button>
+      <button class="btn btn-primary" id="saveDocConfirm">Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- SAVED QUOTES MODAL -->
+<div class="modal-overlay no-print" id="savedListModal" style="display:none;">
+  <div class="modal" style="max-width:560px;">
+    <h3>Saved Quotes</h3>
+    <div class="modal-sub">Load a previous quotation, open its PDF, or delete ones you don't need.</div>
+    <div class="saved-tabs">
+      <button type="button" class="saved-tab active" data-tab="quotes" id="tabQuotes">Quotes</button>
+      <button type="button" class="saved-tab" data-tab="pdfs" id="tabPdfs">PDFs</button>
+    </div>
+    <input id="savedSearch" class="saved-search" type="search" placeholder="Search by Trip ID or name…" autocomplete="off" spellcheck="false">
+    <div id="savedListWrap"></div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" id="savedListClose">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<datalist id="hotelList"></datalist>
+
+<!-- IN-APP CONFIRM -->
+<div class="modal-overlay no-print" id="confirmModal" style="display:none;">
+  <div class="modal" style="max-width:380px;">
+    <h3 id="confirmTitle">Are you sure?</h3>
+    <div class="modal-sub" id="confirmMsg"></div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" id="confirmCancel">Cancel</button>
+      <button class="btn btn-primary" id="confirmOk">OK</button>
+    </div>
+  </div>
+</div>
+
+<!-- QUOTATION VIEWER (preview + PDF export) -->
+<div id="docViewer" class="no-print" style="display:none;">
+  <div class="viewer-bar">
+    <div class="viewer-heading"><span class="viewer-title" id="viewerTitle">Quotation</span><span class="viewer-hint" id="viewerHint"></span></div>
+    <div class="viewer-actions">
+      <button class="btn btn-primary" id="viewerPrintBtn">🖨️ Print / Save as PDF</button>
+      <button class="btn btn-ghost" id="viewerNewWinBtn">Open in new window</button>
+      <button class="icon-btn" id="viewerCloseBtn" title="Close">✕</button>
+    </div>
+  </div>
+  <iframe id="viewerFrame" title="Quotation"></iframe>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  const fmt = (n) => "₹" + (Math.round((n||0)*100)/100).toLocaleString('en-IN', {minimumFractionDigits:0, maximumFractionDigits:2});
+  const num = (v) => { const n = parseFloat(v); return isNaN(n) ? 0 : n; };
+  const uid = () => Math.random().toString(36).slice(2,10);
+
+  const STORAGE_KEY = "travelcost_quote_v1";
+  const COMPANY_KEY = "travelcost_company_v1";                 // PDF look (font) chosen on this device
+  const REMOTE_COMPANY_KEY = "travelcost_company_remote_v1";   // last company.json fetched from GitHub (offline copy)
+  const COMPANY_DETAIL_KEYS = ['name','tagline','address','phone','email','website','gstin'];
+  const SAVED_KEY = "travelcost_saved_quotes_v1";
+  const PDF_KEY = "travelcost_pdfs_v1";   // copies of PDFs that were exported (shown in Saved Quotes -> PDFs)
+
+  const HOTEL_ITEM_TYPES = [
+    { value:'room', label:'Room' },
+    { value:'extrabed', label:'Extra Bed' },
+    { value:'cnb', label:'CNB' },
+    { value:'inclusion', label:'Special Inclusion' },
+    { value:'other', label:'Other' }
+  ];
+  function hotelItemTypeLabel(v){ const t = HOTEL_ITEM_TYPES.find(x=>x.value===v); return t ? t.label : v; }
+  function isFixedHotelType(v){ return v==='room' || v==='extrabed' || v==='cnb'; }
+
+  function makeHotelItem(type){
+    type = type || 'room';
+    return { id:uid(), type: type, qty:0, rate:0 };
+  }
+  function makeHotel(){
+    return {
+      id:uid(), name:"", checkIn:"", checkOut:"",
+      items: [ makeHotelItem('room'), makeHotelItem('extrabed'), makeHotelItem('cnb') ]
+    };
+  }
+  function makeVehicle(){ return { id:uid(), name:"", days:0, rate:0 }; }
+  function makeLineItem(){ return { id:uid(), name:"", amount:0 }; }
+  function makeServiceItem(){
+    return { id:uid(), name:"", qty:0, rate:0 };
+  }
+
+  let state = {
+    meta: { clientName:"", tourOperator:"", quoteRef:"", paxAdults:"", paxKids:"", arrivalDate:"", departureDate:"" },
+    hotels: [ makeHotel() ],
+    vehicles: [ makeVehicle() ],
+    addlTransport: [],
+    services: [],
+    profitType: "pct",
+    profitValue: 0,
+    notes: ""
+  };
+  let company = {
+    name:"Your Travel Company", tagline:"", address:"", phone:"", email:"", website:"", gstin:"",
+    pdfFontFamily:"poppins", pdfFontColor:"#000000", pdfFontSize:"medium", defaultTourOperator:""
+  };
+
+  const FONT_OPTIONS = [
+    { value:'poppins', label:'Poppins (Default)', stack:"'Poppins', -apple-system, 'Segoe UI', Roboto, sans-serif", google:'Poppins:wght@400;500;600;700' },
+    { value:'ibm-plex', label:'IBM Plex Sans', stack:"'IBM Plex Sans', -apple-system, 'Segoe UI', Roboto, sans-serif", google:'IBM+Plex+Sans:wght@400;500;600;700' },
+    { value:'arial', label:'Arial', stack:"Arial, Helvetica, sans-serif", google:null },
+    { value:'georgia', label:'Georgia (Serif)', stack:"Georgia, 'Times New Roman', serif", google:null },
+    { value:'times', label:'Times New Roman (Serif)', stack:"'Times New Roman', Times, serif", google:null },
+    { value:'verdana', label:'Verdana', stack:"Verdana, Geneva, sans-serif", google:null },
+    { value:'montserrat', label:'Montserrat', stack:"'Montserrat', sans-serif", google:'Montserrat:wght@400;500;600;700' },
+    { value:'courier', label:'Courier New (Mono)', stack:"'Courier New', Courier, monospace", google:null }
+  ];
+  function getFontOption(value){ return FONT_OPTIONS.find(f=>f.value===value) || FONT_OPTIONS[0]; }
+
+  // ---------- persistence ----------
+  function migrateHotel(h){
+    if(h.items && h.items.length){
+      h.items = h.items.map(it => ({ id:it.id||uid(), type:it.type, qty:it.qty||0, rate:it.rate||0 }));
+      return h;
+    }
+    const items = [];
+    items.push({ id:uid(), type:'room', qty:h.rooms||0, rate:h.roomRate||0 });
+    items.push({ id:uid(), type:'extrabed', qty:h.extrabeds||0, rate:h.extrabedRate||0 });
+    items.push({ id:uid(), type:'cnb', qty:h.cnb||0, rate:h.cnbRate||0 });
+    return { id:h.id||uid(), name:h.name||"", checkIn:h.checkIn||"", checkOut:h.checkOut||"", items };
+  }
+  const LEGACY_SERVICE_TYPE_LABELS = {
+    gondola:'Gondola Ride', zeropoint:'Zero Point', abc:'ABC / Base Camp',
+    sightseeing:'Sightseeing', entry:'Entry Fee', guide:'Guide Charges', camera:'Camera Fee', other:'Other'
+  };
+  function migrateService(s){
+    if(s.name !== undefined) return { id:s.id||uid(), name:s.name||"", qty:s.qty||0, rate:s.rate||0 };
+    if(s.type) return { id:s.id||uid(), name: LEGACY_SERVICE_TYPE_LABELS[s.type] || "", qty:s.qty||0, rate:s.rate||0 };
+    return { id:s.id||uid(), name:"", qty:s.qty||0, rate:s.rate||0 };
+  }
+  function migrateState(parsed){
+    if(!parsed || !parsed.hotels) return parsed;
+    parsed.hotels = parsed.hotels.map(migrateHotel);
+    // fold any old global "special inclusions" into the first hotel's items
+    if(parsed.inclusions && parsed.inclusions.length && parsed.hotels[0]){
+      parsed.inclusions.forEach(i=>{
+        if(i.name || num(i.amount)>0){
+          parsed.hotels[0].items.push({ id:uid(), type:'inclusion', label:i.name||"Special Inclusion", qty:1, rate:i.amount||0 });
+        }
+      });
+      delete parsed.inclusions;
+    }
+    if(parsed.services) parsed.services = parsed.services.map(migrateService);
+    return parsed;
+  }
+  function load(){
+    // Intentionally does NOT restore the last working draft — every app open starts blank.
+    // Company details and the explicit "Saved Quotes" list are unaffected (loaded separately).
+    try{
+      const raw2 = localStorage.getItem(COMPANY_KEY);
+      if(raw2){
+        const saved = JSON.parse(raw2);
+        ['pdfFontFamily','pdfFontColor','pdfFontSize','defaultTourOperator'].forEach(k=>{ if(saved[k]) company[k] = saved[k]; });
+        if(String(company.pdfFontColor).toLowerCase() === '#1b2b31') company.pdfFontColor = '#000000';   // old default -> black
+      }
+    }catch(e){}
+  }
+  function storageAvailable(){
+    try{
+      const t = "__tc_test__";
+      localStorage.setItem(t, "1");
+      localStorage.removeItem(t);
+      return true;
+    }catch(e){ return false; }
+  }
+  // Any edit made to a costing that was loaded from "Saved Quotes" turns it into an "Amended Costing".
+  let suppressAmend = false;
+  function refreshAmendBadge(){
+    const b = document.getElementById('amendBadge');
+    if(b) b.style.display = state._amended ? 'block' : 'none';
+  }
+  function refreshEditingBar(){
+    const bar = document.getElementById('editingBar');
+    if(!bar) return;
+    bar.style.display = state._savedId ? 'flex' : 'none';
+    document.getElementById('editingName').textContent = state._savedId ? '✎ Editing saved quote: ' + (state._savedName || 'Untitled') : '';
+  }
+  function save(){
+    // The working draft is not auto-persisted (every app open starts blank);
+    // explicit named saves go through the "Save" button instead.
+    if(!suppressAmend && state._savedId && !state._amended){
+      state._amended = true;
+      refreshAmendBadge();
+    }
+    return true;
+  }
+  function saveCompany(){
+    // Only the PDF look is stored on this device. Company details come from company.json on GitHub.
+    const toSave = { pdfFontFamily: company.pdfFontFamily, pdfFontColor: company.pdfFontColor, pdfFontSize: company.pdfFontSize, defaultTourOperator: company.defaultTourOperator || "" };
+    try{ localStorage.setItem(COMPANY_KEY, JSON.stringify(toSave)); return true; }
+    catch(e){ console.error("TravelCost: could not save settings", e); return false; }
+  }
+
+  // ---------- company details from GitHub (company.json, next to index.html) ----------
+  let companyFromGitHub = false;
+  function applyRemoteCompany(data){
+    COMPANY_DETAIL_KEYS.forEach(k=>{ company[k] = (data && data[k] != null) ? String(data[k]) : ""; });
+    companyFromGitHub = true;
+  }
+  async function loadCompany(){
+    try{
+      const res = await fetch('company.json?v=' + Date.now(), { cache:'no-store' });
+      if(!res.ok) throw new Error('company.json not found');
+      const data = await res.json();
+      applyRemoteCompany(data);
+      try{ localStorage.setItem(REMOTE_COMPANY_KEY, JSON.stringify(data)); }catch(e){}
+      return true;
+    }catch(e){
+      // offline / not found: use the last copy fetched from GitHub, if any
+      try{
+        const cached = localStorage.getItem(REMOTE_COMPANY_KEY);
+        if(cached){ applyRemoteCompany(JSON.parse(cached)); return true; }
+      }catch(e2){}
+      return false;
+    }
+  }
+
+  // ---------- toast feedback ----------
+  let toastEl = null;
+  function toast(msg, isError){
+    if(!toastEl){
+      toastEl = document.createElement('div');
+      toastEl.style.cssText = "position:fixed;left:50%;bottom:78px;transform:translateX(-50%);z-index:200;padding:10px 18px;border-radius:8px;font-family:'IBM Plex Sans',sans-serif;font-size:13px;font-weight:600;box-shadow:0 4px 16px rgba(20,30,30,.25);transition:opacity .2s;";
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.style.background = isError ? "#B23A2E" : "#154B4A";
+    toastEl.style.color = "#F3EFE4";
+    toastEl.style.opacity = "1";
+    toastEl.style.display = "block";
+    clearTimeout(toastEl._hideTimer);
+    toastEl._hideTimer = setTimeout(()=>{ toastEl.style.opacity = "0"; setTimeout(()=>{ toastEl.style.display='none'; }, 200); }, 2400);
+  }
+
+  // ---------- calculations ----------
+  // Room / Extra Bed / CNB lines are charged per night; Special Inclusion / Other are one-time unless ticked "×N".
+  function itemPerNight(it){ return it.perNight !== undefined ? !!it.perNight : isFixedHotelType(it.type); }
+  function hotelNightsFactor(h){ const n = nightsBetween(h.checkIn, h.checkOut); return (n !== null && n >= 1) ? n : 1; }
+  function hotelItemAmount(h, it){ return num(it.qty) * num(it.rate) * (itemPerNight(it) ? hotelNightsFactor(h) : 1); }
+  function hotelNightsNote(h){
+    const n = nightsBetween(h.checkIn, h.checkOut);
+    return (n !== null && n >= 1) ? " — nights applied: " + formatNights(n) : "";
+  }
+  function hotelAmount(h){
+    return (h.items||[]).reduce((a,it)=>a+hotelItemAmount(h,it),0);
+  }
+  function hotelsSectionTotal(){
+    return state.hotels.reduce((a,h)=>a+hotelAmount(h),0);
+  }
+  function vehicleAmount(v){ return num(v.days)*num(v.rate); }
+  function transportSectionTotal(){
+    const vSum = state.vehicles.reduce((a,v)=>a+vehicleAmount(v),0);
+    const aSum = state.addlTransport.reduce((a,i)=>a+num(i.amount),0);
+    return vSum + aSum;
+  }
+  function serviceAmount(s){ return num(s.qty)*num(s.rate); }
+  function servicesSectionTotal(){
+    return state.services.reduce((a,s)=>a+serviceAmount(s),0);
+  }
+  function grandTotal(){ return hotelsSectionTotal() + transportSectionTotal() + servicesSectionTotal(); }
+  function profitAmount(){
+    const gt = grandTotal();
+    if(state.profitType === "pct") return gt * (num(state.profitValue)/100);
+    return num(state.profitValue);
+  }
+  function finalTotal(){ return grandTotal() + profitAmount(); }
+
+  // ---------- rendering: hotels ----------
+  const hotelsWrap = document.getElementById('hotelsWrap');
+  function hotelItemTypeOptions(selected){
+    return HOTEL_ITEM_TYPES.map(t=>`<option value="${t.value}"${t.value===selected?' selected':''}>${t.label}</option>`).join('');
+  }
+  function renderHotelItemRow(item, h){
+    return `
+      <div class="item-row" data-item-id="${item.id}">
+        <select class="row-select" data-field="type">${hotelItemTypeOptions(item.type)}</select>
+        <div class="mini-wrap"><span class="mini-label">Qty</span><input type="number" min="0" class="row-input" data-field="qty" placeholder="Qty" value="${item.qty||''}"></div>
+        <div class="mini-wrap"><span class="mini-label">Rate</span><input type="number" min="0" class="row-input" data-field="rate" placeholder="Rate" value="${item.rate||''}"></div>
+        <label class="pn-toggle" title="Multiply this line by the number of nights"><input type="checkbox" data-field="perNight" ${itemPerNight(item) ? 'checked' : ''}>×N</label>
+        <div class="amount-display">${fmt(hotelItemAmount(h, item))}</div>
+        <button class="remove-btn" data-action="removeItem" title="Remove line">✕</button>
+      </div>`;
+  }
+  function renderHotels(){
+    hotelsWrap.innerHTML = "";
+    state.hotels.forEach((h) => {
+      const block = document.createElement('div');
+      block.className = 'block';
+      block.innerHTML = `
+        <div class="block-title-row">
+          <input class="name-input" data-field="name" list="hotelList" placeholder="Select hotel name…" autocomplete="off" value="${escapeHtml(h.name)}">
+          ${state.hotels.length>1 ? `<button class="remove-btn" data-action="removeHotel" title="Remove hotel">✕</button>`:''}
+        </div>
+        <div class="hotel-dates-row">
+          <div class="field"><label>Check-in <span class="optional-tag">(optional)</span></label><input type="date" data-field="checkIn" value="${h.checkIn||''}"></div>
+          <div class="field"><label>Check-out <span class="optional-tag">(optional)</span></label><input type="date" data-field="checkOut" value="${h.checkOut||''}" ${h.checkIn ? 'min="'+h.checkIn+'"' : ''}></div>
+          <div class="field"><label>Nights <span class="optional-tag">(auto)</span></label><input class="auto-field" data-nights readonly tabindex="-1" placeholder="—" value="${formatNights(nightsBetween(h.checkIn, h.checkOut))}"></div>
+        </div>
+        <div class="item-row-header has-pn">
+          <span>Item</span><span>Qty</span><span>Rate</span><span>× Nights</span><span>Amount</span>
+        </div>
+        <div class="hotel-items-wrap">${h.items.map(it=>renderHotelItemRow(it, h)).join('')}</div>
+        <button class="add-link" data-action="addItem" style="margin-bottom:10px;">＋ Add line (e.g. another Special Inclusion)</button>
+        <div class="block-total"><span>Hotel Subtotal<span class="nights-note">${hotelNightsNote(h)}</span></span><b>${fmt(hotelAmount(h))}</b></div>
+      `;
+
+      function wireItemRow(rowEl, item){
+        const typeSelect = rowEl.querySelector('[data-field="type"]');
+        typeSelect.addEventListener('change', ()=>{
+          item.type = typeSelect.value;
+          item.perNight = isFixedHotelType(item.type);          // sensible default for the new type
+          rowEl.querySelector('[data-field="perNight"]').checked = item.perNight;
+          save(); updateHotelBlockAmounts(block, h); recalcAll();
+        });
+        rowEl.querySelectorAll('[data-field]').forEach(inp=>{
+          if(inp === typeSelect) return;
+          const onEdit = ()=>{
+            const f = inp.getAttribute('data-field');
+            item[f] = inp.type === 'checkbox' ? inp.checked : inp.value;
+            save();
+            updateHotelBlockAmounts(block, h);
+            recalcAll();
+          };
+          inp.addEventListener('input', onEdit);
+          if(inp.type === 'checkbox') inp.addEventListener('change', onEdit);
+        });
+        const rmBtn = rowEl.querySelector('[data-action="removeItem"]');
+        rmBtn.addEventListener('click', ()=>{
+          if(h.items.length <= 1) return; // keep at least one line
+          h.items = h.items.filter(x=>x.id!==item.id);
+          save(); renderHotels(); recalcAll();
+        });
+      }
+      h.items.forEach(item=>{
+        const rowEl = block.querySelector(`[data-item-id="${item.id}"]`);
+        if(rowEl) wireItemRow(rowEl, item);
+      });
+
+      block.querySelector('[data-field="name"]').addEventListener('input', (e)=>{
+        h.name = e.target.value; save();
+      });
+      const nightsEl = block.querySelector('[data-nights]');
+      const checkOutEl = block.querySelector('[data-field="checkOut"]');
+      const refreshNights = ()=>{
+        nightsEl.value = formatNights(nightsBetween(h.checkIn, h.checkOut));
+        updateHotelBlockAmounts(block, h); recalcAll();       // subtotal follows the number of nights
+      };
+      block.querySelector('[data-field="checkIn"]').addEventListener('input', (e)=>{
+        h.checkIn = e.target.value; checkOutEl.min = h.checkIn || ""; refreshNights(); save();
+      });
+      checkOutEl.addEventListener('input', (e)=>{
+        h.checkOut = e.target.value; refreshNights(); save();
+      });
+      block.querySelector('[data-action="addItem"]').addEventListener('click', ()=>{
+        h.items.push(makeHotelItem('inclusion'));
+        save(); renderHotels(); recalcAll();
+      });
+      const rm = block.querySelector('[data-action="removeHotel"]');
+      if(rm) rm.addEventListener('click', ()=>{
+        state.hotels = state.hotels.filter(x=>x.id!==h.id);
+        save(); renderHotels(); recalcAll();
+      });
+      hotelsWrap.appendChild(block);
+    });
+  }
+
+  // update the computed amounts inside one hotel block without rebuilding its inputs
+  function updateHotelBlockAmounts(block, h){
+    h.items.forEach(item=>{
+      const rowEl = block.querySelector(`[data-item-id="${item.id}"]`);
+      if(!rowEl) return;
+      const amtEl = rowEl.querySelector('.amount-display');
+      if(amtEl) amtEl.textContent = fmt(hotelItemAmount(h, item));
+    });
+    const totalB = block.querySelector('.block-total b');
+    if(totalB) totalB.textContent = fmt(hotelAmount(h));
+    const noteEl = block.querySelector('.nights-note');
+    if(noteEl) noteEl.textContent = hotelNightsNote(h);
+  }
+
+  // ---------- generic simple line items (used by Additional Transportation) ----------
+  function renderLineItems(container, arr, placeholderName, onChange){
+    container.innerHTML = "";
+    arr.forEach(item=>{
+      const row = document.createElement('div');
+      row.className = 'row-line li-row';
+      row.innerHTML = `
+        <div class="field"><input placeholder="${placeholderName}" data-field="name" value="${escapeHtml(item.name)}"></div>
+        <div class="field narrow"><span class="mini-label">Amount</span><input type="number" min="0" placeholder="Amount" data-field="amount" value="${item.amount||''}"></div>
+        <div class="amount-display">${fmt(num(item.amount))}</div>
+        <button class="remove-btn" data-action="remove">✕</button>
+      `;
+      row.querySelectorAll('[data-field]').forEach(inp=>{
+        inp.addEventListener('input', ()=>{
+          item[inp.getAttribute('data-field')] = inp.value;
+          save(); onChange();
+        });
+      });
+      row.querySelector('[data-action="remove"]').addEventListener('click', ()=>{
+        const i = arr.indexOf(item); if(i>-1) arr.splice(i,1);
+        save(); container.parentNode ? null : null;
+        onChange(true);
+      });
+      container.appendChild(row);
+    });
+  }
+
+  // ---------- vehicles ----------
+  const vehiclesWrap = document.getElementById('vehiclesWrap');
+  function renderVehicles(){
+    vehiclesWrap.innerHTML = "";
+    state.vehicles.forEach(v=>{
+      const row = document.createElement('div');
+      row.className = 'row-line';
+      row.innerHTML = `
+        <div class="field" style="flex:1.3;"><input placeholder="e.g. Innova Crysta" data-field="name" value="${escapeHtml(v.name)}"></div>
+        <div class="field narrow"><span class="mini-label">Days</span><input type="number" min="0" placeholder="0" data-field="days" value="${v.days||''}"></div>
+        <div class="field narrow"><span class="mini-label">Per day rate</span><input type="number" min="0" placeholder="0" data-field="rate" value="${v.rate||''}"></div>
+        <div class="amount-display">${fmt(vehicleAmount(v))}</div>
+        ${state.vehicles.length>1 ? `<button class="remove-btn" data-action="remove">✕</button>` : `<span style="width:26px;"></span>`}
+      `;
+      row.querySelectorAll('[data-field]').forEach(inp=>{
+        inp.addEventListener('input', ()=>{
+          v[inp.getAttribute('data-field')] = inp.value;
+          save();
+          const amtEl = row.querySelector('.amount-display');
+          if(amtEl) amtEl.textContent = fmt(vehicleAmount(v));
+          recalcAll();
+        });
+      });
+      const rm = row.querySelector('[data-action="remove"]');
+      if(rm) rm.addEventListener('click', ()=>{
+        state.vehicles = state.vehicles.filter(x=>x.id!==v.id);
+        save(); renderVehicles(); recalcAll();
+      });
+      vehiclesWrap.appendChild(row);
+    });
+  }
+
+  // ---------- services ----------
+  const servicesWrap = document.getElementById('servicesWrap');
+  function renderServices(){
+    servicesWrap.innerHTML = "";
+    state.services.forEach(s=>{
+      const row = document.createElement('div');
+      row.className = 'item-row';
+      row.innerHTML = `
+        <input class="row-input svc-name" style="flex:1 1 130px;" data-field="name" placeholder="e.g. Gondola Ride" value="${escapeHtml(s.name)}">
+        <div class="mini-wrap"><span class="mini-label">Qty</span><input type="number" min="0" class="row-input" data-field="qty" placeholder="Qty" value="${s.qty||''}"></div>
+        <div class="mini-wrap"><span class="mini-label">Rate</span><input type="number" min="0" class="row-input" data-field="rate" placeholder="Rate" value="${s.rate||''}"></div>
+        <div class="amount-display">${fmt(serviceAmount(s))}</div>
+        <button class="remove-btn" data-action="remove">✕</button>
+      `;
+      row.querySelectorAll('[data-field]').forEach(inp=>{
+        inp.addEventListener('input', ()=>{
+          s[inp.getAttribute('data-field')] = inp.value;
+          save();
+          const amtEl = row.querySelector('.amount-display');
+          if(amtEl) amtEl.textContent = fmt(serviceAmount(s));
+          recalcAll();
+        });
+      });
+      row.querySelector('[data-action="remove"]').addEventListener('click', ()=>{
+        state.services = state.services.filter(x=>x.id!==s.id);
+        save(); renderServices(); recalcAll();
+      });
+      servicesWrap.appendChild(row);
+    });
+  }
+
+  const addlTransportWrap = document.getElementById('addlTransportWrap');
+
+  function refreshAddlTransport(){ renderLineItems(addlTransportWrap, state.addlTransport, "Description", (removed)=>{ if(removed) refreshAddlTransport(); recalcAll(); }); }
+
+  // ---------- totals / recalc ----------
+  function recalcAll(){
+    document.getElementById('hotelsTotal').textContent = fmt(hotelsSectionTotal());
+    document.getElementById('transportTotal').textContent = fmt(transportSectionTotal());
+    document.getElementById('servicesTotal').textContent = fmt(servicesSectionTotal());
+
+    document.getElementById('s1').innerHTML = fmt(hotelsSectionTotal());
+    document.getElementById('s2').innerHTML = fmt(transportSectionTotal());
+    document.getElementById('s3').innerHTML = fmt(servicesSectionTotal());
+    document.getElementById('s4').innerHTML = "<b>"+fmt(grandTotal())+"</b>";
+
+    document.getElementById('profitAmt').textContent = fmt(profitAmount());
+    document.getElementById('finalTotal').textContent = fmt(finalTotal());
+
+    document.getElementById('floatGrand').textContent = fmt(grandTotal());
+    document.getElementById('floatProfit').textContent = fmt(profitAmount());
+    document.getElementById('floatFinal').textContent = fmt(finalTotal());
+
+    // update inline amounts inside transport line-item rows without full rerender
+    updateLineItemAmounts(addlTransportWrap, state.addlTransport);
+  }
+  function updateLineItemAmounts(container, arr){
+    const rows = container.children;
+    for(let i=0;i<rows.length;i++){
+      const amtEl = rows[i].querySelector('.amount-display');
+      if(amtEl && arr[i]) amtEl.textContent = fmt(num(arr[i].amount));
+    }
+  }
+
+  function escapeHtml(s){
+    return (s||"").toString().replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function formatDateNice(dstr){
+    if(!dstr) return "";
+    const d = new Date(dstr + "T00:00:00");
+    if(isNaN(d.getTime())) return dstr;
+    return d.toLocaleDateString('en-IN', {day:'2-digit', month:'short', year:'numeric'});
+  }
+
+  // ---------- nights / days (auto) ----------
+  function pad2(n){ return String(n).padStart(2, '0'); }
+  // PDFs: whatever is typed in odd letters ("sHaRmA fAmIlY", "KASHMIR HOLIDAYS") is printed as "Sharma Family" / "Kashmir Holidays":
+  // every word starts with a capital letter and the rest is lower case.
+  const TC_SEP = /([\s\-\/&(),.:;+]+)/;
+  function titleCase(s){
+    return String(s == null ? "" : s).trim().replace(/\s+/g, " ").split(TC_SEP)
+      .map(tok => (!tok || TC_SEP.test(tok)) ? tok : tok.charAt(0).toUpperCase() + tok.slice(1).toLowerCase())
+      .join("");
+  }
+  // notes: same capital-letter rule, line by line; e-mail addresses and web links are left exactly as typed
+  function notesCase(text){
+    return String(text == null ? "" : text).split(/\r?\n/).map(line =>
+      line.trim().split(/(\s+)/).map(p => /^\s+$/.test(p) ? " " : (/@|https?:|www\./i.test(p) ? p : titleCase(p))).join("")
+    ).join("\n").replace(/^\n+|\n+$/g, "");
+  }
+  function formatTripId(s){ return String(s == null ? "" : s).trim().toUpperCase(); }   // codes like TC-2026-014 print in capitals
+  function nightsBetween(from, to){
+    if(!from || !to) return null;
+    const a = /^(\d{4})-(\d{2})-(\d{2})$/.exec(from), b = /^(\d{4})-(\d{2})-(\d{2})$/.exec(to);
+    if(!a || !b) return null;
+    const diff = Math.round((Date.UTC(+b[1], +b[2]-1, +b[3]) - Date.UTC(+a[1], +a[2]-1, +a[3])) / 86400000);
+    return diff >= 0 ? diff : null;
+  }
+  // 4 adults + 3 kids -> "04 Adults and 03 Kids"  (older saved quotes keep their free-text pax)
+  function formatPax(m){
+    m = m || {};
+    const a = Math.max(0, parseInt(m.paxAdults, 10) || 0), k = Math.max(0, parseInt(m.paxKids, 10) || 0);
+    const parts = [];
+    if(a > 0) parts.push(pad2(a) + " " + (a === 1 ? "Adult" : "Adults"));
+    if(k > 0) parts.push(pad2(k) + " " + (k === 1 ? "Kid" : "Kids"));
+    return parts.length ? parts.join(" and ") : (m.pax || "");
+  }
+  function formatNights(n){ return n === null ? "" : pad2(n) + "N"; }
+  function formatDuration(from, to){
+    const n = nightsBetween(from, to);
+    return n === null ? "" : pad2(n + 1) + "D and " + pad2(n) + "N";   // e.g. 04D and 03N
+  }
+
+  // ---------- add buttons ----------
+  document.getElementById('addHotelBtn').addEventListener('click', ()=>{
+    state.hotels.push(makeHotel()); save(); renderHotels(); recalcAll();
+  });
+  document.getElementById('addVehicleBtn').addEventListener('click', ()=>{
+    state.vehicles.push(makeVehicle()); save(); renderVehicles(); recalcAll();
+  });
+  document.getElementById('addTransportBtn').addEventListener('click', ()=>{
+    state.addlTransport.push(makeLineItem()); save(); refreshAddlTransport(); recalcAll();
+  });
+  document.getElementById('addServiceBtn').addEventListener('click', ()=>{
+    state.services.push(makeServiceItem()); save(); renderServices(); recalcAll();
+  });
+
+  // ---------- meta fields ----------
+  const META_FIELDS = ['clientName','tourOperator','quoteRef','paxAdults','paxKids','arrivalDate','departureDate'];
+  function fillMetaFields(){
+    META_FIELDS.forEach(id=>{ document.getElementById(id).value = (state.meta && state.meta[id]) || ""; });
+    document.getElementById('departureDate').min = state.meta.arrivalDate || "";
+    updateDuration();
+    updatePaxText();
+  }
+  function updatePaxText(){
+    document.getElementById('paxText').textContent = formatPax(state.meta);
+  }
+  function updateDuration(){
+    document.getElementById('tripDuration').value = formatDuration(state.meta.arrivalDate, state.meta.departureDate);
+  }
+  META_FIELDS.forEach(id=>{
+    const el = document.getElementById(id);
+    el.addEventListener('input', ()=>{
+      state.meta[id] = el.value;
+      if(id === 'arrivalDate') document.getElementById('departureDate').min = el.value || "";
+      if(id === 'arrivalDate' || id === 'departureDate') updateDuration();
+      if(id === 'paxAdults' || id === 'paxKids') updatePaxText();
+      save();
+    });
+  });
+  // ---------- notes (last section; also printed at the end of the PDF) ----------
+  const notesInput = document.getElementById('notesInput');
+  function fillNotes(){ notesInput.value = state.notes || ""; }
+  notesInput.addEventListener('input', ()=>{ state.notes = notesInput.value; save(); });
+
+  // dates: open the calendar with a single click anywhere on the field
+  document.addEventListener('click', (e)=>{
+    const t = e.target;
+    if(t && t.matches && t.matches('input[type="date"]')){
+      try{ if(t.showPicker) t.showPicker(); }catch(_){ /* browser needs the native icon */ }
+    }
+  });
+
+  // ---------- profit controls ----------
+  const profitPctBtn = document.getElementById('profitPctBtn');
+  const profitFixedBtn = document.getElementById('profitFixedBtn');
+  const profitValueLabel = document.getElementById('profitValueLabel');
+  const profitValueInput = document.getElementById('profitValue');
+  profitPctBtn.addEventListener('click', ()=>{
+    state.profitType = 'pct'; profitPctBtn.classList.add('active'); profitFixedBtn.classList.remove('active');
+    profitValueLabel.textContent = 'Profit %'; save(); recalcAll();
+  });
+  profitFixedBtn.addEventListener('click', ()=>{
+    state.profitType = 'fixed'; profitFixedBtn.classList.add('active'); profitPctBtn.classList.remove('active');
+    profitValueLabel.textContent = 'Profit Amount (₹)'; save(); recalcAll();
+  });
+  profitValueInput.addEventListener('input', ()=>{
+    state.profitValue = profitValueInput.value; save(); recalcAll();
+  });
+
+  // ---------- in-app confirm (works everywhere, unlike the browser's own dialog) ----------
+  function askConfirm(message, okLabel, title){
+    return new Promise(resolve=>{
+      const m = document.getElementById('confirmModal');
+      document.getElementById('confirmTitle').textContent = title || 'Are you sure?';
+      document.getElementById('confirmMsg').textContent = message;
+      const okBtn = document.getElementById('confirmOk'), cancelBtn = document.getElementById('confirmCancel');
+      okBtn.textContent = okLabel || 'OK';
+      const done = (v)=>{ m.style.display = 'none'; okBtn.onclick = cancelBtn.onclick = m.onclick = null; resolve(v); };
+      okBtn.onclick = ()=> done(true);
+      cancelBtn.onclick = ()=> done(false);
+      m.onclick = (e)=>{ if(e.target === m) done(false); };
+      m.style.display = 'flex';
+    });
+  }
+  // true when something has been typed into the editor (so we only warn when work could be lost)
+  function editorHasData(){
+    const m = state.meta || {};
+    if(Object.keys(m).some(k => String(m[k]||"").trim() && !(k === 'tourOperator' && m[k] === (company.defaultTourOperator || "")))) return true;
+    const anyItem = (arr)=> (arr||[]).some(it => num(it.qty) || num(it.rate) || num(it.amount) || num(it.days) || String(it.name||"").trim());
+    return state.hotels.some(h => String(h.name||"").trim() || h.checkIn || h.checkOut || anyItem(h.items))
+      || anyItem(state.vehicles) || anyItem(state.addlTransport) || anyItem(state.services) || num(state.profitValue) > 0
+      || String(state.notes || "").trim() !== "";
+  }
+
+  // ---------- new quote ----------
+  document.getElementById('newQuoteBtn').addEventListener('click', async ()=>{
+    if(editorHasData() && !(await askConfirm("Start a new blank quote? What is on the screen now will be cleared.", "Start new", "New quote"))) return;
+    state = { meta:{clientName:"",tourOperator:(company.defaultTourOperator||""),quoteRef:"",paxAdults:"",paxKids:"",arrivalDate:"",departureDate:""},
+      hotels:[makeHotel()], vehicles:[makeVehicle()], addlTransport:[], services:[],
+      profitType:"pct", profitValue:0, notes:"", _savedId:null, _savedName:"", _amended:false };
+    refreshAmendBadge(); refreshEditingBar();
+    fillMetaFields();
+    fillNotes();
+    profitPctBtn.click();
+    profitValueInput.value = 0;
+    renderHotels(); renderVehicles(); refreshAddlTransport(); renderServices(); recalcAll();
+    window.scrollTo(0, 0);
+  });
+
+  // ---------- settings: opens in a genuinely separate window ----------
+  // exposed so the popup window can call back into this page directly (same-origin, same-JS-realm access via window.opener)
+  window.TravelCostApp = {
+    getCompany: () => company,
+    saveCompany: (data) => {
+      const prevOperator = company.defaultTourOperator || "";
+      ['pdfFontFamily','pdfFontColor','pdfFontSize','defaultTourOperator'].forEach(k=>{ if(data[k] !== undefined) company[k] = data[k]; });
+      company.defaultTourOperator = (company.defaultTourOperator || "").trim();
+      // a quote that is still on the default operator follows the new one (a saved quote being edited is left alone)
+      if(!state._savedId && (!state.meta.tourOperator || state.meta.tourOperator === prevOperator)){
+        state.meta.tourOperator = company.defaultTourOperator;
+        document.getElementById('tourOperator').value = company.defaultTourOperator;
+      }
+      const ok = saveCompany();
+      toast(ok ? "Settings saved" : "Couldn't save — storage is blocked in this browser", !ok);
+      return ok;
+    }
+  };
+
+  document.getElementById('settingsBtn').addEventListener('click', ()=>{
+    openSettingsWindow();
+  });
+
+  function openSettingsWindow(){
+    const c = company;
+    const page = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — TravelCost</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F7F5F0;--surface:#fff;--ink:#1B2B31;--ink-soft:#5B6B71;--line:#E3DFD5;--line-strong:#C9C3B4;--teal:#154B4A;--teal-deep:#0E3736;--sand:#B8863B;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:14px;}
+  .head{background:var(--teal);color:#F3EFE4;padding:16px 22px;}
+  .head h1{font-family:'Space Grotesk',sans-serif;font-size:17px;margin:0;font-weight:700;}
+  .head p{margin:4px 0 0;font-size:12px;color:#BFD6D3;}
+  .wrap{padding:20px 22px 90px;max-width:480px;}
+  .field{display:flex;flex-direction:column;gap:5px;margin-bottom:14px;}
+  .field label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-soft);font-weight:600;}
+  .field input{border:1px solid var(--line);border-radius:6px;padding:9px 10px;font-family:inherit;font-size:14px;background:var(--surface);color:var(--ink);}
+  .field input:focus{outline:none;border-color:var(--teal);}
+  .field select{border:1px solid var(--line);border-radius:6px;padding:9px 10px;font-family:inherit;font-size:14px;background:var(--surface);color:var(--ink);}
+  .field select:focus{outline:none;border-color:var(--teal);}
+  .field input[type="color"]{padding:4px;height:38px;cursor:pointer;}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .section-divider{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px;
+    color:var(--teal);margin:20px 0 12px;padding-top:14px;border-top:1px solid var(--line);
+  }
+  .footer{position:fixed;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--line);padding:12px 22px;display:flex;justify-content:flex-end;gap:8px;}
+  button{font-family:inherit;font-weight:600;font-size:13px;border-radius:8px;border:none;padding:10px 18px;cursor:pointer;}
+  .btn-primary{background:var(--sand);color:#2B1E08;}
+  .btn-outline{background:transparent;border:1px solid var(--line-strong);color:var(--ink);}
+  .status{font-size:12px;color:var(--ink-soft);align-self:center;margin-right:auto;}
+  .notice{background:#E7F0EE;border:1px solid #B9D3CF;border-radius:10px;padding:12px 14px;font-size:12.5px;line-height:1.5;margin-bottom:14px;color:var(--teal-deep);}
+  .notice.warn{background:#F6ECD6;border-color:#E0C896;color:#6B4A12;}
+  .notice b{display:block;margin-bottom:3px;}
+  .notice code{background:rgba(0,0,0,.07);padding:1px 5px;border-radius:4px;font-size:12px;}
+  .ro-list{display:grid;gap:10px;}
+  .ro-list label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-soft);font-weight:600;}
+  .ro-list p{margin:2px 0 0;padding:9px 10px;background:#EFEDE6;border:1px solid var(--line);border-radius:6px;word-break:break-word;}
+  @media (max-width:380px){
+    .field-row{grid-template-columns:1fr;}
+    .wrap{padding:16px 16px 90px;}
+  }
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Settings</h1>
+    <p>Your tour operator name and how your PDF looks. Saved on this device.</p>
+  </div>
+  <div class="wrap">
+    <div class="section-divider" style="margin-top:0;border-top:0;padding-top:0;">Tour Operator</div>
+    <div class="field">
+      <label>Tour Operator Name</label>
+      <input id="tourOperatorDefault" placeholder="e.g. Kashmir Holidays" value="${escapeHtml(c.defaultTourOperator||'')}">
+      <small style="color:var(--ink-soft);font-size:11.5px;margin-top:2px;">Fixed: filled in automatically on every new quote, so you don't have to type it again.</small>
+    </div>
+
+    <div class="section-divider">PDF Appearance</div>
+    <div class="field">
+      <label>Font Type</label>
+      <select id="pdfFontFamily">
+        ${FONT_OPTIONS.map(f=>`<option value="${f.value}"${f.value===(c.pdfFontFamily||'poppins')?' selected':''}>${f.label}</option>`).join('')}
+      </select>
+    </div>
+    <div class="field-row">
+      <div class="field"><label>Font Colour</label><input type="color" id="pdfFontColor" value="${c.pdfFontColor||'#000000'}"></div>
+      <div class="field">
+        <label>Font Size</label>
+        <select id="pdfFontSize">
+          <option value="small"${(c.pdfFontSize||'medium')==='small'?' selected':''}>Small</option>
+          <option value="medium"${(c.pdfFontSize||'medium')==='medium'?' selected':''}>Medium (Default)</option>
+          <option value="large"${(c.pdfFontSize||'medium')==='large'?' selected':''}>Large</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span class="status" id="statusMsg"></span>
+    <button class="btn-outline" onclick="window.close()">Close</button>
+    <button class="btn-primary" onclick="doSave()">Save</button>
+  </div>
+  <script>
+    function doSave(){
+      const data = {
+        defaultTourOperator: document.getElementById('tourOperatorDefault').value,
+        pdfFontFamily: document.getElementById('pdfFontFamily').value,
+        pdfFontColor: document.getElementById('pdfFontColor').value,
+        pdfFontSize: document.getElementById('pdfFontSize').value
+      };
+      if(window.opener && window.opener.TravelCostApp){
+        const ok = window.opener.TravelCostApp.saveCompany(data);
+        document.getElementById('statusMsg').textContent = ok ? "Saved ✓" : "Save failed";
+        if(ok) setTimeout(()=> window.close(), 500);
+      } else {
+        document.getElementById('statusMsg').textContent = "Couldn't reach the main TravelCost window — keep it open and retry.";
+      }
+    }
+  <\/script>
+</body>
+</html>`;
+    let win = null;
+    try{
+      win = window.open('', 'travelcost_settings', 'width=520,height=680');
+    }catch(e){ win = null; }
+    if(!win){
+      alert("Your browser blocked the settings pop-up window. Please allow pop-ups for this page and tap the settings icon again.");
+      return;
+    }
+    win.document.open();
+    win.document.write(page);
+    win.document.close();
+    win.focus();
+  }
+
+  // ---------- saved quotes (multiple named documents) ----------
+  function getSavedList(){
+    try{ return JSON.parse(localStorage.getItem(SAVED_KEY)) || []; }catch(e){ return []; }
+  }
+  function setSavedList(list){
+    try{ localStorage.setItem(SAVED_KEY, JSON.stringify(list)); return true; }
+    catch(e){ console.error("TravelCost: could not save quote list", e); return false; }
+  }
+
+  const saveDocModal = document.getElementById('saveDocModal');
+  const saveDocName = document.getElementById('saveDocName');
+  document.getElementById('saveDocBtn').addEventListener('click', ()=>{
+    const suggested = state.meta.quoteRef || state.meta.clientName || "";
+    let prefill = state._savedName || suggested || "";
+    if(state._amended && !/amended costing/i.test(prefill)) prefill = (prefill ? prefill + " — " : "") + "Amended Costing";
+    saveDocName.value = prefill;
+    document.getElementById('saveAsNew').checked = false;
+    document.getElementById('saveAsNewRow').style.display = state._savedId ? 'flex' : 'none';
+    saveDocModal.style.display = 'flex';
+    setTimeout(()=> saveDocName.focus(), 30);
+  });
+  document.getElementById('saveDocCancel').addEventListener('click', ()=> saveDocModal.style.display='none');
+  saveDocModal.addEventListener('click', (e)=>{ if(e.target===saveDocModal) saveDocModal.style.display='none'; });
+  // writes the current costing into Saved Quotes (over the same record when it was loaded from there)
+  function persistSavedQuote(rawName, asNew){
+    let name = (rawName || "").trim() || "Untitled Quote";
+    if(state._amended && !/amended costing/i.test(name)) name += " — Amended Costing";
+    const list = getSavedList();
+    const useId = (!asNew && state._savedId) ? state._savedId : uid();
+    const existingIdx = list.findIndex(x=>x.id===useId);
+    const record = { id: useId, name: name, savedAt: new Date().toISOString(), data: JSON.parse(JSON.stringify(state)) };
+    if(existingIdx > -1) list[existingIdx] = record; else list.unshift(record);
+    const ok = setSavedList(list);
+    if(ok){ state._savedId = record.id; state._savedName = name; refreshEditingBar(); }   // (not an edit, so no save() here)
+    toast(ok ? `Saved as "${name}"` : "Couldn't save — storage is blocked in this browser", !ok);
+    return ok;
+  }
+  document.getElementById('saveDocConfirm').addEventListener('click', ()=>{
+    persistSavedQuote(saveDocName.value, document.getElementById('saveAsNew').checked);
+    saveDocModal.style.display = 'none';
+  });
+  document.getElementById('updateSavedBtn').addEventListener('click', ()=>{
+    persistSavedQuote(state._savedName, false);
+  });
+
+  const savedListModal = document.getElementById('savedListModal');
+  const savedListWrap = document.getElementById('savedListWrap');
+  const savedSearch = document.getElementById('savedSearch');
+  // ---- PDFs tab: a copy of every quotation that was exported, so it can be opened / printed again ----
+  function getPdfList(){
+    try{ return JSON.parse(localStorage.getItem(PDF_KEY)) || []; }catch(e){ return []; }
+  }
+  function setPdfList(list){
+    const copy = list.slice(0, 60);
+    while(true){
+      try{ localStorage.setItem(PDF_KEY, JSON.stringify(copy)); return true; }
+      catch(e){ if(copy.length <= 1) return false; copy.pop(); }   // storage full: drop the oldest copy and retry
+    }
+  }
+  function recordPdf(docHtml, info){
+    const list = getPdfList().filter(p => p.docHtml !== docHtml);   // same PDF exported again -> just refresh its date
+    list.unshift(Object.assign({ id: uid(), exportedAt: new Date().toISOString(), docHtml }, info));
+    if(setPdfList(list)) toast("PDF copy kept in Saved Quotes → PDFs");
+  }
+  function pdfRecordFromState(){
+    return { tripId: state.meta.quoteRef || "", client: state.meta.clientName || "", tourOperator: state.meta.tourOperator || "",
+             name: state._savedName || "", amended: !!state._amended, total: finalTotal() };
+  }
+  // builds the PDF of a saved quote without loading it into the editor
+  async function openPdfForSavedRecord(rec){
+    try{ await loadCompany(); }catch(e){}
+    const prev = state;
+    let docHtml, info;
+    try{
+      state = migrateState(JSON.parse(JSON.stringify(rec.data)));
+      state.meta = Object.assign({clientName:"",tourOperator:"",quoteRef:"",paxAdults:"",paxKids:"",arrivalDate:"",departureDate:""}, state.meta||{});
+      state._amended = !!(rec.data && rec.data._amended);
+      state._savedName = rec.name;
+      docHtml = buildPrintDocHtml(false, true);
+      info = pdfRecordFromState();
+    } finally { state = prev; }
+    savedListModal.style.display = 'none';
+    openDocWindow(docHtml, { withPrintTools:true, title:'PDF — ' + rec.name, trip: info.tripId, amended: info.amended, record: info });
+  }
+
+  let savedTab = 'quotes';
+  function setSavedTab(tab){
+    savedTab = tab;
+    document.getElementById('tabQuotes').classList.toggle('active', tab === 'quotes');
+    document.getElementById('tabPdfs').classList.toggle('active', tab === 'pdfs');
+    renderSavedList();
+  }
+  document.getElementById('tabQuotes').addEventListener('click', ()=> setSavedTab('quotes'));
+  document.getElementById('tabPdfs').addEventListener('click', ()=> setSavedTab('pdfs'));
+
+  function renderPdfList(){
+    const full = getPdfList();
+    if(!full.length){
+      savedListWrap.innerHTML = `<div class="empty-note">No PDFs yet. When you use Export to PDF → Print / Save as PDF, a copy is kept here so you can open it again.</div>`;
+      return;
+    }
+    const q = (savedSearch.value || "").trim().toLowerCase();
+    const list = !q ? full : full.filter(p => [p.tripId, p.client, p.tourOperator, p.name].some(v => String(v||"").toLowerCase().includes(q)));
+    if(!list.length){
+      savedListWrap.innerHTML = `<div class="empty-note">No PDF found for "${escapeHtml(savedSearch.value.trim())}".</div>`;
+      return;
+    }
+    savedListWrap.innerHTML = "";
+    list.forEach(p=>{
+      const when = new Date(p.exportedAt).toLocaleString('en-IN', {day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+      const row = document.createElement('div');
+      row.className = 'saved-item';
+      row.innerHTML = `
+        <div class="info">
+          <div class="name">📄 ${escapeHtml(p.tripId || "No Trip ID")}${p.client ? ' — ' + escapeHtml(p.client) : ''}${p.amended ? ' <span class="amend-pill">Amended Costing</span>' : ''}</div>
+          <div class="meta">${p.tourOperator ? escapeHtml(p.tourOperator) + ' · ' : ''}Exported ${escapeHtml(when)} · Total ${fmt(p.total)}</div>
+        </div>
+        <div class="actions">
+          <button class="load" data-action="open">Open</button>
+          <button class="del" data-action="del">Delete</button>
+        </div>`;
+      row.querySelector('[data-action="open"]').addEventListener('click', ()=>{
+        savedListModal.style.display = 'none';
+        openDocWindow(p.docHtml, { withPrintTools:true, title:'PDF — ' + (p.tripId || 'Quotation'), trip: p.tripId, amended: p.amended,
+          record: { tripId:p.tripId, client:p.client, tourOperator:p.tourOperator, name:p.name, amended:p.amended, total:p.total } });
+      });
+      row.querySelector('[data-action="del"]').addEventListener('click', async ()=>{
+        if(!(await askConfirm("Delete this PDF copy? The saved quote itself is not affected.", "Delete", "Delete PDF copy"))) return;
+        setPdfList(getPdfList().filter(x=>x.id!==p.id));
+        renderSavedList();
+      });
+      savedListWrap.appendChild(row);
+    });
+  }
+
+  function renderSavedList(){
+    const fullList = getSavedList();
+    document.getElementById('tabQuotes').textContent = 'Quotes (' + fullList.length + ')';
+    document.getElementById('tabPdfs').textContent = 'PDFs (' + getPdfList().length + ')';
+    if(savedTab === 'pdfs'){ renderPdfList(); return; }
+    if(!fullList.length){
+      savedListWrap.innerHTML = `<div class="empty-note">No saved quotes yet. Use "Save" to store this one.</div>`;
+      return;
+    }
+    // search by Trip ID or name (saved name, client, tour operator, hotel names)
+    const q = (savedSearch.value || "").trim().toLowerCase();
+    const list = !q ? fullList : fullList.filter(rec=>{
+      const m = (rec.data && rec.data.meta) || {};
+      return [m.quoteRef, rec.name, m.clientName, m.tourOperator, ((rec.data && rec.data.hotels) || []).map(h => h.name).join(" ")]
+        .some(v => String(v||"").toLowerCase().includes(q));
+    });
+    if(!list.length){
+      savedListWrap.innerHTML = `<div class="empty-note">No saved quote found for "${escapeHtml(savedSearch.value.trim())}".</div>`;
+      return;
+    }
+    savedListWrap.innerHTML = "";
+    list.forEach(rec=>{
+      const d = rec.data || {};
+      const ft = (function(){
+        try{
+          const hotelsSum = (d.hotels||[]).reduce((a,h)=>{
+            if(h.items && h.items.length) return a + h.items.reduce((x,it)=>x+hotelItemAmount(h,it),0);
+            return a + num(h.rooms)*num(h.roomRate) + num(h.extrabeds)*num(h.extrabedRate) + num(h.cnb)*num(h.cnbRate);
+          }, 0);
+          const inclSum = (d.inclusions||[]).reduce((a,i)=>a+num(i.amount),0); // legacy global inclusions, if any
+          const vSum = (d.vehicles||[]).reduce((a,v)=>a+num(v.days)*num(v.rate),0);
+          const aSum = (d.addlTransport||[]).reduce((a,i)=>a+num(i.amount),0);
+          const sSum = (d.services||[]).reduce((a,s)=>a+num(s.qty)*num(s.rate),0);
+          const gt = hotelsSum + inclSum + vSum + aSum + sSum;
+          const pf = d.profitType === 'fixed' ? num(d.profitValue) : gt*(num(d.profitValue)/100);
+          return gt + pf;
+        }catch(e){ return 0; }
+      })();
+      const dateStr = new Date(rec.savedAt).toLocaleDateString('en-IN', {day:'2-digit',month:'short',year:'numeric'});
+      const row = document.createElement('div');
+      row.className = 'saved-item';
+      row.innerHTML = `
+        <div class="info">
+          <div class="name">${escapeHtml(rec.name)}${d._amended ? ' <span class="amend-pill">Amended Costing</span>' : ''}</div>
+          <div class="meta">${d.meta&&d.meta.quoteRef ? 'Trip ID: <b>'+escapeHtml(d.meta.quoteRef)+'</b> · ' : ''}${dateStr}${d.meta&&d.meta.arrivalDate ? ' · Arrival '+escapeHtml(formatDateNice(d.meta.arrivalDate)) : ''} · Total ${fmt(ft)}</div>
+        </div>
+        <div class="actions">
+          <button class="load" data-action="load">Edit</button>
+          <button class="pdf" data-action="pdf">PDF</button>
+          <button class="del" data-action="del">Delete</button>
+        </div>
+      `;
+      row.querySelector('[data-action="pdf"]').addEventListener('click', ()=> openPdfForSavedRecord(rec));
+      row.querySelector('[data-action="load"]').addEventListener('click', async ()=>{
+        if(editorHasData() && !(await askConfirm(`Open "${rec.name}" for editing? What is on the screen now will be replaced.`, "Open", "Edit saved quote"))) return;
+        suppressAmend = true;   // opening is not an edit
+        state = migrateState(JSON.parse(JSON.stringify(rec.data)));
+        state.meta = Object.assign({clientName:"",tourOperator:"",quoteRef:"",paxAdults:"",paxKids:"",arrivalDate:"",departureDate:""}, state.meta||{});
+        state._savedId = rec.id;
+        state._savedName = rec.name;
+        state._amended = !!state._amended;
+        state.notes = state.notes || "";
+        fillMetaFields();
+        fillNotes();
+        if(state.profitType === 'fixed'){ profitFixedBtn.click(); } else { profitPctBtn.click(); }
+        profitValueInput.value = state.profitValue || 0;
+        renderHotels(); renderVehicles(); refreshAddlTransport(); renderServices(); recalcAll();
+        suppressAmend = false;
+        refreshAmendBadge(); refreshEditingBar();
+        savedListModal.style.display = 'none';
+        window.scrollTo(0, 0);
+        toast(`Editing "${rec.name}" — change anything, then tap Update saved quote`);
+      });
+      row.querySelector('[data-action="del"]').addEventListener('click', async ()=>{
+        if(!(await askConfirm(`Delete saved quote "${rec.name}"? This cannot be undone.`, "Delete", "Delete quote"))) return;
+        setSavedList(getSavedList().filter(x=>x.id!==rec.id));
+        renderSavedList();
+      });
+      savedListWrap.appendChild(row);
+    });
+  }
+  savedSearch.addEventListener('input', renderSavedList);
+  document.getElementById('savedListBtn').addEventListener('click', ()=>{
+    savedSearch.value = "";
+    savedTab = 'quotes';
+    document.getElementById('tabQuotes').classList.add('active');
+    document.getElementById('tabPdfs').classList.remove('active');
+    renderSavedList();
+    savedListModal.style.display = 'flex';
+    setTimeout(()=> savedSearch.focus(), 40);
+  });
+  document.getElementById('savedListClose').addEventListener('click', ()=> savedListModal.style.display='none');
+  savedListModal.addEventListener('click', (e)=>{ if(e.target===savedListModal) savedListModal.style.display='none'; });
+
+  // ---------- export / preview (both open in separate browser windows) ----------
+  const exportModal = document.getElementById('exportModal');
+  const exportModalTitle = document.getElementById('exportModalTitle');
+  const exportModalSub = document.getElementById('exportModalSub');
+  const exportGoBtn = document.getElementById('exportGo');
+  let pendingAction = 'export'; // 'export' | 'preview'
+
+  function openOptionsModal(action){
+    pendingAction = action;
+    if(action === 'preview'){
+      exportModalTitle.textContent = 'Preview Quotation';
+      exportModalSub.textContent = "Choose what appears on the client copy, then open the preview.";
+      exportGoBtn.textContent = 'Open Preview';
+    } else {
+      exportModalTitle.textContent = 'Export to PDF';
+      exportModalSub.textContent = "Choose what appears on the client copy, then export it as a PDF.";
+      exportGoBtn.textContent = 'Export to PDF';
+    }
+    exportModal.style.display = 'flex';
+  }
+  document.getElementById('exportBtn').addEventListener('click', ()=> openOptionsModal('export'));
+  document.getElementById('previewBtn').addEventListener('click', ()=> openOptionsModal('preview'));
+  document.getElementById('exportCancel').addEventListener('click', ()=> exportModal.style.display='none');
+  exportModal.addEventListener('click', (e)=>{ if(e.target===exportModal) exportModal.style.display='none'; });
+
+  exportGoBtn.addEventListener('click', async ()=>{
+    const showProfitLine = document.getElementById('showProfitLine').checked;
+    const showInclusions = document.getElementById('showInclusionsDetail').checked;
+    const action = pendingAction;
+    exportModal.style.display = 'none';
+    try{ await loadCompany(); }catch(e){}          // pick up any change made to company.json on GitHub
+    const docHtml = buildPrintDocHtml(showProfitLine, showInclusions);
+    if(action === 'preview'){
+      openDocWindow(docHtml, { withPrintTools:false, title:'Quotation Preview' });
+    } else {
+      openDocWindow(docHtml, { withPrintTools:true, title:'Export to PDF', record: pdfRecordFromState() });
+    }
+  });
+
+  function buildFontSizeOverrideCSS(size){
+    // Medium matches the original design's baseline sizes — only Small/Large need overrides.
+    if(size === 'small'){
+      return `
+        .doc-company .cname{font-size:18px;}
+        .doc-meta, .doc-company .ctag{font-size:10.5px;}
+        .doc-company .ccontact{font-size:10px;}
+        .doc-meta .qtitle{font-size:10px;}
+        .doc-client{font-size:11px;}
+        .doc-client div span{font-size:9px;}
+        .doc-section-title{font-size:12px;}
+        .doc-hotel-name{font-size:11.5px;}
+        .doc-hotel-dates{font-size:10px;}
+        .doc-hotels-grand-total{font-size:12px;}
+        table.doc-table{font-size:11px;}
+        table.doc-table th{font-size:9px;}
+        .doc-summary-line{font-size:11.5px;}
+        .doc-summary-line.total{font-size:14px;}
+        .doc-footer{font-size:9.5px;}
+        .doc-notes-body{font-size:11px;}
+      `;
+    }
+    if(size === 'large'){
+      return `
+        .doc-company .cname{font-size:23px;}
+        .doc-meta, .doc-company .ctag{font-size:13px;}
+        .doc-company .ccontact{font-size:12.5px;}
+        .doc-meta .qtitle{font-size:12.5px;}
+        .doc-client{font-size:14px;}
+        .doc-client div span{font-size:11px;}
+        .doc-section-title{font-size:15px;}
+        .doc-hotel-name{font-size:14px;}
+        .doc-hotel-dates{font-size:12.5px;}
+        .doc-hotels-grand-total{font-size:15px;}
+        table.doc-table{font-size:14px;}
+        table.doc-table th{font-size:11.5px;}
+        .doc-summary-line{font-size:14.5px;}
+        .doc-summary-line.total{font-size:19px;}
+        .doc-footer{font-size:12px;}
+        .doc-notes-body{font-size:14px;}
+      `;
+    }
+    return "";
+  }
+  function buildDocFontOverrideCSS(){
+    const fontOpt = getFontOption(company.pdfFontFamily);
+    const color = company.pdfFontColor || '#000000';
+    const sizeCSS = buildFontSizeOverrideCSS(company.pdfFontSize || 'medium');
+    const familyOverride = `--display:${fontOpt.stack};--mono:${fontOpt.stack};`;
+    const bodyFontOverride = `body{font-family:${fontOpt.stack};}`;
+    return `
+      :root{--ink:${color};--ink-soft:${color};--teal-deep:${color};${familyOverride}}
+      .doc-meta .qtitle{color:var(--ink);}
+      ${bodyFontOverride}
+      ${sizeCSS}
+    `;
+  }
+  function buildDocGoogleFontsHref(){
+    const fontOpt = getFontOption(company.pdfFontFamily);
+    let families = ['IBM+Plex+Mono:wght@400;600','IBM+Plex+Sans:wght@400;500;600;700','Space+Grotesk:wght@500;600;700'];
+    if(fontOpt.google && !families.some(f=>f.startsWith(fontOpt.google.split(':')[0]))){
+      families.push(fontOpt.google);
+    }
+    return `https://fonts.googleapis.com/css2?family=${families.join('&family=')}&display=swap`;
+  }
+
+  // ---------- quotation viewer (in-app, never blocked by pop-up blockers) ----------
+  const docViewer = document.getElementById('docViewer');
+  const viewerFrame = document.getElementById('viewerFrame');
+  const viewerTitle = document.getElementById('viewerTitle');
+  const viewerHint = document.getElementById('viewerHint');
+  const viewerPrintBtn = document.getElementById('viewerPrintBtn');
+  const viewerNewWinBtn = document.getElementById('viewerNewWinBtn');
+  let currentViewer = { docHtml:"", opts:{} };
+
+  // Runs inside the quotation page: shrinks the whole costing to fit ONE A4 page when it has a lot of detail.
+  const FIT_SCRIPT = `
+(function(){
+  var MM = 96 / 25.4, PAGE_W = 182 * MM, PAGE_H = 277 * MM * 0.985, MIN = 0.3;
+  var root = document.documentElement;
+  function els(){ return { wrap: document.querySelector('.fit-wrap'), doc: document.querySelector('.doc') }; }
+  function reset(){
+    var e = els(); root.classList.remove('printing');
+    if(!e.doc) return;
+    e.doc.style.transform = ''; e.doc.style.width = ''; e.doc.style.transformOrigin = ''; e.wrap.style.height = '';
+  }
+  function fit(){
+    var e = els(); if(!e.doc) return 1;
+    root.classList.add('printing');
+    e.doc.style.transform = ''; e.doc.style.width = ''; e.wrap.style.height = '';
+    var hl = e.doc.offsetHeight, s = 1;
+    if(hl <= PAGE_H) return 1;
+    for(var i = 0; i < 8; i++){
+      var next = Math.max(MIN, Math.min(1, PAGE_H / hl));
+      if(i > 0 && Math.abs(next - s) < 0.004) break;
+      s = next;
+      e.doc.style.width = (PAGE_W / s) + 'px';
+      hl = e.doc.offsetHeight;
+    }
+    while(hl * s > PAGE_H && s > MIN){
+      s = Math.max(MIN, s * 0.98);
+      e.doc.style.width = (PAGE_W / s) + 'px';
+      hl = e.doc.offsetHeight;
+    }
+    e.doc.style.transformOrigin = '0 0';
+    e.doc.style.transform = 'scale(' + s + ')';
+    e.wrap.style.height = Math.ceil(hl * s) + 'px';
+    return s;
+  }
+  window.fitForPrint = fit;
+  window.resetFit = reset;
+  window.getFitScale = function(){ var s = fit(); reset(); return s; };
+  window.addEventListener('beforeprint', fit);
+  window.addEventListener('afterprint', reset);
+})();
+  `;
+
+  function buildDocPage(docHtml, opts, withToolbar){
+    const trip = formatTripId(opts.trip !== undefined ? opts.trip : (state.meta.quoteRef || ""));
+    const isAmended = opts.amended !== undefined ? opts.amended : state._amended;
+    const pageTitle = `${company.name||"Travel Quotation"} — ${isAmended ? "Amended Costing" : "Quotation"}${trip ? " " + trip : ""}`;
+    const toolbarHtml = !withToolbar ? "" : (opts.withPrintTools
+      ? `<div class="doc-toolbar no-print">
+           <button onclick="window.fitForPrint&&window.fitForPrint();window.print()">🖨️ Print / Save as PDF</button>
+           <span class="doc-toolbar-hint">Use your browser's Print dialog → Destination: "Save as PDF" to download.</span>
+         </div>`
+      : `<div class="doc-toolbar no-print">
+           <span class="doc-toolbar-hint">This is a preview only. Use "Export to PDF" from the main app to print or save it.</span>
+         </div>`);
+    return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHtml(pageTitle)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="${buildDocGoogleFontsHref()}" rel="stylesheet">
+<style>${DOC_WINDOW_CSS}</style>
+<style>${buildDocFontOverrideCSS()}</style>
+</head>
+<body>
+  ${toolbarHtml}
+  <div class="fit-wrap"><div class="punch p1"></div><div class="punch p2"></div>${docHtml}</div>
+  <script>${FIT_SCRIPT}<\/script>
+</body>
+</html>`;
+  }
+
+  function openDocWindow(docHtml, opts){
+    opts = opts || {};
+    currentViewer = { docHtml, opts };
+    viewerTitle.textContent = opts.title || "Quotation";
+    viewerPrintBtn.style.display = opts.withPrintTools ? "" : "none";
+    viewerHint.textContent = "";
+    viewerFrame.onload = updateFitHint;
+    viewerFrame.srcdoc = buildDocPage(docHtml, opts, false);
+    docViewer.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  // tells the user how the costing will sit on the printed page
+  function updateFitHint(){
+    try{
+      const cw = viewerFrame.contentWindow;
+      const apply = ()=>{
+        const s = cw.getFitScale ? cw.getFitScale() : 1;
+        viewerHint.textContent = s < 0.999 ? `Prints on 1 page — auto-shrunk to ${Math.round(s*100)}%` : 'Prints on 1 page';
+      };
+      apply();
+      if(cw.document.fonts && cw.document.fonts.ready) cw.document.fonts.ready.then(apply);
+    }catch(e){}
+  }
+  function closeDocViewer(){
+    docViewer.style.display = 'none';
+    viewerFrame.onload = null;
+    viewerFrame.srcdoc = "";
+    document.body.style.overflow = '';
+  }
+  document.getElementById('viewerCloseBtn').addEventListener('click', closeDocViewer);
+  document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape' && docViewer.style.display !== 'none') closeDocViewer(); });
+
+  // Print / Save as PDF — prints only the quotation (the iframe), not the whole app
+  viewerPrintBtn.addEventListener('click', ()=>{
+    try{
+      const cw = viewerFrame.contentWindow;
+      if(cw.fitForPrint) cw.fitForPrint();   // shrink to one A4 page if there is a lot of detail
+      cw.focus();
+      cw.print();
+      if(currentViewer.opts && currentViewer.opts.record) recordPdf(currentViewer.docHtml, currentViewer.opts.record);
+    }catch(e){
+      alert("Couldn't open the print dialog. Tap 'Open in new window' and print from there.");
+    }
+  });
+
+  // Optional: same document in its own browser window (opened from a tap, so it is allowed)
+  viewerNewWinBtn.addEventListener('click', ()=>{
+    const page = buildDocPage(currentViewer.docHtml, currentViewer.opts, true);
+    const url = URL.createObjectURL(new Blob([page], { type:'text/html' }));
+    const w = window.open(url, '_blank');
+    if(!w) alert("Your browser blocked the new window. You can still print from this screen.");
+    else if(currentViewer.opts && currentViewer.opts.record) recordPdf(currentViewer.docHtml, currentViewer.opts.record);
+    setTimeout(()=> URL.revokeObjectURL(url), 60000);
+  });
+
+  const DOC_WINDOW_CSS = `
+    *{box-sizing:border-box;}
+    body{margin:0;background:#EFEDE6;font-family:'IBM Plex Sans',-apple-system,'Segoe UI',Roboto,sans-serif;}
+    :root{--teal:#154B4A;--teal-deep:#0E3736;--ink:#000000;--ink-soft:#5B6B71;--line:#E3DFD5;--line-strong:#C9C3B4;--mono:'IBM Plex Mono',monospace;--display:'Space Grotesk','IBM Plex Sans',sans-serif;}
+    .doc-toolbar{display:flex;align-items:center;gap:14px;justify-content:center;padding:14px;background:#154B4A;flex-wrap:wrap;text-align:center;}
+    .doc-toolbar button{background:#B8863B;color:#2B1E08;border:none;border-radius:8px;padding:10px 18px;font-weight:600;font-size:13.5px;cursor:pointer;font-family:'IBM Plex Sans',sans-serif;}
+    .doc-toolbar-hint{color:#D9E7E5;font-size:11.5px;}
+    .doc{max-width:800px;margin:20px auto;background:#fff;color:var(--ink);padding:36px 40px;box-shadow:0 2px 14px rgba(20,30,30,.12);}
+    .doc-header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--teal);padding-bottom:14px;margin-bottom:18px;}
+    .doc-company .cname{font-family:var(--display);font-size:20px;font-weight:700;color:var(--teal-deep);}
+    .doc-company .ctag{font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+    .doc-company .ccontact{font-size:11px;color:var(--ink-soft);margin-top:6px;line-height:1.5;}
+    .doc-meta{text-align:right;font-size:11.5px;color:var(--ink-soft);}
+    .doc-meta .qtitle{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--teal);font-weight:600;}
+    .doc-client{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 14px;margin-bottom:20px;font-size:12px;}
+    .doc-client div span{display:block;color:var(--ink-soft);font-size:10px;text-transform:uppercase;letter-spacing:.4px;}
+    .doc-section-title{font-family:var(--display);font-weight:600;font-size:13px;color:var(--teal-deep);margin:18px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line);}
+    .doc-hotel-block{margin-bottom:14px;}
+    .doc-hotel-name{font-family:var(--display);font-weight:600;font-size:12.5px;color:var(--teal-deep);margin-bottom:4px;}
+    .doc-hotel-dates{font-family:'IBM Plex Sans',sans-serif;font-weight:400;font-size:11px;color:var(--ink-soft);}
+    .doc-hotels-grand-total{display:flex;justify-content:space-between;font-family:var(--mono);font-weight:700;font-size:13px;color:var(--teal-deep);border-top:1.5px solid var(--teal);padding-top:8px;margin-top:6px;}
+    table.doc-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:6px;}
+    table.doc-table th{text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink-soft);padding:5px 6px;border-bottom:1px solid var(--line-strong);}
+    table.doc-table td{padding:6px 6px;border-bottom:1px solid var(--line);}
+    table.doc-table td.num, table.doc-table th.num{text-align:right;font-family:var(--mono);}
+    .doc-subtotal-row td{font-weight:600;border-top:1px solid var(--line-strong);border-bottom:none;font-family:var(--mono);}
+    .doc-summary{margin-top:22px;display:flex;justify-content:flex-end;}
+    .doc-summary-box{width:280px;}
+    .doc-summary-line{display:flex;justify-content:space-between;font-size:12.5px;padding:5px 0;}
+    .doc-summary-line.total{border-top:2px solid var(--teal);margin-top:6px;padding-top:10px;font-size:16px;font-weight:700;color:var(--teal-deep);}
+    .doc-footer{margin-top:34px;padding-top:12px;border-top:1px solid var(--line);font-size:10.5px;color:var(--ink-soft);}
+    .doc-notes{margin-top:22px;break-inside:avoid;}
+    .doc-notes-body{white-space:pre-line;font-size:12px;line-height:1.6;}
+    @media (max-width:600px){
+      html:not(.printing) .doc{padding:20px 16px;margin:10px auto;}
+      html:not(.printing) .doc-header{flex-direction:column;gap:12px;}
+      html:not(.printing) .doc-meta{text-align:left;}
+      html:not(.printing) .doc-client{grid-template-columns:1fr 1fr;}
+      html:not(.printing) .doc-summary{justify-content:flex-start;}
+      html:not(.printing) .doc-summary-box{width:100%;}
+      html:not(.printing) table.doc-table{font-size:11px;}
+    }
+    /* punch-hole marks (2-hole punch: holes 80 mm apart, centred on the left edge) */
+    .fit-wrap{position:relative;}
+    .punch{position:absolute;z-index:2;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#d9d6cc;
+      box-shadow:inset 0 2px 4px rgba(0,0,0,.38), 0 1px 0 rgba(255,255,255,.8);
+      left:calc(max(0px, (100% - 800px) / 2) + 14px);}
+    .punch.p1{top:calc(50% - 151px);}
+    .punch.p2{top:calc(50% + 151px);}
+    .doc{min-height:460px;}
+    @media (max-width:600px){
+      html:not(.printing) .punch{left:2px;width:11px;height:11px;margin-top:-5.5px;}
+    }
+    @page{size:A4 portrait;margin:0;}   /* spacing is added inside the page instead, so the punch marks can sit at the paper edge */
+    /* A4 print layout — also applied by the fit script just before printing, so it can measure the real page */
+    html.printing body{background:#fff;}
+    html.printing .doc-toolbar{display:none !important;}
+    html.printing .doc{width:182mm;max-width:none;margin:0;padding:0;box-shadow:none;min-height:0;}
+    html.printing body{margin:0;}
+    html.printing .fit-wrap{overflow:hidden;padding:10mm 10mm 10mm 18mm;width:182mm;box-sizing:content-box;}
+    @media print{
+      body{background:#fff;}
+      .no-print{display:none !important;}
+      .doc{box-shadow:none;margin:0;max-width:none;padding:0;width:182mm;min-height:0;}
+      body{margin:0;}
+      .fit-wrap{overflow:hidden;padding:10mm 10mm 10mm 18mm;width:182mm;box-sizing:content-box;}
+      /* printed marks: thin rings near the left paper edge, repeated on every page */
+      .punch{position:fixed;width:6mm;height:6mm;margin-top:-3mm;left:7mm;background:transparent;box-shadow:none;border:0.35mm solid #6b6b6b;}
+      .punch.p1{top:calc(50% - 40mm);}
+      .punch.p2{top:calc(50% + 40mm);}
+    }
+  `;
+
+  function buildPrintDocHtml(showProfitLine, showInclusions){
+    const m = state.meta;
+
+    let hotelsBlocksHtml = "";
+    state.hotels.forEach((h, hIdx)=>{
+      const hname = titleCase(h.name) || `Hotel ${hIdx+1}`;
+      const items = (h.items||[]).filter(it=>{
+        if(!showInclusions && it.type==='inclusion') return false;
+        return num(it.qty)>0 || num(it.rate)>0;
+      });
+      if(!items.length) return; // skip hotels with nothing entered
+      const nightsN = nightsBetween(h.checkIn, h.checkOut);
+      const hasNights = nightsN !== null && nightsN >= 1;
+      const rows = items.map(it=>{
+        const label = hotelItemTypeLabel(it.type);
+        const nightsCell = hasNights ? `<td class="num">${itemPerNight(it) ? pad2(nightsN) : "—"}</td>` : "";
+        return `<tr><td>${escapeHtml(label)}</td><td class="num">${num(it.qty)}</td><td class="num">${fmt(it.rate)}</td>${nightsCell}<td class="num">${fmt(hotelItemAmount(h, it))}</td></tr>`;
+      });
+      const dateBits = [];
+      if(h.checkIn) dateBits.push("Check-in: " + formatDateNice(h.checkIn));
+      if(h.checkOut) dateBits.push("Check-out: " + formatDateNice(h.checkOut));
+      const hotelNights = nightsBetween(h.checkIn, h.checkOut);
+      if(hotelNights !== null) dateBits.push(formatNights(hotelNights));
+      const subtotal = items.reduce((a,it)=>a+hotelItemAmount(h, it),0);
+      hotelsBlocksHtml += `
+        <div class="doc-hotel-block">
+          <div class="doc-hotel-name">${escapeHtml(hname)}${dateBits.length ? ` <span class="doc-hotel-dates">— ${dateBits.join(" · ")}</span>` : ""}</div>
+          <table class="doc-table">
+            <thead><tr><th>Item</th><th class="num">Qty</th><th class="num">Rate</th>${hasNights ? '<th class="num">Nights</th>' : ''}<th class="num">Amount</th></tr></thead>
+            <tbody>${rows.join("")}<tr class="doc-subtotal-row"><td colspan="${hasNights ? 4 : 3}">${escapeHtml(hname)} Subtotal</td><td class="num">${fmt(subtotal)}</td></tr></tbody>
+          </table>
+        </div>`;
+    });
+    if(!hotelsBlocksHtml) hotelsBlocksHtml = `<div style="color:#888;font-size:12px;padding:6px 0;">No hotel items added</div>`;
+
+    let transportRows = "";
+    state.vehicles.forEach(v=>{
+      if(v.name || num(v.days)>0) transportRows += `<tr><td>${escapeHtml(titleCase(v.name)||"Vehicle")}</td><td class="num">${num(v.days)} day(s)</td><td class="num">${fmt(v.rate)}</td><td class="num">${fmt(vehicleAmount(v))}</td></tr>`;
+    });
+    state.addlTransport.forEach(i=>{
+      if(i.name || num(i.amount)>0) transportRows += `<tr><td>${escapeHtml(titleCase(i.name)||"Additional")}</td><td class="num">—</td><td class="num">—</td><td class="num">${fmt(i.amount)}</td></tr>`;
+    });
+    if(!transportRows) transportRows = `<tr><td colspan="4" style="color:#888;">No transportation items added</td></tr>`;
+
+    let servicesRows = "";
+    state.services.forEach(s=>{
+      if(s.name || num(s.qty)>0) servicesRows += `<tr><td>${escapeHtml(titleCase(s.name)||"Service")}</td><td class="num">${num(s.qty)}</td><td class="num">${fmt(s.rate)}</td><td class="num">${fmt(serviceAmount(s))}</td></tr>`;
+    });
+    if(!servicesRows) servicesRows = `<tr><td colspan="4" style="color:#888;">No additional services added</td></tr>`;
+
+    const docTitle = state._amended ? "Amended Costing" : "Travel Cost Quotation";
+    const notesText = notesCase(state.notes);
+    const notesHtml = notesText ? `<div class="doc-notes"><div class="doc-section-title">Notes</div><div class="doc-notes-body">${escapeHtml(notesText)}</div></div>` : "";
+
+    return `
+      <div class="doc">
+        <div class="doc-header">
+          <div class="doc-company">
+            <div class="cname">${escapeHtml(company.name||"Your Travel Company")}</div>
+            ${company.tagline ? `<div class="ctag">${escapeHtml(company.tagline)}</div>` : ""}
+            <div class="ccontact">
+              ${company.address ? escapeHtml(company.address)+"<br>" : ""}
+              ${company.phone ? "Ph: "+escapeHtml(company.phone)+"  " : ""}${company.email ? "· "+escapeHtml(company.email) : ""}<br>
+              ${company.website ? escapeHtml(company.website) : ""}${company.gstin ? "  · GSTIN: "+escapeHtml(company.gstin) : ""}
+            </div>
+          </div>
+          <div class="doc-meta">
+            <div class="qtitle">${docTitle}</div>
+            <div style="margin-top:6px;">Trip ID: ${escapeHtml(formatTripId(m.quoteRef)||"—")}</div>
+          </div>
+        </div>
+
+        <div class="doc-client">
+          <div><span>Client</span>${escapeHtml(titleCase(m.clientName)||"—")}</div>
+          <div><span>Tour Operator</span>${escapeHtml(titleCase(m.tourOperator)||"—")}</div>
+          <div><span>Pax</span>${escapeHtml(((parseInt(m.paxAdults,10)||0) > 0 || (parseInt(m.paxKids,10)||0) > 0 ? formatPax(m) : titleCase(m.pax))||"—")}</div>
+          <div><span>Arrival Date</span>${m.arrivalDate ? escapeHtml(formatDateNice(m.arrivalDate)) : "—"}</div>
+          <div><span>Departure Date</span>${m.departureDate ? escapeHtml(formatDateNice(m.departureDate)) : "—"}</div>
+          <div><span>Days &amp; Nights</span>${escapeHtml(formatDuration(m.arrivalDate, m.departureDate) || "—")}</div>
+        </div>
+
+        <div class="doc-section-title">1. Hotels</div>
+        ${hotelsBlocksHtml}
+        <div class="doc-hotels-grand-total"><span>Hotels Section Total</span><span>${fmt(hotelsSectionTotal())}</span></div>
+
+        <div class="doc-section-title">2. Transportation</div>
+        <table class="doc-table">
+          <thead><tr><th>Item</th><th class="num">Days</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead>
+          <tbody>${transportRows}<tr class="doc-subtotal-row"><td colspan="3">Transportation Subtotal</td><td class="num">${fmt(transportSectionTotal())}</td></tr></tbody>
+        </table>
+
+        <div class="doc-section-title">3. Additional Services</div>
+        <table class="doc-table">
+          <thead><tr><th>Item</th><th class="num">Qty</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead>
+          <tbody>${servicesRows}<tr class="doc-subtotal-row"><td colspan="3">Additional Services Subtotal</td><td class="num">${fmt(servicesSectionTotal())}</td></tr></tbody>
+        </table>
+
+        <div class="doc-summary">
+          <div class="doc-summary-box">
+            <div class="doc-summary-line"><span>Hotels</span><span>${fmt(hotelsSectionTotal())}</span></div>
+            <div class="doc-summary-line"><span>Transportation</span><span>${fmt(transportSectionTotal())}</span></div>
+            <div class="doc-summary-line"><span>Additional Services</span><span>${fmt(servicesSectionTotal())}</span></div>
+            ${showProfitLine ? `<div class="doc-summary-line"><span>Service Charge / Margin</span><span>${fmt(profitAmount())}</span></div>` : ""}
+            <div class="doc-summary-line total"><span>Total Package Cost</span><span>${fmt(finalTotal())}</span></div>
+          </div>
+        </div>
+
+        ${notesHtml}
+
+        <div class="doc-footer">
+          This quotation is an estimate based on availability at the time of preparation and is subject to confirmation. Prices may vary basis final booking dates and occupancy.
+        </div>
+      </div>
+    `;
+  }
+
+  // ---------- hotel names come from hotels.json (kept in the GitHub repo next to index.html) ----------
+  async function loadHotelNames(){
+    const dl = document.getElementById('hotelList');
+    if(!dl) return;
+    try{
+      const res = await fetch('hotels.json?v=' + Date.now(), { cache:'no-store' });
+      if(!res.ok) throw new Error('hotels.json not found');
+      const data = await res.json();
+      const arr = Array.isArray(data) ? data : (data.hotels || []);
+      dl.innerHTML = arr.map(h=>{
+        const name = typeof h === 'string' ? h : (h && h.name);
+        if(!name) return '';
+        const city = (h && typeof h === 'object' && h.city) ? h.city : '';
+        return `<option value="${escapeHtml(name)}"${city ? ` label="${escapeHtml(name + ' — ' + city)}"` : ''}></option>`;
+      }).join('');
+    }catch(e){ /* opened as a local file or no hotels.json — hotel names can still be typed */ }
+  }
+
+  // ---------- init ----------
+  function initApp(){
+    load();
+    if(!state.meta.tourOperator) state.meta.tourOperator = company.defaultTourOperator || "";
+    fillMetaFields();
+    fillNotes();
+    loadHotelNames();
+    loadCompany();
+    if(state.profitType === 'fixed'){ profitFixedBtn.classList.add('active'); profitPctBtn.classList.remove('active'); profitValueLabel.textContent = 'Profit Amount (₹)'; }
+    profitValueInput.value = state.profitValue || 0;
+
+    renderHotels();
+    renderVehicles();
+    refreshAddlTransport();
+    renderServices();
+    recalcAll();
+
+    if(!storageAvailable()){
+      setTimeout(()=> toast("Storage is blocked in this browser — Save / Saved Quotes won't persist. Try a normal (non-private) browser tab.", true), 600);
+    }
+  }
+
+  // start the app straight away
+  initApp();
+
+  // If this file is ever hosted online (not opened as a local file), and a sw.js
+  // is placed alongside it, this lets the browser offer a real "Install" prompt.
+  // Safe no-op for local file:// usage — just fails silently.
+  if('serviceWorker' in navigator && window.location.protocol !== 'file:'){
+    navigator.serviceWorker.register('sw.js').catch(()=>{ /* sw.js not present — that's fine */ });
+  }
+
+})();
+</script>
+</body>
+</html>
