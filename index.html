@@ -540,9 +540,52 @@
     .row-line.li-row > .remove-btn{grid-column:2;grid-row:1;align-self:center;margin-bottom:0;}
     .row-line.li-row .field.narrow{grid-column:1 / -1;grid-row:2;}
   }
+
+  /* ---------- login screen ---------- */
+  body.gate-locked{overflow:hidden;}
+  #accessGate{
+    position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;
+    background:linear-gradient(135deg, #1F7A74 0%, #0A3231 100%);
+  }
+  .gate-card{
+    background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.7);border-radius:20px;padding:28px 24px;max-width:360px;width:100%;
+    text-align:center;box-shadow:0 14px 44px rgba(0,0,0,.28);
+  }
+  .gate-logo{width:72px;height:72px;border-radius:18px;margin:0 auto 10px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.25);}
+  .gate-brand{font-family:var(--display);font-weight:700;font-size:21px;color:var(--teal-deep);margin-bottom:4px;}
+  .gate-sub{font-size:13px;color:var(--ink-soft);margin-bottom:16px;}
+  #gateForm{display:flex;flex-direction:column;gap:10px;}
+  #gateUser{
+    border:1px solid var(--line-strong);border-radius:10px;padding:12px;font-family:var(--sans);font-size:15px;
+    text-align:center;background:#fff;color:var(--ink);width:100%;box-sizing:border-box;
+  }
+  #gateUser:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(21,75,74,.16);}
+  #gateLoginBtn, #gateRetryBtn{
+    background:linear-gradient(135deg,#D8A24C,#B8863B);color:#2B1E08;border:none;border-radius:10px;padding:12px 16px;
+    font-family:var(--sans);font-weight:700;font-size:14px;cursor:pointer;width:100%;
+  }
+  .gate-error{color:var(--danger);font-size:12.5px;margin-top:12px;min-height:16px;line-height:1.45;}
+  #gateRetryWrap{margin-top:14px;}
+  .gate-detail{color:#6b7a80;font-size:11px;margin-top:8px;line-height:1.4;word-break:break-word;}
 </style>
 </head>
-<body>
+<body class="gate-locked">
+
+<div id="accessGate" class="no-print">
+  <div class="gate-card">
+    <img class="gate-logo" alt="" src="icon-192.png" onerror="this.style.display='none'">
+    <div class="gate-brand">TravelCost</div>
+    <div class="gate-sub" id="gateStatusText">Checking access…</div>
+    <form id="gateForm" style="display:none;" autocomplete="off">
+      <input id="gateUser" placeholder="Enter your username" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <button type="submit" id="gateLoginBtn">Login</button>
+    </form>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-detail" id="gateDetail"></div>
+    <div id="gateRetryWrap" style="display:none;"><button type="button" id="gateRetryBtn">Try again</button></div>
+  </div>
+</div>
 
 <div class="topbar no-print">
   <div class="brand">
@@ -1421,6 +1464,8 @@
   // ---------- settings: opens in a genuinely separate window ----------
   // exposed so the popup window can call back into this page directly (same-origin, same-JS-realm access via window.opener)
   window.TravelCostApp = {
+    logout: () => logout(),
+    getUser: () => currentUser,
     getCompany: () => company,
     saveCompany: (data) => {
       const prevOperator = company.defaultTourOperator || "";
@@ -1522,12 +1567,21 @@
       </div>
     </div>
   </div>
+  ${currentUser.username ? `
+  <div class="wrap" style="padding-top:0;">
+    <div class="section-divider">Account</div>
+    <div class="field"><label>Logged in as</label><input readonly value="${escapeHtml(currentUser.name ? currentUser.name + ' (' + currentUser.username + ')' : currentUser.username)}"></div>
+    <button type="button" class="btn-outline" style="margin-top:8px;" onclick="doLogout()">Log out</button>
+  </div>` : ''}
   <div class="footer">
     <span class="status" id="statusMsg"></span>
     <button class="btn-outline" onclick="window.close()">Close</button>
     <button class="btn-primary" onclick="doSave()">Save</button>
   </div>
   <script>
+    function doLogout(){
+      if(window.opener && window.opener.TravelCostApp){ window.opener.TravelCostApp.logout(); window.close(); }
+    }
     function doSave(){
       const data = {
         defaultTourOperator: document.getElementById('tourOperatorDefault').value,
@@ -2213,10 +2267,6 @@
         </div>
 
         ${notesHtml}
-
-        <div class="doc-footer">
-          This quotation is an estimate based on availability at the time of preparation and is subject to confirmation. Prices may vary basis final booking dates and occupancy.
-        </div>
       </div>
     `;
   }
@@ -2261,8 +2311,109 @@
     }
   }
 
-  // start the app straight away
-  initApp();
+  // ---------- login: username checked online against the Google Sheet ----------
+  // The Sheet decides who may use the app (Status Allowed / Blocked, optional expiry) and
+  // locks every username to the first device that logs in with it (Device ID column).
+  const ACCESS_URL = "https://script.google.com/macros/s/AKfycbzogk-xlWGYnBPc0Uo2Y35j_8VeNdt-19ucluZ_Y7elS5Xvz-ToZLzcK9ZgEYq0UlLY3g/exec";
+  const USER_KEY = 'travelcost_username';
+  const DEVICE_KEY = 'travelcost_device_id';
+  let currentUser = { username:"", name:"" };
+  let appStarted = false;
+  const gateEl = document.getElementById('accessGate');
+  const gateStatus = document.getElementById('gateStatusText');
+  const gateForm = document.getElementById('gateForm');
+  const gateUser = document.getElementById('gateUser');
+  const gateError = document.getElementById('gateError');
+  const gateDetail = document.getElementById('gateDetail');
+  const gateRetryWrap = document.getElementById('gateRetryWrap');
+  const gateRetryBtn = document.getElementById('gateRetryBtn');
+
+  function getDeviceId(){
+    let id = "";
+    try{ id = localStorage.getItem(DEVICE_KEY) || ""; }catch(e){}
+    if(!id){
+      id = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID()
+         : 'dev-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      try{ localStorage.setItem(DEVICE_KEY, id); }catch(e){}
+    }
+    return id;
+  }
+  function gateAskUsername(prefill, message){
+    gateStatus.textContent = "Login with your username";
+    gateForm.style.display = 'flex'; gateRetryWrap.style.display = 'none';
+    gateUser.value = prefill || ""; gateError.textContent = message || ""; gateDetail.textContent = "";
+    setTimeout(()=> gateUser.focus(), 30);
+  }
+  function gateChecking(){
+    gateStatus.textContent = "Checking access…";
+    gateForm.style.display = 'none'; gateRetryWrap.style.display = 'none'; gateError.textContent = ""; gateDetail.textContent = "";
+  }
+  // kind: 'network' (request blocked / no internet), 'http' (server error code), 'notdata' (server sent a web page instead of data)
+  function gateTrouble(username, kind, detail){
+    gateStatus.textContent = "Couldn't check your access";
+    gateError.textContent = kind === 'network'
+      ? "The access server could not be reached. Please check your internet and try again."
+      : "The access server did not give a proper reply. Please tell the admin (details below).";
+    gateDetail.textContent = "Reason: " + detail;
+    gateForm.style.display = 'none'; gateRetryWrap.style.display = 'block';
+    gateRetryBtn.onclick = ()=> verifyUser(username);
+  }
+  function friendlyDenial(msg){
+    msg = String(msg || "");
+    if(/another device/i.test(msg)) return "This username is already in use on another device. Please contact the admin to reset it.";
+    if(/not recognized|not found/i.test(msg)) return "Username not found. Please check it and try again.";
+    return msg || "Access denied. Please contact the admin.";
+  }
+  function unlockApp(){
+    gateEl.style.display = 'none';
+    document.body.classList.remove('gate-locked');
+    if(!appStarted){ appStarted = true; initApp(); }
+    toast("Welcome, " + (currentUser.name || currentUser.username));
+  }
+  async function verifyUser(raw){
+    const username = String(raw || "").trim().toLowerCase();
+    if(!username){ gateAskUsername("", "Please enter your username."); return; }
+    gateChecking();
+    let res, text;
+    try{
+      const url = ACCESS_URL + "?id=" + encodeURIComponent(username) + "&device=" + encodeURIComponent(getDeviceId()) + "&t=" + Date.now();
+      res = await fetch(url, { method:'GET', cache:'no-store' });
+      text = await res.text();
+    }catch(e){
+      gateTrouble(username, 'network', "the request was blocked or never arrived (" + ((e && e.message) || "network error") + ")");
+      return;
+    }
+    if(!res.ok){ gateTrouble(username, 'http', "the server answered with HTTP " + res.status); return; }
+    let data;
+    try{ data = JSON.parse(text); }
+    catch(e){
+      const start = String(text || "").replace(/\s+/g, " ").trim().slice(0, 70);
+      gateTrouble(username, 'notdata', "the reply was a web page, not data" + (start ? ' (it begins with "' + start + '")' : ""));
+      return;
+    }
+    try{
+      if(data && data.allowed){
+        currentUser = { username: username, name: data.name || "" };
+        try{ localStorage.setItem(USER_KEY, username); }catch(e){}
+        unlockApp();
+      } else {
+        try{ localStorage.removeItem(USER_KEY); }catch(e){}
+        gateAskUsername(username, friendlyDenial(data && data.message));
+      }
+    }catch(e){
+      gateTrouble(username, 'notdata', "unexpected error (" + ((e && e.message) || e) + ")");
+    }
+  }
+  function logout(){
+    try{ localStorage.removeItem(USER_KEY); }catch(e){}
+    window.location.reload();
+  }
+  gateForm.addEventListener('submit', (e)=>{ e.preventDefault(); verifyUser(gateUser.value); });
+  (function startLogin(){
+    let stored = "";
+    try{ stored = localStorage.getItem(USER_KEY) || ""; }catch(e){}
+    if(stored) verifyUser(stored); else gateAskUsername("", "");
+  })();
 
   // If this file is ever hosted online (not opened as a local file), and a sw.js
   // is placed alongside it, this lets the browser offer a real "Install" prompt.

@@ -1,6 +1,6 @@
 // TravelCost service worker — lets the app install to the home screen and open offline.
 // Network-first, so a new index.html / hotels.json on GitHub is picked up as soon as you are online.
-const CACHE = 'travelcost-v11';
+const CACHE = 'travelcost-v14';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
